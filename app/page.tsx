@@ -99,6 +99,7 @@ const STORAGE_KEY = "mocktest.customSets";
 const SAVED_STORAGE_KEY = "mocktest.savedQuestions";
 const SESSION_STORAGE_KEY = "mocktest.session";
 const NOTES_STORAGE_KEY = "mocktest.notes";
+const MISTAKES_STORAGE_KEY = "mocktest.mistakes";
 const AI_CHAT_URL_STORAGE_KEY = "mocktest.aiChatUrl";
 // Window name so every "Ask AI" click reuses one browser tab instead of piling up new ones.
 const AI_TAB_NAME = "mocktest-ai";
@@ -109,9 +110,11 @@ const STANDARD_PAPER_MAX_QUESTIONS = 200;
 const CHECKPOINT_SIZE = 100;
 const NEGATIVE_MARK = 0.25;
 
-type Phase = "start" | "quiz" | "results" | "revision" | "notes";
+type Phase = "start" | "quiz" | "results" | "revision" | "notes" | "mistakes";
 type QuestionSet = { name: string; questions: Question[] };
 type SavedQuestion = { setName: string; question: Question };
+type MistakeKind = "wrong" | "skipped";
+type Mistake = SavedQuestion & { kind: MistakeKind; chosen?: OptionKey };
 // Per-question notes, keyed by noteKey(setName, questionId).
 type Notes = Record<string, string>;
 
@@ -156,6 +159,9 @@ type SessionState = {
   timeLeft: number; // seconds remaining on the clock
   paused: boolean; // clock frozen; resume from exactly here
   pauseOverlay: boolean; // show the full-screen "Test Paused" curtain
+  // Mistakes already filed from this attempt, so ones the user removed from the
+  // box are not added back. Absent in sessions saved by older versions.
+  recorded?: Record<number, MistakeKind>;
   savedAt: number; // epoch ms this snapshot was written
 };
 
@@ -208,6 +214,55 @@ function scoreOf(qs: Question[], answers: Record<number, OptionKey>) {
   return { correct, wrong, skipped: qs.length - correct - wrong, marks: correct - wrong * NEGATIVE_MARK };
 }
 
+function loadMistakes(): Mistake[] {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(MISTAKES_STORAGE_KEY) ?? "[]");
+    if (Array.isArray(parsed) && parsed.every((m) => m?.setName && m.kind && isValidQuestion(m.question))) {
+      return parsed;
+    }
+  } catch {
+    // fall through: unreadable data is treated as empty
+  }
+  return [];
+}
+
+// Files the wrong and unanswered questions among the first `limit` of an attempt
+// into the stored mistakes box. A skipped question leaves the box once answered
+// correctly; wrong ones stay until the user removes them.
+function fileMistakes(
+  setName: string,
+  qs: Question[],
+  answers: Record<number, OptionKey>,
+  limit: number,
+  recorded: Record<number, MistakeKind>
+) {
+  const box = new Map(loadMistakes().map((m) => [noteKey(m.setName, m.question.id), m]));
+  const nextRecorded = { ...recorded };
+  for (const q of qs.slice(0, limit)) {
+    const key = noteKey(setName, q.id);
+    const chosen = answers[q.id];
+    if (chosen === q.correctAnswer) {
+      if (box.get(key)?.kind === "skipped") box.delete(key);
+      continue;
+    }
+    const kind: MistakeKind = chosen ? "wrong" : "skipped";
+    if (recorded[q.id] === kind || recorded[q.id] === "wrong") continue;
+    box.set(key, { setName, question: q, kind, chosen });
+    nextRecorded[q.id] = kind;
+  }
+  const mistakes = [...box.values()];
+  localStorage.setItem(MISTAKES_STORAGE_KEY, JSON.stringify(mistakes));
+  return { mistakes, recorded: nextRecorded };
+}
+
+// How many questions of an attempt count as seen. In merged sets, questions the
+// user never got to are not "unanswered".
+function seenCount(qs: Question[], answers: Record<number, OptionKey>, current: number, finished: boolean) {
+  if (finished && qs.length <= STANDARD_PAPER_MAX_QUESTIONS) return qs.length;
+  const lastAnswered = qs.findLastIndex((q) => answers[q.id] !== undefined);
+  return Math.max(lastAnswered + 1, finished ? current + 1 : current);
+}
+
 function formatTime(totalSeconds: number) {
   const h = Math.floor(totalSeconds / 3600);
   const m = Math.floor((totalSeconds % 3600) / 60);
@@ -216,7 +271,132 @@ function formatTime(totalSeconds: number) {
 }
 
 function isPhase(v: string | null): v is Phase {
-  return v === "start" || v === "quiz" || v === "results" || v === "revision" || v === "notes";
+  return v === "start" || v === "quiz" || v === "results" || v === "revision" || v === "notes" || v === "mistakes";
+}
+
+function MistakesBox({
+  mistakes,
+  notes,
+  onRemove,
+  onClear,
+  onBack,
+  backLabel,
+}: {
+  mistakes: Mistake[];
+  notes: Notes;
+  onRemove: (m: Mistake) => void;
+  onClear: () => void;
+  onBack: () => void;
+  backLabel: string;
+}) {
+  const [filter, setFilter] = useState<MistakeKind | "all">("all");
+  // Option picked while revising, or "show" when the answer was just revealed.
+  const [picks, setPicks] = useState<Record<string, OptionKey | "show">>({});
+  const count = (k: MistakeKind) => mistakes.filter((m) => m.kind === k).length;
+  const tabs = [
+    { key: "all", label: `All (${mistakes.length})` },
+    { key: "wrong", label: `Wrong (${count("wrong")})` },
+    { key: "skipped", label: `Unanswered (${count("skipped")})` },
+  ] as const;
+  const visible = mistakes.filter((m) => filter === "all" || m.kind === filter);
+
+  return (
+    <div className="max-w-3xl mx-auto space-y-6">
+      <div className="flex items-center justify-between gap-3">
+        <h1 className="text-2xl font-bold text-zinc-900 dark:text-zinc-50">Mistakes Box</h1>
+        <button
+          onClick={onBack}
+          className="rounded-full border border-zinc-300 dark:border-zinc-700 px-4 py-1.5 text-sm text-zinc-900 dark:text-zinc-50"
+        >
+          {backLabel}
+        </button>
+      </div>
+
+      <div className="flex flex-wrap items-center gap-2">
+        {tabs.map((t) => (
+          <button
+            key={t.key}
+            onClick={() => setFilter(t.key)}
+            aria-pressed={filter === t.key}
+            className={`rounded-full border px-4 py-1.5 text-sm ${
+              filter === t.key
+                ? "border-zinc-900 dark:border-zinc-50 bg-zinc-900 dark:bg-zinc-50 text-white dark:text-black"
+                : "border-zinc-300 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300"
+            }`}
+          >
+            {t.label}
+          </button>
+        ))}
+        {mistakes.length > 0 && (
+          <button onClick={onClear} className="ml-auto text-sm text-zinc-500 hover:text-red-600">
+            Clear all
+          </button>
+        )}
+      </div>
+
+      {visible.length === 0 && <p className="text-zinc-500 dark:text-zinc-400">Nothing here.</p>}
+
+      <div className="space-y-3">
+        {visible.map((m) => {
+          const q = m.question;
+          const key = noteKey(m.setName, q.id);
+          const pick = picks[key];
+          return (
+            <div key={key} className="bg-white dark:bg-zinc-900 rounded-xl shadow p-5">
+              <div className="flex items-start justify-between gap-3 mb-1">
+                <p className="font-medium text-zinc-900 dark:text-zinc-50">{q.question}</p>
+                <button
+                  onClick={() => onRemove(m)}
+                  className="shrink-0 text-xs text-zinc-500 hover:text-red-600"
+                >
+                  Remove ✕
+                </button>
+              </div>
+              <p className="text-xs text-zinc-500 dark:text-zinc-400 mb-3">
+                <span className={m.kind === "wrong" ? "text-red-600 font-medium" : "font-medium"}>
+                  {m.kind === "wrong" ? "Wrong" : "Unanswered"}
+                </span>{" "}
+                · {m.setName}
+              </p>
+              <div className="text-sm space-y-2">
+                {(Object.keys(q.options) as OptionKey[]).map((k) => {
+                  const right = k === q.correctAnswer;
+                  let cls = "border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300";
+                  if (pick && right) cls = "border-green-600 bg-green-50 dark:bg-green-900/20 text-green-600 font-semibold";
+                  else if (pick === k) cls = "border-red-600 bg-red-50 dark:bg-red-900/20 text-red-600";
+                  return (
+                    <button
+                      key={k}
+                      disabled={Boolean(pick)}
+                      onClick={() => setPicks((p) => ({ ...p, [key]: k }))}
+                      className={`w-full text-left rounded-lg border px-3 py-2 ${cls}`}
+                    >
+                      ({k}) {q.options[k]}
+                      {pick && right && " ✓"}
+                      {pick && !right && m.chosen === k && " (your answer in the test)"}
+                    </button>
+                  );
+                })}
+              </div>
+              {!pick && (
+                <button
+                  onClick={() => setPicks((p) => ({ ...p, [key]: "show" }))}
+                  className="mt-3 text-sm text-blue-600 dark:text-blue-400"
+                >
+                  Show answer
+                </button>
+              )}
+              {pick && notes[key] && (
+                <p className="mt-3 rounded-lg bg-blue-50 dark:bg-blue-900/20 px-3 py-2 text-sm text-zinc-700 dark:text-zinc-300 whitespace-pre-wrap">
+                  <span className="font-medium">Note:</span> {notes[key]}
+                </p>
+              )}
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
 }
 
 function QuizApp() {
@@ -239,7 +419,11 @@ function QuizApp() {
   // Start index of the block of 100 whose result is shown over the quiz (large
   // sets only), or null when closed. The clock is frozen while it is open.
   const [checkpointStart, setCheckpointStart] = useState<number | null>(null);
-  const checkpointOpen = checkpointStart !== null;
+  const [mistakes, setMistakes] = useState<Mistake[]>([]);
+  const [recorded, setRecorded] = useState<Record<number, MistakeKind>>({});
+  // Mistakes box opened on top of a running test.
+  const [mistakesOpen, setMistakesOpen] = useState(false);
+  const clockFrozen = paused || checkpointStart !== null || mistakesOpen;
   const [customSets, setCustomSets] = useState<QuestionSet[]>([]);
   const [selectedSetName, setSelectedSetName] = useState<string>(DEFAULT_SET_NAME);
   const [uploadError, setUploadError] = useState<string | null>(null);
@@ -386,6 +570,34 @@ function QuizApp() {
     if (selectedSetName === name) setSelectedSetName(DEFAULT_SET_NAME);
   }
 
+  useEffect(() => {
+    setMistakes(loadMistakes());
+  }, []);
+
+  function persistMistakes(list: Mistake[]) {
+    setMistakes(list);
+    localStorage.setItem(MISTAKES_STORAGE_KEY, JSON.stringify(list));
+  }
+
+  function removeMistake(m: Mistake) {
+    persistMistakes(mistakes.filter((x) => !(x.setName === m.setName && x.question.id === m.question.id)));
+  }
+
+  function clearMistakes() {
+    if (confirm("Remove every question from the Mistakes Box?")) persistMistakes([]);
+  }
+
+  function recordMistakes(limit: number) {
+    const filed = fileMistakes(selectedSetName, activeQuestions, answers, limit, recorded);
+    setMistakes(filed.mistakes);
+    setRecorded(filed.recorded);
+  }
+
+  function openCheckpoint(start: number, limit: number) {
+    recordMistakes(limit);
+    setCheckpointStart(start);
+  }
+
   // On first load, resume an in-progress quiz/results from localStorage if one
   // exists; otherwise strip any stale ?phase from a bookmarked/reloaded URL.
   useEffect(() => {
@@ -417,6 +629,15 @@ function QuizApp() {
             restoredPhase === "quiz" && Boolean(s.paused) && Boolean(s.pauseOverlay)
           );
           setTimeLeft(restoredPhase === "quiz" ? remaining : 0);
+          setRecorded(s.recorded ?? {});
+          if (s.phase === "quiz" && restoredPhase === "results") {
+            // Time ran out while the tab was closed.
+            const a = s.answers ?? {};
+            const seen = seenCount(s.activeQuestions, a, s.current ?? 0, true);
+            const filed = fileMistakes(s.selectedSetName, s.activeQuestions, a, seen, s.recorded ?? {});
+            setMistakes(filed.mistakes);
+            setRecorded(filed.recorded);
+          }
 
           prevPhaseRef.current = restoredPhase;
           isInternalNav.current = true;
@@ -468,15 +689,16 @@ function QuizApp() {
         markedForReview: [...markedForReview],
         current,
         timeLeft,
-        paused: paused || checkpointOpen,
+        paused: clockFrozen,
         pauseOverlay,
+        recorded,
         savedAt: Date.now(),
       };
       localStorage.setItem(SESSION_STORAGE_KEY, JSON.stringify(session));
     } else {
       localStorage.removeItem(SESSION_STORAGE_KEY);
     }
-  }, [phase, selectedSetName, activeQuestions, answers, markedForReview, current, timeLeft, paused, pauseOverlay, checkpointOpen]);
+  }, [phase, selectedSetName, activeQuestions, answers, markedForReview, current, timeLeft, clockFrozen, pauseOverlay, recorded]);
 
   // URL -> phase: browser Back/Forward should move the app back, not just the URL.
   useEffect(() => {
@@ -487,6 +709,7 @@ function QuizApp() {
     const urlPhase = searchParams.get("phase");
     const next = isPhase(urlPhase) ? urlPhase : "start";
     if (next !== phase) {
+      if (phase === "quiz") recordMistakes(seenCount(activeQuestions, answers, current, false));
       prevPhaseRef.current = next;
       setPhase(next);
     }
@@ -496,13 +719,15 @@ function QuizApp() {
   useEffect(() => {
     if (phase !== "quiz") return;
     if (timeLeft <= 0) {
+      recordMistakes(seenCount(activeQuestions, answers, current, true));
       setPhase("results");
       return;
     }
-    if (paused || checkpointOpen) return;
+    if (clockFrozen) return;
     const t = setTimeout(() => setTimeLeft((s) => s - 1), 1000);
     return () => clearTimeout(t);
-  }, [phase, timeLeft, paused, checkpointOpen]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [phase, timeLeft, clockFrozen]);
 
   const score = useMemo(() => scoreOf(activeQuestions, answers), [answers, activeQuestions]);
 
@@ -515,6 +740,8 @@ function QuizApp() {
     setPaused(false);
     setPauseOverlay(false);
     setCheckpointStart(null);
+    setMistakesOpen(false);
+    setRecorded({});
     setAiInput("");
     setAiOpen(false);
     setPhase("quiz");
@@ -598,12 +825,14 @@ function QuizApp() {
 
   function submitQuiz() {
     if (confirm("Submit test? You cannot change answers after this.")) {
+      recordMistakes(seenCount(activeQuestions, answers, current, true));
       setPhase("results");
     }
   }
 
   function exitQuiz() {
     if (confirm("Exit test? Your progress and timer will be lost.")) {
+      recordMistakes(seenCount(activeQuestions, answers, current, false));
       // Go home directly rather than router.back(): after a resumed session
       // (page reload) there is no start-screen entry in history to go back to.
       // Replace the quiz URL so Back doesn't land in the abandoned test.
@@ -724,6 +953,14 @@ function QuizApp() {
             ✎ My Notes ({notesCount})
           </button>
 
+          <button
+            onClick={() => setPhase("mistakes")}
+            disabled={mistakes.length === 0}
+            className="w-full rounded-full border border-red-400 text-red-700 dark:text-red-300 font-medium py-2 disabled:opacity-40 hover:bg-red-50 dark:hover:bg-red-900/20 transition"
+          >
+            ✗ Mistakes Box ({mistakes.length})
+          </button>
+
           <div className="pt-4 border-t border-zinc-200 dark:border-zinc-800">
             <input
               ref={fileInputRef}
@@ -759,6 +996,7 @@ function QuizApp() {
       return { start, end, questions: blockQs, score: scoreOf(blockQs, answers), label: `Q${start + 1}–${end}` };
     };
     const block = blockAt(current);
+    const seen = seenCount(activeQuestions, answers, current, false);
     // Blocks with a result worth showing: the current one and any with answers.
     const resultBlocks = hasCheckpoints
       ? Array.from({ length: Math.ceil(activeQuestions.length / CHECKPOINT_SIZE) }, (_, i) =>
@@ -965,7 +1203,7 @@ function QuizApp() {
               {current < activeQuestions.length - 1 ? (
                 <button
                   onClick={() => {
-                    if (atCheckpoint) setCheckpointStart(block.start);
+                    if (atCheckpoint) openCheckpoint(block.start, Math.max(seen, block.end));
                     else setCurrent((c) => Math.min(activeQuestions.length - 1, c + 1));
                   }}
                   className="rounded-full bg-zinc-900 dark:bg-zinc-50 text-white dark:text-black px-5 py-2"
@@ -1010,7 +1248,7 @@ function QuizApp() {
                 {resultBlocks.map((b) => (
                   <button
                     key={b.start}
-                    onClick={() => setCheckpointStart(b.start)}
+                    onClick={() => openCheckpoint(b.start, seen)}
                     className="w-full flex justify-between rounded-full border border-zinc-300 dark:border-zinc-700 px-3 py-1.5 text-xs font-medium text-zinc-700 dark:text-zinc-300 hover:bg-zinc-50 dark:hover:bg-zinc-800"
                   >
                     <span>{b.label}</span>
@@ -1021,6 +1259,15 @@ function QuizApp() {
                 ))}
               </div>
             )}
+            <button
+              onClick={() => {
+                recordMistakes(seen);
+                setMistakesOpen(true);
+              }}
+              className="w-full mb-4 rounded-full border border-red-400 py-1.5 text-xs font-medium text-red-700 dark:text-red-300 hover:bg-red-50 dark:hover:bg-red-900/20"
+            >
+              ✗ Mistakes Box
+            </button>
             <div className="flex items-center justify-between mb-3">
               <p className="text-sm font-medium text-zinc-600 dark:text-zinc-400">
                 Question Palette
@@ -1266,6 +1513,12 @@ function QuizApp() {
                 </div>
               )}
               <button
+                onClick={() => setMistakesOpen(true)}
+                className="w-full rounded-full border border-red-400 text-red-700 dark:text-red-300 font-medium py-2 hover:bg-red-50 dark:hover:bg-red-900/20"
+              >
+                ✗ Revise in Mistakes Box ({mistakes.length})
+              </button>
+              <button
                 onClick={() => {
                   if (atCheckpoint && shown.start === block.start) setCurrent(shown.end);
                   setCheckpointStart(null);
@@ -1275,6 +1528,24 @@ function QuizApp() {
                 {atCheckpoint && shown.start === block.start ? `Continue to Q${shown.end + 1}` : "Back to Test"}
               </button>
             </div>
+          </div>
+        )}
+
+        {mistakesOpen && (
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-label="Mistakes Box"
+            className="fixed inset-0 z-50 overflow-y-auto bg-zinc-50 dark:bg-black px-4 py-10"
+          >
+            <MistakesBox
+              mistakes={mistakes}
+              notes={notes}
+              onRemove={removeMistake}
+              onClear={clearMistakes}
+              onBack={() => setMistakesOpen(false)}
+              backLabel="Back to Test"
+            />
           </div>
         )}
 
@@ -1383,6 +1654,21 @@ function QuizApp() {
             ))
           )}
         </div>
+      </div>
+    );
+  }
+
+  if (phase === "mistakes") {
+    return (
+      <div className="min-h-screen bg-zinc-50 dark:bg-black px-4 py-10">
+        <MistakesBox
+          mistakes={mistakes}
+          notes={notes}
+          onRemove={removeMistake}
+          onClear={clearMistakes}
+          onBack={() => setPhase("start")}
+          backLabel="Back"
+        />
       </div>
     );
   }
