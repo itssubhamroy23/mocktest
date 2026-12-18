@@ -105,6 +105,8 @@ const AI_TAB_NAME = "mocktest-ai";
 
 const TIME_ALLOWED_SECONDS = 2 * 60 * 60; // 2 hours
 const STANDARD_PAPER_MAX_QUESTIONS = 200;
+// Sets larger than a standard paper are scored in blocks of this many questions.
+const CHECKPOINT_SIZE = 100;
 const NEGATIVE_MARK = 0.25;
 
 type Phase = "start" | "quiz" | "results" | "revision" | "notes";
@@ -195,6 +197,17 @@ function timeAllowedSeconds(questionCount: number) {
   return Math.ceil((questionCount / 100) * TIME_ALLOWED_SECONDS / halfHour) * halfHour;
 }
 
+function scoreOf(qs: Question[], answers: Record<number, OptionKey>) {
+  let correct = 0;
+  let wrong = 0;
+  for (const q of qs) {
+    const a = answers[q.id];
+    if (a === q.correctAnswer) correct++;
+    else if (a) wrong++;
+  }
+  return { correct, wrong, skipped: qs.length - correct - wrong, marks: correct - wrong * NEGATIVE_MARK };
+}
+
 function formatTime(totalSeconds: number) {
   const h = Math.floor(totalSeconds / 3600);
   const m = Math.floor((totalSeconds % 3600) / 60);
@@ -223,6 +236,9 @@ function QuizApp() {
   // When paused via the plain "Pause timer" button the questions stay visible;
   // the "Pause" button also drops a full-screen curtain over them.
   const [pauseOverlay, setPauseOverlay] = useState(false);
+  // Result of the current block of 100, shown over the quiz in large sets.
+  // The clock is frozen while it is open.
+  const [checkpointOpen, setCheckpointOpen] = useState(false);
   const [customSets, setCustomSets] = useState<QuestionSet[]>([]);
   const [selectedSetName, setSelectedSetName] = useState<string>(DEFAULT_SET_NAME);
   const [uploadError, setUploadError] = useState<string | null>(null);
@@ -451,7 +467,7 @@ function QuizApp() {
         markedForReview: [...markedForReview],
         current,
         timeLeft,
-        paused,
+        paused: paused || checkpointOpen,
         pauseOverlay,
         savedAt: Date.now(),
       };
@@ -459,7 +475,7 @@ function QuizApp() {
     } else {
       localStorage.removeItem(SESSION_STORAGE_KEY);
     }
-  }, [phase, selectedSetName, activeQuestions, answers, markedForReview, current, timeLeft, paused, pauseOverlay]);
+  }, [phase, selectedSetName, activeQuestions, answers, markedForReview, current, timeLeft, paused, pauseOverlay, checkpointOpen]);
 
   // URL -> phase: browser Back/Forward should move the app back, not just the URL.
   useEffect(() => {
@@ -482,24 +498,12 @@ function QuizApp() {
       setPhase("results");
       return;
     }
-    if (paused) return;
+    if (paused || checkpointOpen) return;
     const t = setTimeout(() => setTimeLeft((s) => s - 1), 1000);
     return () => clearTimeout(t);
-  }, [phase, timeLeft, paused]);
+  }, [phase, timeLeft, paused, checkpointOpen]);
 
-  const score = useMemo(() => {
-    let correct = 0;
-    let wrong = 0;
-    let skipped = 0;
-    for (const q of activeQuestions) {
-      const a = answers[q.id];
-      if (!a) skipped++;
-      else if (a === q.correctAnswer) correct++;
-      else wrong++;
-    }
-    const marks = correct * 1 - wrong * NEGATIVE_MARK;
-    return { correct, wrong, skipped, marks };
-  }, [answers, activeQuestions]);
+  const score = useMemo(() => scoreOf(activeQuestions, answers), [answers, activeQuestions]);
 
   function startQuiz() {
     setActiveQuestions(shuffle(questions));
@@ -509,6 +513,7 @@ function QuizApp() {
     setTimeLeft(timeAllowedSeconds(questions.length));
     setPaused(false);
     setPauseOverlay(false);
+    setCheckpointOpen(false);
     setAiInput("");
     setAiOpen(false);
     setPhase("quiz");
@@ -743,6 +748,16 @@ function QuizApp() {
 
   if (phase === "quiz") {
     const q = activeQuestions[current];
+    const hasCheckpoints = activeQuestions.length > STANDARD_PAPER_MAX_QUESTIONS;
+    const blockStart = hasCheckpoints ? Math.floor(current / CHECKPOINT_SIZE) * CHECKPOINT_SIZE : 0;
+    const blockEnd = hasCheckpoints
+      ? Math.min(blockStart + CHECKPOINT_SIZE, activeQuestions.length)
+      : activeQuestions.length;
+    const blockQuestions = activeQuestions.slice(blockStart, blockEnd);
+    const blockScore = scoreOf(blockQuestions, answers);
+    const blockLabel = `Q${blockStart + 1}–${blockEnd}`;
+    const isLastQuestion = current === activeQuestions.length - 1;
+    const atCheckpoint = hasCheckpoints && current === blockEnd - 1 && !isLastQuestion;
     return (
       <div className="min-h-screen bg-zinc-50 dark:bg-black flex flex-col">
         <div className="sticky top-0 z-10 bg-white dark:bg-zinc-900 border-b border-zinc-200 dark:border-zinc-800 px-4 py-3 flex items-center justify-between">
@@ -939,10 +954,13 @@ function QuizApp() {
               </button>
               {current < activeQuestions.length - 1 ? (
                 <button
-                  onClick={() => setCurrent((c) => Math.min(activeQuestions.length - 1, c + 1))}
+                  onClick={() => {
+                    if (atCheckpoint) setCheckpointOpen(true);
+                    else setCurrent((c) => Math.min(activeQuestions.length - 1, c + 1));
+                  }}
                   className="rounded-full bg-zinc-900 dark:bg-zinc-50 text-white dark:text-black px-5 py-2"
                 >
-                  Next
+                  {atCheckpoint ? `See ${blockLabel} Result` : "Next"}
                 </button>
               ) : (
                 <button
@@ -956,23 +974,34 @@ function QuizApp() {
           </div>
 
           <div className="lg:w-64 bg-white dark:bg-zinc-900 rounded-xl shadow p-4 h-fit lg:sticky lg:top-20 lg:self-start lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto no-scrollbar">
+            {hasCheckpoints && (
+              <p className="mb-2 text-sm font-medium text-zinc-600 dark:text-zinc-400">{blockLabel}</p>
+            )}
             <div className="mb-4 grid grid-cols-3 gap-2 text-center">
               <div className="rounded-lg bg-green-50 dark:bg-green-900/20 py-2">
-                <p className="text-lg font-bold text-green-600">{paletteHidden ? "–" : score.correct}</p>
+                <p className="text-lg font-bold text-green-600">{paletteHidden ? "–" : blockScore.correct}</p>
                 <p className="text-[10px] uppercase tracking-wide text-zinc-500">Correct</p>
               </div>
               <div className="rounded-lg bg-red-50 dark:bg-red-900/20 py-2">
-                <p className="text-lg font-bold text-red-600">{paletteHidden ? "–" : score.wrong}</p>
+                <p className="text-lg font-bold text-red-600">{paletteHidden ? "–" : blockScore.wrong}</p>
                 <p className="text-[10px] uppercase tracking-wide text-zinc-500">Wrong</p>
               </div>
               <div className="rounded-lg bg-zinc-100 dark:bg-zinc-800 py-2">
-                <p className="text-lg font-bold text-zinc-500">{score.skipped}</p>
+                <p className="text-lg font-bold text-zinc-500">{blockScore.skipped}</p>
                 <p className="text-[10px] uppercase tracking-wide text-zinc-500">Left</p>
               </div>
             </div>
             <p className="mb-3 text-xs text-zinc-500 dark:text-zinc-400">
-              Net: <span className="font-semibold text-zinc-900 dark:text-zinc-50">{paletteHidden ? "–" : score.marks.toFixed(2)}</span> / {activeQuestions.length}
+              Net: <span className="font-semibold text-zinc-900 dark:text-zinc-50">{paletteHidden ? "–" : blockScore.marks.toFixed(2)}</span> / {blockQuestions.length}
             </p>
+            {hasCheckpoints && (
+              <button
+                onClick={() => setCheckpointOpen(true)}
+                className="w-full mb-4 rounded-full border border-zinc-300 dark:border-zinc-700 py-1.5 text-xs font-medium text-zinc-700 dark:text-zinc-300 hover:bg-zinc-50 dark:hover:bg-zinc-800"
+              >
+                {blockLabel} Result
+              </button>
+            )}
             <div className="flex items-center justify-between mb-3">
               <p className="text-sm font-medium text-zinc-600 dark:text-zinc-400">
                 Question Palette
@@ -1166,6 +1195,66 @@ function QuizApp() {
                 Free — uses your own Claude or ChatGPT account, always in the same browser tab.
                 Paste anything useful back into this question&apos;s Notes.
               </p>
+            </div>
+          </div>
+        )}
+
+        {checkpointOpen && (
+          <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-sm px-4">
+            <div
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="checkpoint-title"
+              className="max-w-lg w-full max-h-[90vh] overflow-y-auto bg-white dark:bg-zinc-900 rounded-xl shadow-lg p-8 text-center space-y-4"
+            >
+              <h2 id="checkpoint-title" className="text-xl font-bold text-zinc-900 dark:text-zinc-50">
+                {blockLabel} Result
+              </h2>
+              <p className="text-4xl font-bold text-zinc-900 dark:text-zinc-50">
+                {blockScore.marks.toFixed(2)}{" "}
+                <span className="text-lg font-normal text-zinc-500">/ {blockQuestions.length}</span>
+              </p>
+              <div className="flex justify-center gap-6 text-sm font-medium">
+                <span className="text-green-600">Correct: {blockScore.correct}</span>
+                <span className="text-red-600">Wrong: {blockScore.wrong}</span>
+                <span className="text-zinc-500">Skipped: {blockScore.skipped}</span>
+              </div>
+              {blockScore.correct < blockQuestions.length && (
+                <div className="space-y-2 text-left">
+                  <p className="text-xs text-zinc-500">Wrong (red) and skipped (grey). Tap one to go back to it.</p>
+                  <div className="flex flex-wrap gap-2 max-h-48 overflow-y-auto">
+                    {blockQuestions.map((qq, i) => {
+                      const a = answers[qq.id];
+                      if (a === qq.correctAnswer) return null;
+                      return (
+                        <button
+                          key={qq.id}
+                          onClick={() => {
+                            setCurrent(blockStart + i);
+                            setCheckpointOpen(false);
+                          }}
+                          className={`h-8 w-9 rounded text-xs font-medium ${
+                            a
+                              ? "bg-red-500 text-white"
+                              : "bg-zinc-200 dark:bg-zinc-700 text-zinc-700 dark:text-zinc-200"
+                          }`}
+                        >
+                          {blockStart + i + 1}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+              <button
+                onClick={() => {
+                  if (atCheckpoint) setCurrent(blockEnd);
+                  setCheckpointOpen(false);
+                }}
+                className="w-full rounded-full bg-zinc-900 dark:bg-zinc-50 text-white dark:text-black font-medium py-3 hover:opacity-90 transition"
+              >
+                {atCheckpoint ? `Continue to Q${blockEnd + 1}` : "Back to Test"}
+              </button>
             </div>
           </div>
         )}
