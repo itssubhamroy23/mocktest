@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 1,
+    "question": "Simplify the Boolean expression A + A'B.",
+    "options": {
+      "A": "A + B",
+      "B": "AB",
+      "C": "A' + B",
+      "D": "A + AB"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 2,
+    "question": "What is the 2's complement representation of -13 using 8 bits?",
+    "options": {
+      "A": "00001101",
+      "B": "11110010",
+      "C": "11110011",
+      "D": "10001101"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 3,
+    "question": "How many select lines are required for a 16-to-1 multiplexer?",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "16",
+      "D": "4"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 4,
+    "question": "Which flip-flop toggles its state when both J and K are 1?",
+    "options": {
+      "A": "SR flip-flop",
+      "B": "JK flip-flop",
+      "C": "D flip-flop",
+      "D": "T flip-flop only when T is 0"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 5,
+    "question": "What is the decimal equivalent of hexadecimal 3A?",
+    "options": {
+      "A": "58",
+      "B": "48",
+      "C": "52",
+      "D": "62"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 6,
+    "question": "Which CPU component performs arithmetic and logical operations?",
+    "options": {
+      "A": "Program counter",
+      "B": "Memory address register",
+      "C": "Arithmetic Logic Unit",
+      "D": "Instruction register"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 7,
+    "question": "Which register holds the address of the next instruction to be fetched?",
+    "options": {
+      "A": "Accumulator",
+      "B": "Program counter",
+      "C": "Instruction register",
+      "D": "Memory data register"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 8,
+    "question": "In immediate addressing mode, the operand is:",
+    "options": {
+      "A": "Stored only on disk",
+      "B": "Always located at the address in a register",
+      "C": "Stored in the stack",
+      "D": "Specified directly in the instruction"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 9,
+    "question": "A direct-mapped cache has a capacity of 8 KB and a block size of 32 bytes. How many cache lines does it contain?",
+    "options": {
+      "A": "128",
+      "B": "256",
+      "C": "512",
+      "D": "1024"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 10,
+    "question": "Which technique allows data transfer between an I/O device and memory without requiring the CPU to manage every individual transfer?",
+    "options": {
+      "A": "Polling",
+      "B": "Instruction decoding",
+      "C": "Direct Memory Access",
+      "D": "Cache mapping"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 11,
+    "question": "What is the output of the following C statement: printf(\"%d\", 7 / 2);",
+    "options": {
+      "A": "3",
+      "B": "3.5",
+      "C": "4",
+      "D": "Compilation error"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 12,
+    "question": "Which C function dynamically allocates memory and initialises the allocated bytes to zero?",
+    "options": {
+      "A": "malloc()",
+      "B": "realloc()",
+      "C": "free()",
+      "D": "calloc()"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 13,
+    "question": "Which data structure follows the FIFO principle?",
+    "options": {
+      "A": "Stack",
+      "B": "Queue",
+      "C": "Binary heap",
+      "D": "Recursive call stack"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 14,
+    "question": "What is the worst-case time complexity of searching for a key in a binary search tree that has become skewed?",
+    "options": {
+      "A": "O(1)",
+      "B": "O(log n)",
+      "C": "O(n)",
+      "D": "O(n log n)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 15,
+    "question": "Which traversal of a binary search tree visits keys in ascending order?",
+    "options": {
+      "A": "Inorder",
+      "B": "Preorder",
+      "C": "Postorder",
+      "D": "Level order"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 16,
+    "question": "What is the worst-case time complexity of inserting an element into a binary heap?",
+    "options": {
+      "A": "O(1)",
+      "B": "O(n)",
+      "C": "O(n log n)",
+      "D": "O(log n)"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 17,
+    "question": "Which algorithm finds shortest paths from a source vertex in a graph with non-negative edge weights?",
+    "options": {
+      "A": "Kruskal's algorithm",
+      "B": "Dijkstra's algorithm",
+      "C": "Prim's algorithm",
+      "D": "Topological sorting only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 18,
+    "question": "What is the worst-case time complexity of merge sort?",
+    "options": {
+      "A": "O(n)",
+      "B": "O(log n)",
+      "C": "O(n log n)",
+      "D": "O(n^2)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 19,
+    "question": "Which collision-resolution technique stores colliding hash-table entries in a linked list associated with a bucket?",
+    "options": {
+      "A": "Separate chaining",
+      "B": "Binary search",
+      "C": "Heapification",
+      "D": "Merge partitioning"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 20,
+    "question": "Which algorithm is commonly used to construct a minimum spanning tree?",
+    "options": {
+      "A": "Floyd-Warshall",
+      "B": "Bellman-Ford",
+      "C": "Binary search",
+      "D": "Kruskal's algorithm"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 21,
+    "question": "Which machine recognises regular languages?",
+    "options": {
+      "A": "Pushdown automaton only",
+      "B": "Finite automaton",
+      "C": "Linear bounded automaton only",
+      "D": "Unrestricted grammar only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 22,
+    "question": "Which language is not regular?",
+    "options": {
+      "A": "All strings over {0,1}",
+      "B": "Strings ending in 01",
+      "C": "{a^n b^n | n >= 0}",
+      "D": "Strings containing only a's"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 23,
+    "question": "Which computational model uses a stack as auxiliary memory?",
+    "options": {
+      "A": "Pushdown automaton",
+      "B": "Deterministic finite automaton",
+      "C": "Combinational circuit",
+      "D": "Simple encoder"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 24,
+    "question": "The pumping lemma for regular languages is commonly used to:",
+    "options": {
+      "A": "Prove that every language is regular",
+      "B": "Minimise a context-free grammar",
+      "C": "Calculate a shortest path",
+      "D": "Prove that certain languages are not regular"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 25,
+    "question": "Which problem is undecidable for general Turing machines?",
+    "options": {
+      "A": "Converting binary to decimal",
+      "B": "The halting problem",
+      "C": "Sorting a finite array",
+      "D": "Evaluating a finite arithmetic expression"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 26,
+    "question": "Which compiler phase converts a stream of characters into tokens?",
+    "options": {
+      "A": "Lexical analysis",
+      "B": "Syntax analysis",
+      "C": "Code generation",
+      "D": "Linking"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 27,
+    "question": "Which parsing technique is a bottom-up parsing method?",
+    "options": {
+      "A": "Recursive descent",
+      "B": "Predictive parsing",
+      "C": "Shift-reduce parsing",
+      "D": "Top-down backtracking"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 28,
+    "question": "What is the primary purpose of a compiler symbol table?",
+    "options": {
+      "A": "Store network routes",
+      "B": "Store only machine instructions",
+      "C": "Schedule processes",
+      "D": "Store information about identifiers and their attributes"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 29,
+    "question": "Which compiler optimisation eliminates repeated evaluation of the same expression when its operands have not changed?",
+    "options": {
+      "A": "Loop unrolling",
+      "B": "Common subexpression elimination",
+      "C": "Code expansion",
+      "D": "Instruction decoding"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 30,
+    "question": "Which analysis determines whether a variable's current value may be used in the future?",
+    "options": {
+      "A": "Lexical analysis",
+      "B": "Constant folding",
+      "C": "Liveness analysis",
+      "D": "Syntax recovery"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 31,
+    "question": "Which operating-system mechanism provides a controlled interface for requesting kernel services?",
+    "options": {
+      "A": "System call",
+      "B": "Cache line",
+      "C": "Compiler token",
+      "D": "Database index"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 32,
+    "question": "Which of the following is a necessary condition for deadlock?",
+    "options": {
+      "A": "Unlimited resources",
+      "B": "Guaranteed pre-emption",
+      "C": "No resource sharing",
+      "D": "Circular wait"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 33,
+    "question": "Which algorithm is associated with deadlock avoidance?",
+    "options": {
+      "A": "Kruskal's algorithm",
+      "B": "Banker's algorithm",
+      "C": "Merge sort",
+      "D": "Binary search"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 34,
+    "question": "What is a page fault?",
+    "options": {
+      "A": "An arithmetic overflow",
+      "B": "A CPU scheduling decision",
+      "C": "A reference to a virtual-memory page that is not currently present in physical memory",
+      "D": "A file-system directory entry"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 35,
+    "question": "Which page-replacement algorithm replaces the page that has not been used for the longest time in the past?",
+    "options": {
+      "A": "LRU",
+      "B": "FCFS",
+      "C": "Round Robin",
+      "D": "Shortest Job First"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 36,
+    "question": "Which file-allocation method supports direct access through an index containing pointers to file blocks?",
+    "options": {
+      "A": "Contiguous allocation",
+      "B": "Pure sequential allocation",
+      "C": "Linked allocation only",
+      "D": "Indexed allocation"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 37,
+    "question": "Which relational algebra operation selects rows that satisfy a specified condition?",
+    "options": {
+      "A": "Projection",
+      "B": "Selection",
+      "C": "Rename",
+      "D": "Cartesian product"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 38,
+    "question": "Which normal form requires every non-trivial functional dependency X -> Y to have X as a superkey?",
+    "options": {
+      "A": "1NF",
+      "B": "2NF",
+      "C": "BCNF",
+      "D": "4NF"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 39,
+    "question": "Which SQL clause filters groups after aggregate calculations?",
+    "options": {
+      "A": "HAVING",
+      "B": "WHERE",
+      "C": "FROM",
+      "D": "DISTINCT"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 40,
+    "question": "Which ACID property ensures that a committed transaction's changes survive a system failure, subject to the system's guarantees?",
+    "options": {
+      "A": "Atomicity",
+      "B": "Consistency",
+      "C": "Isolation",
+      "D": "Durability"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 41,
+    "question": "Which index structure is commonly used to support efficient database range queries?",
+    "options": {
+      "A": "Stack",
+      "B": "B+ tree",
+      "C": "Queue",
+      "D": "Finite automaton"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 42,
+    "question": "A schedule's precedence graph is acyclic. What does this establish for conflict serialisability?",
+    "options": {
+      "A": "The schedule is necessarily deadlocked",
+      "B": "The schedule cannot contain reads",
+      "C": "The schedule is conflict-serialisable",
+      "D": "Every transaction must be read-only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 43,
+    "question": "Which OSI layer is responsible for framing and media access control?",
+    "options": {
+      "A": "Data Link layer",
+      "B": "Session layer",
+      "C": "Presentation layer",
+      "D": "Application layer"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 44,
+    "question": "Which protocol maps an IPv4 address to a hardware address on a local network?",
+    "options": {
+      "A": "DNS",
+      "B": "ICMP",
+      "C": "DHCP",
+      "D": "ARP"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 45,
+    "question": "How many usable host addresses are available in a conventional IPv4 /26 subnet?",
+    "options": {
+      "A": "32",
+      "B": "62",
+      "C": "64",
+      "D": "126"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 46,
+    "question": "Which transport-layer protocol does not provide built-in reliable, ordered delivery?",
+    "options": {
+      "A": "TCP",
+      "B": "TLS",
+      "C": "UDP",
+      "D": "HTTP"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 47,
+    "question": "Which technique reduces congestion by controlling the rate at which a sender injects packets into a network?",
+    "options": {
+      "A": "Congestion control",
+      "B": "Character encoding",
+      "C": "Syntax analysis",
+      "D": "Memory compaction"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 48,
+    "question": "Which switching method establishes a dedicated communication path for the duration of a connection?",
+    "options": {
+      "A": "Datagram packet switching",
+      "B": "Store-and-forward packet switching only",
+      "C": "Flooding",
+      "D": "Circuit switching"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 49,
+    "question": "Which network device commonly forwards Ethernet frames using MAC addresses?",
+    "options": {
+      "A": "DNS resolver",
+      "B": "Ethernet switch",
+      "C": "Application server only",
+      "D": "Modem only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 50,
+    "question": "Which application-layer protocol is commonly used to transfer files between networked systems?",
+    "options": {
+      "A": "ARP",
+      "B": "ICMP",
+      "C": "FTP",
+      "D": "DHCP"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 51,
+    "question": "Which Boolean gate produces 1 only when its two binary inputs differ?",
+    "options": {
+      "A": "XOR",
+      "B": "AND",
+      "C": "NOR",
+      "D": "XNOR"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 52,
+    "question": "Which Boolean expression is equivalent to NOT(A AND B)?",
+    "options": {
+      "A": "NOT A AND NOT B",
+      "B": "A OR B",
+      "C": "A AND NOT B",
+      "D": "NOT A OR NOT B"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 53,
+    "question": "A 4-bit unsigned binary number can represent which range of integers?",
+    "options": {
+      "A": "-8 to 7",
+      "B": "0 to 15",
+      "C": "0 to 16",
+      "D": "-15 to 15"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 54,
+    "question": "How many flip-flops are required for a binary counter with 64 distinct states?",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "8"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 55,
+    "question": "Which circuit converts an n-bit input into one of up to 2^n output lines?",
+    "options": {
+      "A": "Decoder",
+      "B": "Multiplexer",
+      "C": "Full adder",
+      "D": "Comparator"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 56,
+    "question": "Which architecture conventionally uses separate instruction and data memories?",
+    "options": {
+      "A": "Von Neumann architecture",
+      "B": "Stack architecture only",
+      "C": "Distributed architecture only",
+      "D": "Harvard architecture"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 57,
+    "question": "Which pipeline hazard arises when an instruction depends on a result that an earlier instruction has not yet produced?",
+    "options": {
+      "A": "Control hazard",
+      "B": "Data hazard",
+      "C": "Power hazard",
+      "D": "Address-space hazard"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 58,
+    "question": "Which technique can reduce pipeline stalls caused by a data dependency?",
+    "options": {
+      "A": "Disk defragmentation",
+      "B": "File compression",
+      "C": "Operand forwarding",
+      "D": "Network address translation"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 59,
+    "question": "Which C operator accesses a structure member through a pointer?",
+    "options": {
+      "A": "->",
+      "B": "::",
+      "C": ".",
+      "D": "&&"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 60,
+    "question": "What is the average-case time complexity of inserting a key into a well-designed hash table?",
+    "options": {
+      "A": "O(log n)",
+      "B": "O(n log n)",
+      "C": "O(n^2)",
+      "D": "O(1)"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 61,
+    "question": "Which graph traversal uses a queue to explore vertices level by level?",
+    "options": {
+      "A": "Depth-First Search",
+      "B": "Breadth-First Search",
+      "C": "Topological sorting in every implementation",
+      "D": "Kruskal's algorithm"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 62,
+    "question": "Which shortest-path algorithm can handle negative edge weights and detect reachable negative-weight cycles?",
+    "options": {
+      "A": "Prim's algorithm",
+      "B": "Dijkstra's algorithm",
+      "C": "Bellman-Ford algorithm",
+      "D": "Kruskal's algorithm"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 63,
+    "question": "Which algorithm-design technique is characterised by solving overlapping subproblems and storing their results?",
+    "options": {
+      "A": "Dynamic programming",
+      "B": "Linear probing",
+      "C": "Lexical analysis",
+      "D": "Direct addressing only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 64,
+    "question": "What is the worst-case time complexity of quicksort?",
+    "options": {
+      "A": "O(1)",
+      "B": "O(log n)",
+      "C": "O(n log n)",
+      "D": "O(n^2)"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 65,
+    "question": "Which statement about regular languages is correct?",
+    "options": {
+      "A": "They cannot be represented by finite automata",
+      "B": "They are closed under union and complement",
+      "C": "They require a stack in every recogniser",
+      "D": "They are all finite"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 66,
+    "question": "Which statement correctly describes a deterministic finite automaton?",
+    "options": {
+      "A": "It requires an unbounded stack",
+      "B": "It can have multiple transitions for the same state and input symbol",
+      "C": "For each state and input symbol, it has exactly one transition",
+      "D": "It cannot contain accepting states"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 67,
+    "question": "Which language class is generated by context-free grammars?",
+    "options": {
+      "A": "Context-free languages",
+      "B": "Only finite languages",
+      "C": "Only regular languages",
+      "D": "Only undecidable languages"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 68,
+    "question": "Which parsing strategy constructs a leftmost derivation while reading input from left to right?",
+    "options": {
+      "A": "Bottom-up parsing",
+      "B": "Shift-reduce parsing",
+      "C": "Operator precedence parsing only",
+      "D": "Top-down parsing"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 69,
+    "question": "Which compiler optimisation replaces variables with known constant values where valid?",
+    "options": {
+      "A": "Deadlock detection",
+      "B": "Constant propagation",
+      "C": "Page replacement",
+      "D": "Instruction pipelining"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 70,
+    "question": "Which compiler representation commonly stores an operation, two operands, and a result in separate fields?",
+    "options": {
+      "A": "Routing table",
+      "B": "Page table",
+      "C": "Quadruple representation",
+      "D": "Hash bucket only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 71,
+    "question": "Which mechanism allows processes to communicate through a shared region of memory?",
+    "options": {
+      "A": "Shared memory",
+      "B": "Binary search",
+      "C": "Instruction decoding",
+      "D": "Cache replacement"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 72,
+    "question": "Which synchronisation primitive can control access to a shared resource using a counter?",
+    "options": {
+      "A": "Program counter",
+      "B": "Memory address register",
+      "C": "Instruction register",
+      "D": "Semaphore"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 73,
+    "question": "What is thrashing in a virtual-memory system?",
+    "options": {
+      "A": "Excessive CPU arithmetic",
+      "B": "Excessive paging that reduces useful execution",
+      "C": "A successful context switch",
+      "D": "A method of file compression"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 74,
+    "question": "Which scheduling algorithm generally selects the process with the smallest estimated next CPU burst?",
+    "options": {
+      "A": "Round Robin",
+      "B": "First Come First Served",
+      "C": "Shortest Job First",
+      "D": "Random scheduling"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 75,
+    "question": "Which SQL join returns rows that satisfy the join condition in both tables?",
+    "options": {
+      "A": "INNER JOIN",
+      "B": "CROSS JOIN",
+      "C": "FULL OUTER JOIN",
+      "D": "Unconditional Cartesian product only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 76,
+    "question": "Which concurrency anomaly occurs when a transaction reads data written by another transaction that has not committed?",
+    "options": {
+      "A": "Durable commit",
+      "B": "Phantom-free execution",
+      "C": "Checkpointing",
+      "D": "Dirty read"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 77,
+    "question": "Which IP address is a private IPv4 address?",
+    "options": {
+      "A": "8.8.8.8",
+      "B": "192.168.10.5",
+      "C": "1.1.1.1",
+      "D": "203.0.113.200"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 78,
+    "question": "Which protocol is used to report network-layer error and diagnostic information?",
+    "options": {
+      "A": "SMTP",
+      "B": "FTP",
+      "C": "ICMP",
+      "D": "HTTP"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 79,
+    "question": "Which protocol is commonly used to retrieve email while keeping messages synchronised across multiple devices?",
+    "options": {
+      "A": "IMAP",
+      "B": "ARP",
+      "C": "ICMP",
+      "D": "DHCP"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 80,
+    "question": "Which device connects different IP networks and forwards packets using routing information?",
+    "options": {
+      "A": "Repeater",
+      "B": "Hub",
+      "C": "Ethernet switch operating only at Layer 2",
+      "D": "Router"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 81,
+    "question": "Which Boolean identity is represented by A + AB = A?",
+    "options": {
+      "A": "Complement law",
+      "B": "Absorption law",
+      "C": "Associative law",
+      "D": "De Morgan's theorem"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 82,
+    "question": "What is the principal purpose of a Karnaugh map?",
+    "options": {
+      "A": "Store sequential data",
+      "B": "Perform network routing",
+      "C": "Minimise Boolean expressions",
+      "D": "Schedule operating-system processes"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 83,
+    "question": "Which memory hierarchy level is typically closest to the CPU core?",
+    "options": {
+      "A": "L1 cache",
+      "B": "Secondary storage",
+      "C": "Optical disk",
+      "D": "Magnetic tape"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 84,
+    "question": "Which CPU unit coordinates instruction execution and generates control signals?",
+    "options": {
+      "A": "Arithmetic Logic Unit",
+      "B": "Cache data array",
+      "C": "Memory data register only",
+      "D": "Control unit"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 85,
+    "question": "What is the worst-case time complexity of inserting a node at the beginning of a singly linked list when its head pointer is available?",
+    "options": {
+      "A": "O(n)",
+      "B": "O(1)",
+      "C": "O(log n)",
+      "D": "O(n log n)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 86,
+    "question": "Which sorting algorithm repeatedly selects the smallest remaining element and places it at the next position?",
+    "options": {
+      "A": "Merge sort",
+      "B": "Heap sort",
+      "C": "Selection sort",
+      "D": "Quicksort"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 87,
+    "question": "Which problem is a classic application of a greedy algorithm?",
+    "options": {
+      "A": "Activity selection with compatible intervals",
+      "B": "General halting-problem decision",
+      "C": "Arbitrary program equivalence",
+      "D": "Every instance of the travelling salesperson problem"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 88,
+    "question": "Which graph algorithm finds all-pairs shortest paths using dynamic programming?",
+    "options": {
+      "A": "Prim's algorithm",
+      "B": "Kruskal's algorithm",
+      "C": "Depth-First Search",
+      "D": "Floyd-Warshall algorithm"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 89,
+    "question": "Which formal language model is equivalent in expressive power to a context-free grammar?",
+    "options": {
+      "A": "Deterministic finite automaton",
+      "B": "Pushdown automaton",
+      "C": "Combinational circuit",
+      "D": "Simple encoder"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 90,
+    "question": "Which runtime structure commonly stores return addresses and local variables for active function calls?",
+    "options": {
+      "A": "Routing table",
+      "B": "B+ tree",
+      "C": "Call stack",
+      "D": "Cache directory"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 91,
+    "question": "Which system-call operation is commonly used in Unix-like systems to create a child process?",
+    "options": {
+      "A": "fork()",
+      "B": "strlen()",
+      "C": "malloc()",
+      "D": "strcmp()"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 92,
+    "question": "Which file-system allocation method stores a file's data blocks in consecutive disk locations?",
+    "options": {
+      "A": "Indexed allocation",
+      "B": "Linked allocation",
+      "C": "Hashed allocation",
+      "D": "Contiguous allocation"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 93,
+    "question": "Which relational database property requires that each attribute value be atomic under the traditional relational model?",
+    "options": {
+      "A": "BCNF",
+      "B": "First Normal Form",
+      "C": "Fourth Normal Form",
+      "D": "Serialisability"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 94,
+    "question": "Which SQL command removes a table definition and its stored data?",
+    "options": {
+      "A": "SELECT",
+      "B": "UPDATE",
+      "C": "DROP TABLE",
+      "D": "INSERT"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 95,
+    "question": "Which protocol is commonly used for secure remote command-line access?",
+    "options": {
+      "A": "SSH",
+      "B": "Telnet without encryption",
+      "C": "TFTP",
+      "D": "ARP"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 96,
+    "question": "Which network service translates private internal addresses to a public address or address pool?",
+    "options": {
+      "A": "DNS",
+      "B": "SMTP",
+      "C": "ICMP",
+      "D": "NAT"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 97,
+    "question": "Which transmission medium carries data as pulses of light?",
+    "options": {
+      "A": "Coaxial cable",
+      "B": "Optical fibre",
+      "C": "Twisted-pair copper cable",
+      "D": "Ordinary telephone wire only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 98,
+    "question": "Which technique enables a compiler to move a loop-invariant computation outside a loop?",
+    "options": {
+      "A": "Deadlock detection",
+      "B": "Lexical tokenisation",
+      "C": "Loop-invariant code motion",
+      "D": "Page replacement"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 99,
+    "question": "Which addressing notation specifies an IPv4 network prefix length of 24 bits?",
+    "options": {
+      "A": "/24",
+      "B": "/8",
+      "C": "/16",
+      "D": "/32"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 100,
+    "question": "Which HTTP status code indicates that the requested resource was not found?",
+    "options": {
+      "A": "200",
+      "B": "301",
+      "C": "500",
+      "D": "404"
+    },
+    "correctAnswer": "D"
+  }
+]

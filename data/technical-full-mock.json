@@ -1,0 +1,6811 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following features of OOP would indicate code reusability?",
+    "options": {
+      "A": "Polymorphism",
+      "B": "Abstraction",
+      "C": "Inheritance",
+      "D": "Encapsulation"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 2,
+    "question": "A constructor",
+    "options": {
+      "A": "may consist of a return type",
+      "B": "does not consist of any return type",
+      "C": "has some return type",
+      "D": "of a derived class has a return type"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is/are automatically added to every class, if we do not write our own?",
+    "options": {
+      "A": "Copy constructor",
+      "B": "Assignment operator",
+      "C": "Constructor without any parameter",
+      "D": "All of the above"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 4,
+    "question": "The access specifier(s) that is/are the most secure during inheritance is/are",
+    "options": {
+      "A": "protected",
+      "B": "private",
+      "C": "private and default",
+      "D": "default"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 5,
+    "question": "Which language does not support polymorphism but supports classes?",
+    "options": {
+      "A": "Ada",
+      "B": "C++",
+      "C": "Java",
+      "D": "Smalltalk"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 6,
+    "question": "Prime attribute of a relation schema R is an attribute that appears",
+    "options": {
+      "A": "in all candidate keys of R",
+      "B": "in some candidate keys of R",
+      "C": "in foreign key of R",
+      "D": "only in the primary key of R"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 7,
+    "question": "Which of the following is not a feature of DBMS?",
+    "options": {
+      "A": "Minimum duplication and redundancy of data",
+      "B": "High level of security",
+      "C": "Single-user access only",
+      "D": "Supports ACID property"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 8,
+    "question": "What is information about data called?",
+    "options": {
+      "A": "Hyperdata",
+      "B": "Teradata",
+      "C": "Metadata",
+      "D": "Relations"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 9,
+    "question": "Which one of the options given below refers to the degree (or arity) of relation in relational database system?",
+    "options": {
+      "A": "Number of attributes of its relation schema",
+      "B": "Number of tuples stored in the relation",
+      "C": "Number of entries in the relation",
+      "D": "Number of distinct domains of its relation schema"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 10,
+    "question": "For a database relation R (a, b, c, d) where the domains of a, b, c, d include only atomic values, only the following functional dependencies and those that can be inferred from them hold: a → c, b → d. The relation is in",
+    "options": {
+      "A": "first normal form but not in second normal form",
+      "B": "second normal form but not in third normal form",
+      "C": "third normal form",
+      "D": "All of the above"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 11,
+    "question": "____ is a hardware component that is most important for the operation of a database management system.",
+    "options": {
+      "A": "Microphone",
+      "B": "High speed, large capacity disk to store data",
+      "C": "High resolution video display",
+      "D": "Printer"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 12,
+    "question": "The DBMS acts as an interface between ____ and ____ of an enterprise-class system.",
+    "options": {
+      "A": "data, DBMS",
+      "B": "application, SQL",
+      "C": "database application, database",
+      "D": "user, software"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 13,
+    "question": "Which of the following commands is used to remove a relation from an SQL?",
+    "options": {
+      "A": "Drop table",
+      "B": "Delete",
+      "C": "Purge",
+      "D": "Remove"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 14,
+    "question": "Which of the following commands is correct to delete the values in the relation teaches?",
+    "options": {
+      "A": "Delete from teaches;",
+      "B": "Delete from teaches where Id = 'Null';",
+      "C": "Remove table teaches;",
+      "D": "Drop table teaches;"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 15,
+    "question": "Which one of the following statements possibly contains the error?",
+    "options": {
+      "A": "Select * from emp where empid=10003;",
+      "B": "Select empid from emp where empid=10006;",
+      "C": "Select empid from emp;",
+      "D": "Select empid where empid=1009 and Lastname = 'GELLER';"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 16,
+    "question": "In a strict two-phase locking protocol",
+    "options": {
+      "A": "all the exclusive locks held by the transaction are released when the transaction is completed",
+      "B": "all the shared locks held by the transaction are released when the transaction is completed",
+      "C": "Both (A) and (B)",
+      "D": "None of the above"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 17,
+    "question": "Memory management technique in which a system stores and retrieves data from secondary storage for use in main memory is called",
+    "options": {
+      "A": "fragmentation",
+      "B": "paging",
+      "C": "mapping",
+      "D": "None of the above"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 18,
+    "question": "____ operations do not preserve non-matched tuples.",
+    "options": {
+      "A": "Left outer join",
+      "B": "Inner join",
+      "C": "Natural join",
+      "D": "Right outer join"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 19,
+    "question": "Why is the following statement erroneous? SELECT dept_name, ID, avg(salary) FROM instructor GROUP BY dept_name;",
+    "options": {
+      "A": "Dept_id should not be used in group by clause",
+      "B": "Group by clause is not valid in this query",
+      "C": "Avg(salary) should not be selected",
+      "D": "None of the above"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 20,
+    "question": "The ability to query data as well as insert, delete and alter tuples is offered by",
+    "options": {
+      "A": "TCL (Transaction Control Language)",
+      "B": "DCL (Data Control Language)",
+      "C": "DDL (Data Definition Language)",
+      "D": "DML (Data Manipulation Language)"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 21,
+    "question": "____ is a set of one or more attributes taken collectively to uniquely identify a record.",
+    "options": {
+      "A": "Primary key",
+      "B": "Foreign key",
+      "C": "Superkey",
+      "D": "Candidate key"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 22,
+    "question": "CPU fetches the instruction from memory according to the value of",
+    "options": {
+      "A": "program counter",
+      "B": "status register",
+      "C": "instruction register",
+      "D": "program status word"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 23,
+    "question": "In operating system, which of the following is/are CPU scheduling algorithm(s)?",
+    "options": {
+      "A": "Priority",
+      "B": "Round-robin",
+      "C": "Shortest job first",
+      "D": "All of the above"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 24,
+    "question": "The FCFS algorithm is particularly troublesome for",
+    "options": {
+      "A": "operating system",
+      "B": "multiprocessor system",
+      "C": "time-sharing system",
+      "D": "multiprogramming system"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 25,
+    "question": "If a process fails, most operating systems write the error information to a/an",
+    "options": {
+      "A": "new file",
+      "B": "another running process",
+      "C": "log file",
+      "D": "None of the above"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 26,
+    "question": "A computer system has a 36-bit virtual address space with a page size of 8 K, and 4 bytes per page table entry. How many pages are there in the virtual address space?",
+    "options": {
+      "A": "2^8",
+      "B": "2^(36−32)",
+      "C": "2^(36+32)",
+      "D": "None of the above"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 27,
+    "question": "With round-robin scheduling algorithm in a time-shared system",
+    "options": {
+      "A": "using very large time slices converts it into FCFS scheduling algorithm",
+      "B": "using very small time slices converts it into FCFS scheduling algorithm",
+      "C": "using extremely small time slices increases performance",
+      "D": "using very small time slices converts it into shortest job first algorithm"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 28,
+    "question": "Which of the following statements is/are true? I. Shortest remaining time first scheduling may cause starvation. II. Preemptive scheduling may cause starvation. III. Round-robin is better than FCFS in terms of response time.",
+    "options": {
+      "A": "I only",
+      "B": "I and III only",
+      "C": "II and III only",
+      "D": "I, II and III"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 29,
+    "question": "The operating system and the other processes are protected from being modified by an already running process because",
+    "options": {
+      "A": "every address generated by the CPU is being checked against the relocation and limit registers",
+      "B": "they have a protection algorithm",
+      "C": "they are in different memory spaces",
+      "D": "they are in different logical addresses"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 30,
+    "question": "Which data structure is used for implementing recursion?",
+    "options": {
+      "A": "Stack",
+      "B": "Queue",
+      "C": "List",
+      "D": "Array"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 31,
+    "question": "Level of node is distance from root to that node. For example, level of root is 1 and level of left and right children of root is 2. The maximum number of nodes on level i of a binary tree is",
+    "options": {
+      "A": "2^(i−1)",
+      "B": "2^i",
+      "C": "2^(i+1)",
+      "D": "2^[(i+1)/2]"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 32,
+    "question": "Suppose we are sorting an array of eight integers using quicksort, and we have just finished the first partitioning with the array looking like: 2 5 1 7 9 12 11 10. Which of the following statements is correct?",
+    "options": {
+      "A": "The pivot could be either the 7 or the 9.",
+      "B": "The pivot could be the 7, but it is not the 9.",
+      "C": "The pivot is not the 7, but it could be the 9.",
+      "D": "Neither the 7 nor the 9 is the pivot."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 33,
+    "question": "Which of the following sorting algorithms in its typical implementation gives best performance when applied on an array which is sorted or almost sorted (maximum one or two elements are misplaced)?",
+    "options": {
+      "A": "Quicksort",
+      "B": "Heapsort",
+      "C": "Merge sort",
+      "D": "Insertion sort"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 34,
+    "question": "Consider a B+ tree in which the maximum number of keys in a node is 5. What is the minimum number of keys in any non-root node?",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 35,
+    "question": "The data structure required to check whether an expression contains a balanced parenthesis is",
+    "options": {
+      "A": "queue",
+      "B": "stack",
+      "C": "tree",
+      "D": "array"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 36,
+    "question": "Which data structure is needed to convert infix notation to postfix notation?",
+    "options": {
+      "A": "Tree",
+      "B": "Branch",
+      "C": "Stack",
+      "D": "Queue"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 37,
+    "question": "What is the value of the postfix expression 6 3 2 4 + − *?",
+    "options": {
+      "A": "74",
+      "B": "−18",
+      "C": "22",
+      "D": "40"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 38,
+    "question": "Which type of data structure is a ternary heap?",
+    "options": {
+      "A": "Hash",
+      "B": "Array",
+      "C": "Priority stack",
+      "D": "Priority queue"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 39,
+    "question": "In simple chaining, what data structure is appropriate?",
+    "options": {
+      "A": "Doubly linked list",
+      "B": "Circular linked list",
+      "C": "Singly linked list",
+      "D": "Binary tree"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 40,
+    "question": "What are the outputs of the following Java code? public class array { public static void main (string args[]) { int[] arr = {1, 2, 3, 4, 5}; system.out.println(arr[2]); system.out.println(arr[4]); } }",
+    "options": {
+      "A": "4 and 2",
+      "B": "2 and 4",
+      "C": "5 and 3",
+      "D": "3 and 5"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 41,
+    "question": "What is the advantage of a hash table as a data structure?",
+    "options": {
+      "A": "Easy to implement",
+      "B": "Faster access of data",
+      "C": "Exhibits good locality of reference",
+      "D": "Very efficient for less number of entries"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 42,
+    "question": "Which of the following network devices store(s) the IP address?",
+    "options": {
+      "A": "Router",
+      "B": "Switch",
+      "C": "Both (A) and (B)",
+      "D": "None of the above"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 43,
+    "question": "Which of the following allows a router to respond to an ARP request that is intended for a remote host?",
+    "options": {
+      "A": "Gateway DP",
+      "B": "Reverse ARP (RARP)",
+      "C": "Proxy ARP",
+      "D": "Inverse ARP (IARP)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 44,
+    "question": "If you use either Telnet or FTP, which is the highest layer you are using to transmit data?",
+    "options": {
+      "A": "Application",
+      "B": "Presentation",
+      "C": "Session",
+      "D": "Transport"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 45,
+    "question": "Which of the following network devices work(s) on the data link layer of an OSI model?",
+    "options": {
+      "A": "Hub",
+      "B": "Switch",
+      "C": "Both (A) and (B)",
+      "D": "None of the above"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 46,
+    "question": "Which of the following is an example of Bluetooth?",
+    "options": {
+      "A": "Wide area network",
+      "B": "Virtual private network",
+      "C": "Local area network",
+      "D": "Personal area network"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 47,
+    "question": "How many layers are there in the ISO-OSI reference model?",
+    "options": {
+      "A": "7",
+      "B": "5",
+      "C": "4",
+      "D": "6"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 48,
+    "question": "Which one of the following is not a function of network layer?",
+    "options": {
+      "A": "Congestion control",
+      "B": "Error control",
+      "C": "Routing",
+      "D": "Internetworking"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 49,
+    "question": "Which layer provides the service to user?",
+    "options": {
+      "A": "Physical layer",
+      "B": "Presentation layer",
+      "C": "Session layer",
+      "D": "Application layer"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 50,
+    "question": "What is the term used for an endpoint of an inter-process communication flow across a computer network?",
+    "options": {
+      "A": "Port",
+      "B": "Machine",
+      "C": "Socket",
+      "D": "Pipe"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 51,
+    "question": "____ are the typical examples of static images.",
+    "options": {
+      "A": "Photographs",
+      "B": "Files",
+      "C": "Jokes",
+      "D": "Messages"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 52,
+    "question": "The process of transferring files from a web page on the Internet to your computer is called",
+    "options": {
+      "A": "uploading",
+      "B": "forwarding",
+      "C": "transferring",
+      "D": "downloading"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 53,
+    "question": "Verification of a login name and password is known as",
+    "options": {
+      "A": "configuration",
+      "B": "accessibility",
+      "C": "authentication",
+      "D": "logging in"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 54,
+    "question": "When we use single transistor we obtain which gate?",
+    "options": {
+      "A": "NOR gate",
+      "B": "OR gate",
+      "C": "NOT gate",
+      "D": "NAND gate"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 55,
+    "question": "In a bipolar transistor",
+    "options": {
+      "A": "free electrons and holes are current carriers",
+      "B": "free electrons are current carriers",
+      "C": "holes are current carriers",
+      "D": "None of the above"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 56,
+    "question": "Rectifier is a device used to",
+    "options": {
+      "A": "convert DC to AC",
+      "B": "convert AC to DC",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 57,
+    "question": "With the help of ____, we reduce the memory access time.",
+    "options": {
+      "A": "SDRAM",
+      "B": "cache",
+      "C": "heaps",
+      "D": "high capacity RAMs"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 58,
+    "question": "The most common addressing technique employed by a CPU is",
+    "options": {
+      "A": "direct",
+      "B": "indirect",
+      "C": "immediate",
+      "D": "All of the above"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 59,
+    "question": "Which of the following architectures is power efficient?",
+    "options": {
+      "A": "RISC",
+      "B": "ISA",
+      "C": "IANA",
+      "D": "CISC"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 60,
+    "question": "Which of the following bus structures is used to connect I/O devices?",
+    "options": {
+      "A": "Star bus",
+      "B": "RAM bus",
+      "C": "Single bus",
+      "D": "Multiple bus"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 61,
+    "question": "In the CPU, what is the functionality of the control unit?",
+    "options": {
+      "A": "To decode program instruction",
+      "B": "To perform logic operation",
+      "C": "To store program instruction",
+      "D": "To transfer data to primary storage"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 62,
+    "question": "What is a microprogram called that is written as the string of 1's and 0's?",
+    "options": {
+      "A": "Symbolic microprogram",
+      "B": "Symbolic microinstruction",
+      "C": "Binary microinstruction",
+      "D": "Binary microprogram"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 63,
+    "question": "Which of the following registers can interact with the secondary storage?",
+    "options": {
+      "A": "IR",
+      "B": "R0",
+      "C": "MAR",
+      "D": "PC"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 64,
+    "question": "What does the instruction → Add LOCA, R0 do?",
+    "options": {
+      "A": "Adds the values of both LOCA and R0 and stores it in R0",
+      "B": "Adds the value of LOCA with a value in accumulator and stores it in R0",
+      "C": "Adds the value of LOCA to R0 and stores in the temp register",
+      "D": "Adds the value of R0 to the address of LOCA"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 65,
+    "question": "The number of successful accesses to memory stated as a fraction is called as",
+    "options": {
+      "A": "access rate",
+      "B": "success rate",
+      "C": "hit rate",
+      "D": "miss rate"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 66,
+    "question": "Both the CISC and RISC architectures have been developed to reduce the",
+    "options": {
+      "A": "time delay",
+      "B": "semantic gap",
+      "C": "cost",
+      "D": "All of the above"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 67,
+    "question": "Which number system has a base of 16?",
+    "options": {
+      "A": "Decimal",
+      "B": "Binary",
+      "C": "Octal",
+      "D": "Hexadecimal"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 68,
+    "question": "In absolute addressing mode",
+    "options": {
+      "A": "the operand is inside the instruction",
+      "B": "the address of the operand is inside the instruction",
+      "C": "the register containing address of the operand is specified inside the instruction",
+      "D": "the location of the operand is implicit"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 69,
+    "question": "In order to read multiple bytes of a row at the same time we make use of",
+    "options": {
+      "A": "memory extension",
+      "B": "cache",
+      "C": "shift register",
+      "D": "latch"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 70,
+    "question": "The bit used to signify that the cache location is updated is",
+    "options": {
+      "A": "flag bit",
+      "B": "reference bit",
+      "C": "update bit",
+      "D": "dirty bit"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 71,
+    "question": "During a write operation, if the required block is not present in the cache, then ____ occurs.",
+    "options": {
+      "A": "write miss",
+      "B": "write latency",
+      "C": "write hit",
+      "D": "write delay"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 72,
+    "question": "Which of the following gates is equivalent to an XOR gate followed by a NOT gate?",
+    "options": {
+      "A": "NAND gate",
+      "B": "NOR gate",
+      "C": "XOR gate",
+      "D": "XNOR gate"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 73,
+    "question": "Which of the following is an example of a flip-flop?",
+    "options": {
+      "A": "AND gate",
+      "B": "OR gate",
+      "C": "XOR gate",
+      "D": "None of the above"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 74,
+    "question": "Whose operations are more faster among the following?",
+    "options": {
+      "A": "Combinational circuits",
+      "B": "Sequential circuits",
+      "C": "Latches",
+      "D": "Flip-flops"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 75,
+    "question": "The logic circuits whose outputs at any instant of time depend only on the present input but also on the past output are called",
+    "options": {
+      "A": "combinational circuits",
+      "B": "sequential circuits",
+      "C": "latches",
+      "D": "flip-flops"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 76,
+    "question": "Addition of pentavalent impurity to a semiconductor creates many",
+    "options": {
+      "A": "free electrons",
+      "B": "holes",
+      "C": "valence electrons",
+      "D": "bound electrons"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 77,
+    "question": "Which of the following statements is/are correct about the main memory of a computer?",
+    "options": {
+      "A": "In main memory, data gets lost when power is switched off.",
+      "B": "Main memory is faster than secondary memory but slower than registers.",
+      "C": "They are made up of semiconductors.",
+      "D": "All of the above"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 78,
+    "question": "The Boolean expression X = (A + B)(C + D) represents",
+    "options": {
+      "A": "two ORs ANDed together",
+      "B": "two ANDs ORed together",
+      "C": "a 4-input AND gate",
+      "D": "a 4-input OR gate"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 79,
+    "question": "In which environment we can perform the Beta testing?",
+    "options": {
+      "A": "User's and developer's end",
+      "B": "Developer's end",
+      "C": "User's end",
+      "D": "None of the above"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 80,
+    "question": "Which of the following is the first step in the software development lifecycle?",
+    "options": {
+      "A": "System design",
+      "B": "Coding",
+      "C": "System testing",
+      "D": "Preliminary investigation and analysis"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 81,
+    "question": "What does the study of an existing system refer to?",
+    "options": {
+      "A": "Details of DFD",
+      "B": "Feasibility study",
+      "C": "System analysis",
+      "D": "System planning"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 82,
+    "question": "What does RAD stand for?",
+    "options": {
+      "A": "Rapid Application Document",
+      "B": "Rapid Application Development",
+      "C": "Relative Application Development",
+      "D": "None of the above"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 83,
+    "question": "During the boot process, the ____ looks for the system files.",
+    "options": {
+      "A": "CD",
+      "B": "BIOS",
+      "C": "CPU",
+      "D": "DVD"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 84,
+    "question": "The resolution of a monitor is measured in",
+    "options": {
+      "A": "megabits",
+      "B": "Hz",
+      "C": "dots per inch (DPI)",
+      "D": "inches (diagonal)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 85,
+    "question": "Which of the following components of CPU performs arithmetic operations such as addition, subtraction, division and multiplication, and logic operations such as AND, OR and NOT?",
+    "options": {
+      "A": "CU",
+      "B": "ALU",
+      "C": "Both (A) and (B)",
+      "D": "Register"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 86,
+    "question": "Which of the following components of CPU controls input/output devices, generates control signals to the other components of the computer such as read and write signals, and performs the execution of instruction?",
+    "options": {
+      "A": "ALU",
+      "B": "Accumulator",
+      "C": "Control unit",
+      "D": "Both (A) and (C)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 87,
+    "question": "Suppose that a process is in a 'Blocked' state waiting for some I/O services. When the service is completed, it goes to the",
+    "options": {
+      "A": "terminated state",
+      "B": "suspended state",
+      "C": "running state",
+      "D": "ready state"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 88,
+    "question": "Which of the following is true about microprocessor?",
+    "options": {
+      "A": "It has an internal memory",
+      "B": "It has interfacing circuits",
+      "C": "It contains ALU, CU and registers",
+      "D": "It uses Harvard architecture"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 89,
+    "question": "What does the control unit generate to control other units?",
+    "options": {
+      "A": "Transfer signals",
+      "B": "Command signals",
+      "C": "Control signals",
+      "D": "Timing signals"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 90,
+    "question": "____ is a document commonly written in HyperText Markup Language (HTML) that is accessible through the Internet or other network using an Internet browser.",
+    "options": {
+      "A": "Word",
+      "B": "Web page",
+      "C": "Website",
+      "D": "Windows"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 91,
+    "question": "Which of the following devices forwards packets between networks by processing the routing information included in the packet?",
+    "options": {
+      "A": "Firewall",
+      "B": "Bridge",
+      "C": "Hub",
+      "D": "Router"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 92,
+    "question": "What is the full form of OSI?",
+    "options": {
+      "A": "Optical Service Implementation",
+      "B": "Open Service Internet",
+      "C": "Open System Interconnection",
+      "D": "Operating System Interface"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 93,
+    "question": "Which of the following is/are type(s) of microprocessor?",
+    "options": {
+      "A": "CISC",
+      "B": "RISC",
+      "C": "EPIC",
+      "D": "All of the above"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 94,
+    "question": "When a collection of various computers appears as a single coherent system to its clients, what is this called?",
+    "options": {
+      "A": "Mail system",
+      "B": "Networking system",
+      "C": "Computer network",
+      "D": "Distributed system"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 95,
+    "question": "The chip can be disabled or cut off from an external connection using",
+    "options": {
+      "A": "ACPT",
+      "B": "RESET",
+      "C": "LOCK",
+      "D": "Chip select"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 96,
+    "question": "Which of the following tags is used to insert graphics on the web page?",
+    "options": {
+      "A": "<IMAGE>",
+      "B": "<IMAGES>",
+      "C": "<IMG>",
+      "D": "<GRAPHICS>"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 97,
+    "question": "Which of the following is used to specify the subscript of text using CSS?",
+    "options": {
+      "A": "Vertical align : Sub",
+      "B": "Vertical align : Super",
+      "C": "Vertical align : Subscript",
+      "D": "None of the above"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 98,
+    "question": "Which of the following is true?",
+    "options": {
+      "A": "Every instruction has two parts, i.e., opcode and operand",
+      "B": "MOV B, C is a two-byte instruction",
+      "C": "MVI A, 90H is a three-byte instruction",
+      "D": "The maximum number of T-states possible for the execution of an instruction is 16"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 99,
+    "question": "Simplify the Boolean expression A + A'B.",
+    "options": {
+      "A": "A + B",
+      "B": "AB",
+      "C": "A' + B",
+      "D": "A + AB"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 100,
+    "question": "What is the 2's complement representation of -13 using 8 bits?",
+    "options": {
+      "A": "00001101",
+      "B": "11110010",
+      "C": "11110011",
+      "D": "10001101"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 101,
+    "question": "How many select lines are required for a 16-to-1 multiplexer?",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "16",
+      "D": "4"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 102,
+    "question": "What is the decimal equivalent of hexadecimal 3A?",
+    "options": {
+      "A": "58",
+      "B": "48",
+      "C": "52",
+      "D": "62"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 103,
+    "question": "A direct-mapped cache has a capacity of 8 KB and a block size of 32 bytes. How many cache lines does it contain?",
+    "options": {
+      "A": "128",
+      "B": "256",
+      "C": "512",
+      "D": "1024"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 104,
+    "question": "What is the output of the following C statement: printf(\"%d\", 7 / 2);",
+    "options": {
+      "A": "3",
+      "B": "3.5",
+      "C": "4",
+      "D": "Compilation error"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 105,
+    "question": "Which C function dynamically allocates memory and initialises the allocated bytes to zero?",
+    "options": {
+      "A": "malloc()",
+      "B": "realloc()",
+      "C": "free()",
+      "D": "calloc()"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 106,
+    "question": "What is the worst-case time complexity of searching for a key in a binary search tree that has become skewed?",
+    "options": {
+      "A": "O(1)",
+      "B": "O(log n)",
+      "C": "O(n)",
+      "D": "O(n log n)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 107,
+    "question": "What is the worst-case time complexity of inserting an element into a binary heap?",
+    "options": {
+      "A": "O(1)",
+      "B": "O(n)",
+      "C": "O(n log n)",
+      "D": "O(log n)"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 108,
+    "question": "Which algorithm finds shortest paths from a source vertex in a graph with non-negative edge weights?",
+    "options": {
+      "A": "Kruskal's algorithm",
+      "B": "Dijkstra's algorithm",
+      "C": "Prim's algorithm",
+      "D": "Topological sorting only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 109,
+    "question": "Which algorithm is commonly used to construct a minimum spanning tree?",
+    "options": {
+      "A": "Floyd-Warshall",
+      "B": "Bellman-Ford",
+      "C": "Binary search",
+      "D": "Kruskal's algorithm"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 110,
+    "question": "Which machine recognises regular languages?",
+    "options": {
+      "A": "Pushdown automaton only",
+      "B": "Finite automaton",
+      "C": "Linear bounded automaton only",
+      "D": "Unrestricted grammar only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 111,
+    "question": "Which language is not regular?",
+    "options": {
+      "A": "All strings over {0,1}",
+      "B": "Strings ending in 01",
+      "C": "{a^n b^n | n >= 0}",
+      "D": "Strings containing only a's"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 112,
+    "question": "Which computational model uses a stack as auxiliary memory?",
+    "options": {
+      "A": "Pushdown automaton",
+      "B": "Deterministic finite automaton",
+      "C": "Combinational circuit",
+      "D": "Simple encoder"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 113,
+    "question": "The pumping lemma for regular languages is commonly used to:",
+    "options": {
+      "A": "Prove that every language is regular",
+      "B": "Minimise a context-free grammar",
+      "C": "Calculate a shortest path",
+      "D": "Prove that certain languages are not regular"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 114,
+    "question": "Which problem is undecidable for general Turing machines?",
+    "options": {
+      "A": "Converting binary to decimal",
+      "B": "The halting problem",
+      "C": "Sorting a finite array",
+      "D": "Evaluating a finite arithmetic expression"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 115,
+    "question": "Which compiler phase converts a stream of characters into tokens?",
+    "options": {
+      "A": "Lexical analysis",
+      "B": "Syntax analysis",
+      "C": "Code generation",
+      "D": "Linking"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 116,
+    "question": "Which parsing technique is a bottom-up parsing method?",
+    "options": {
+      "A": "Recursive descent",
+      "B": "Predictive parsing",
+      "C": "Shift-reduce parsing",
+      "D": "Top-down backtracking"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 117,
+    "question": "What is the primary purpose of a compiler symbol table?",
+    "options": {
+      "A": "Store network routes",
+      "B": "Store only machine instructions",
+      "C": "Schedule processes",
+      "D": "Store information about identifiers and their attributes"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 118,
+    "question": "Which compiler optimisation eliminates repeated evaluation of the same expression when its operands have not changed?",
+    "options": {
+      "A": "Loop unrolling",
+      "B": "Common subexpression elimination",
+      "C": "Code expansion",
+      "D": "Instruction decoding"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 119,
+    "question": "Which analysis determines whether a variable's current value may be used in the future?",
+    "options": {
+      "A": "Lexical analysis",
+      "B": "Constant folding",
+      "C": "Liveness analysis",
+      "D": "Syntax recovery"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 120,
+    "question": "Which operating-system mechanism provides a controlled interface for requesting kernel services?",
+    "options": {
+      "A": "System call",
+      "B": "Cache line",
+      "C": "Compiler token",
+      "D": "Database index"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 121,
+    "question": "Which of the following is a necessary condition for deadlock?",
+    "options": {
+      "A": "Unlimited resources",
+      "B": "Guaranteed pre-emption",
+      "C": "No resource sharing",
+      "D": "Circular wait"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 122,
+    "question": "Which page-replacement algorithm replaces the page that has not been used for the longest time in the past?",
+    "options": {
+      "A": "LRU",
+      "B": "FCFS",
+      "C": "Round Robin",
+      "D": "Shortest Job First"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 123,
+    "question": "Which file-allocation method supports direct access through an index containing pointers to file blocks?",
+    "options": {
+      "A": "Contiguous allocation",
+      "B": "Pure sequential allocation",
+      "C": "Linked allocation only",
+      "D": "Indexed allocation"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 124,
+    "question": "Which relational algebra operation selects rows that satisfy a specified condition?",
+    "options": {
+      "A": "Projection",
+      "B": "Selection",
+      "C": "Rename",
+      "D": "Cartesian product"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 125,
+    "question": "Which normal form requires every non-trivial functional dependency X -> Y to have X as a superkey?",
+    "options": {
+      "A": "1NF",
+      "B": "2NF",
+      "C": "BCNF",
+      "D": "4NF"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 126,
+    "question": "Which index structure is commonly used to support efficient database range queries?",
+    "options": {
+      "A": "Stack",
+      "B": "B+ tree",
+      "C": "Queue",
+      "D": "Finite automaton"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 127,
+    "question": "A schedule's precedence graph is acyclic. What does this establish for conflict serialisability?",
+    "options": {
+      "A": "The schedule is necessarily deadlocked",
+      "B": "The schedule cannot contain reads",
+      "C": "The schedule is conflict-serialisable",
+      "D": "Every transaction must be read-only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 128,
+    "question": "How many usable host addresses are available in a conventional IPv4 /26 subnet?",
+    "options": {
+      "A": "32",
+      "B": "62",
+      "C": "64",
+      "D": "126"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 129,
+    "question": "Which transport-layer protocol does not provide built-in reliable, ordered delivery?",
+    "options": {
+      "A": "TCP",
+      "B": "TLS",
+      "C": "UDP",
+      "D": "HTTP"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 130,
+    "question": "Which technique reduces congestion by controlling the rate at which a sender injects packets into a network?",
+    "options": {
+      "A": "Congestion control",
+      "B": "Character encoding",
+      "C": "Syntax analysis",
+      "D": "Memory compaction"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 131,
+    "question": "Which switching method establishes a dedicated communication path for the duration of a connection?",
+    "options": {
+      "A": "Datagram packet switching",
+      "B": "Store-and-forward packet switching only",
+      "C": "Flooding",
+      "D": "Circuit switching"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 132,
+    "question": "Which Boolean expression is equivalent to NOT(A AND B)?",
+    "options": {
+      "A": "NOT A AND NOT B",
+      "B": "A OR B",
+      "C": "A AND NOT B",
+      "D": "NOT A OR NOT B"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 133,
+    "question": "A 4-bit unsigned binary number can represent which range of integers?",
+    "options": {
+      "A": "-8 to 7",
+      "B": "0 to 15",
+      "C": "0 to 16",
+      "D": "-15 to 15"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 134,
+    "question": "How many flip-flops are required for a binary counter with 64 distinct states?",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "8"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 135,
+    "question": "Which circuit converts an n-bit input into one of up to 2^n output lines?",
+    "options": {
+      "A": "Decoder",
+      "B": "Multiplexer",
+      "C": "Full adder",
+      "D": "Comparator"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 136,
+    "question": "Which pipeline hazard arises when an instruction depends on a result that an earlier instruction has not yet produced?",
+    "options": {
+      "A": "Control hazard",
+      "B": "Data hazard",
+      "C": "Power hazard",
+      "D": "Address-space hazard"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 137,
+    "question": "Which technique can reduce pipeline stalls caused by a data dependency?",
+    "options": {
+      "A": "Disk defragmentation",
+      "B": "File compression",
+      "C": "Operand forwarding",
+      "D": "Network address translation"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 138,
+    "question": "Which C operator accesses a structure member through a pointer?",
+    "options": {
+      "A": "->",
+      "B": "::",
+      "C": ".",
+      "D": "&&"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 139,
+    "question": "What is the average-case time complexity of inserting a key into a well-designed hash table?",
+    "options": {
+      "A": "O(log n)",
+      "B": "O(n log n)",
+      "C": "O(n^2)",
+      "D": "O(1)"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 140,
+    "question": "Which shortest-path algorithm can handle negative edge weights and detect reachable negative-weight cycles?",
+    "options": {
+      "A": "Prim's algorithm",
+      "B": "Dijkstra's algorithm",
+      "C": "Bellman-Ford algorithm",
+      "D": "Kruskal's algorithm"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 141,
+    "question": "Which algorithm-design technique is characterised by solving overlapping subproblems and storing their results?",
+    "options": {
+      "A": "Dynamic programming",
+      "B": "Linear probing",
+      "C": "Lexical analysis",
+      "D": "Direct addressing only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 142,
+    "question": "Which statement about regular languages is correct?",
+    "options": {
+      "A": "They cannot be represented by finite automata",
+      "B": "They are closed under union and complement",
+      "C": "They require a stack in every recogniser",
+      "D": "They are all finite"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 143,
+    "question": "Which statement correctly describes a deterministic finite automaton?",
+    "options": {
+      "A": "It requires an unbounded stack",
+      "B": "It can have multiple transitions for the same state and input symbol",
+      "C": "For each state and input symbol, it has exactly one transition",
+      "D": "It cannot contain accepting states"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 144,
+    "question": "Which language class is generated by context-free grammars?",
+    "options": {
+      "A": "Context-free languages",
+      "B": "Only finite languages",
+      "C": "Only regular languages",
+      "D": "Only undecidable languages"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 145,
+    "question": "Which parsing strategy constructs a leftmost derivation while reading input from left to right?",
+    "options": {
+      "A": "Bottom-up parsing",
+      "B": "Shift-reduce parsing",
+      "C": "Operator precedence parsing only",
+      "D": "Top-down parsing"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 146,
+    "question": "Which compiler optimisation replaces variables with known constant values where valid?",
+    "options": {
+      "A": "Deadlock detection",
+      "B": "Constant propagation",
+      "C": "Page replacement",
+      "D": "Instruction pipelining"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 147,
+    "question": "Which compiler representation commonly stores an operation, two operands, and a result in separate fields?",
+    "options": {
+      "A": "Routing table",
+      "B": "Page table",
+      "C": "Quadruple representation",
+      "D": "Hash bucket only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 148,
+    "question": "Which mechanism allows processes to communicate through a shared region of memory?",
+    "options": {
+      "A": "Shared memory",
+      "B": "Binary search",
+      "C": "Instruction decoding",
+      "D": "Cache replacement"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 149,
+    "question": "Which synchronisation primitive can control access to a shared resource using a counter?",
+    "options": {
+      "A": "Program counter",
+      "B": "Memory address register",
+      "C": "Instruction register",
+      "D": "Semaphore"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 150,
+    "question": "Which concurrency anomaly occurs when a transaction reads data written by another transaction that has not committed?",
+    "options": {
+      "A": "Durable commit",
+      "B": "Phantom-free execution",
+      "C": "Checkpointing",
+      "D": "Dirty read"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 151,
+    "question": "Which IP address is a private IPv4 address?",
+    "options": {
+      "A": "8.8.8.8",
+      "B": "192.168.10.5",
+      "C": "1.1.1.1",
+      "D": "203.0.113.200"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 152,
+    "question": "Which protocol is used to report network-layer error and diagnostic information?",
+    "options": {
+      "A": "SMTP",
+      "B": "FTP",
+      "C": "ICMP",
+      "D": "HTTP"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 153,
+    "question": "Which protocol is commonly used to retrieve email while keeping messages synchronised across multiple devices?",
+    "options": {
+      "A": "IMAP",
+      "B": "ARP",
+      "C": "ICMP",
+      "D": "DHCP"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 154,
+    "question": "Which Boolean identity is represented by A + AB = A?",
+    "options": {
+      "A": "Complement law",
+      "B": "Absorption law",
+      "C": "Associative law",
+      "D": "De Morgan's theorem"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 155,
+    "question": "What is the principal purpose of a Karnaugh map?",
+    "options": {
+      "A": "Store sequential data",
+      "B": "Perform network routing",
+      "C": "Minimise Boolean expressions",
+      "D": "Schedule operating-system processes"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 156,
+    "question": "Which memory hierarchy level is typically closest to the CPU core?",
+    "options": {
+      "A": "L1 cache",
+      "B": "Secondary storage",
+      "C": "Optical disk",
+      "D": "Magnetic tape"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 157,
+    "question": "What is the worst-case time complexity of inserting a node at the beginning of a singly linked list when its head pointer is available?",
+    "options": {
+      "A": "O(n)",
+      "B": "O(1)",
+      "C": "O(log n)",
+      "D": "O(n log n)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 158,
+    "question": "Which sorting algorithm repeatedly selects the smallest remaining element and places it at the next position?",
+    "options": {
+      "A": "Merge sort",
+      "B": "Heap sort",
+      "C": "Selection sort",
+      "D": "Quicksort"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 159,
+    "question": "Which problem is a classic application of a greedy algorithm?",
+    "options": {
+      "A": "Activity selection with compatible intervals",
+      "B": "General halting-problem decision",
+      "C": "Arbitrary program equivalence",
+      "D": "Every instance of the travelling salesperson problem"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 160,
+    "question": "Which graph algorithm finds all-pairs shortest paths using dynamic programming?",
+    "options": {
+      "A": "Prim's algorithm",
+      "B": "Kruskal's algorithm",
+      "C": "Depth-First Search",
+      "D": "Floyd-Warshall algorithm"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 161,
+    "question": "Which formal language model is equivalent in expressive power to a context-free grammar?",
+    "options": {
+      "A": "Deterministic finite automaton",
+      "B": "Pushdown automaton",
+      "C": "Combinational circuit",
+      "D": "Simple encoder"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 162,
+    "question": "Which runtime structure commonly stores return addresses and local variables for active function calls?",
+    "options": {
+      "A": "Routing table",
+      "B": "B+ tree",
+      "C": "Call stack",
+      "D": "Cache directory"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 163,
+    "question": "Which protocol is commonly used for secure remote command-line access?",
+    "options": {
+      "A": "SSH",
+      "B": "Telnet without encryption",
+      "C": "TFTP",
+      "D": "ARP"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 164,
+    "question": "Which network service translates private internal addresses to a public address or address pool?",
+    "options": {
+      "A": "DNS",
+      "B": "SMTP",
+      "C": "ICMP",
+      "D": "NAT"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 165,
+    "question": "Which transmission medium carries data as pulses of light?",
+    "options": {
+      "A": "Coaxial cable",
+      "B": "Optical fibre",
+      "C": "Twisted-pair copper cable",
+      "D": "Ordinary telephone wire only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 166,
+    "question": "Which technique enables a compiler to move a loop-invariant computation outside a loop?",
+    "options": {
+      "A": "Deadlock detection",
+      "B": "Lexical tokenisation",
+      "C": "Loop-invariant code motion",
+      "D": "Page replacement"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 167,
+    "question": "Which addressing notation specifies an IPv4 network prefix length of 24 bits?",
+    "options": {
+      "A": "/24",
+      "B": "/8",
+      "C": "/16",
+      "D": "/32"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 168,
+    "question": "Which HTTP status code indicates that the requested resource was not found?",
+    "options": {
+      "A": "200",
+      "B": "301",
+      "C": "500",
+      "D": "404"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 169,
+    "question": "Which keyword is used to define a class in C++?",
+    "options": {
+      "A": "Class",
+      "B": "Struct",
+      "C": "Object",
+      "D": "Typedef"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 170,
+    "question": "To use the OOPs paradigm, which header file is required by the C++ programming language?",
+    "options": {
+      "A": "iostream.h",
+      "B": "stdio.h",
+      "C": "stdlib.h",
+      "D": "OOPs concepts can be implemented in C++ programs without a header file"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 171,
+    "question": "In C++, object uses ____ operator to access the members.",
+    "options": {
+      "A": ".",
+      "B": "*",
+      "C": "::",
+      "D": "→"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 172,
+    "question": "What will be the output of the following program? #include<iostream.h> using namespace std; int main(){ int i; char arr[30]; for(i=0; i<6; i++) *(arr+i) = 65+i; *(arr+i) = '\\0'; cout << arr; return(0); }",
+    "options": {
+      "A": "AAAAAA",
+      "B": "ABCDEF",
+      "C": "Error",
+      "D": "None of the above"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 173,
+    "question": "Which of the following statements is/are false? Statement—I: In the object-oriented programming language, all function calls are resolved at compile time. Statement—II: In the procedural programming language, all function calls are resolved at compile time.",
+    "options": {
+      "A": "Only I",
+      "B": "Only II",
+      "C": "Both I and II",
+      "D": "Neither I nor II"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 174,
+    "question": "Identify the process of defining multiple functions with the same name but different parameters in a class.",
+    "options": {
+      "A": "Function inheritance",
+      "B": "Function encapsulation",
+      "C": "Function overloading",
+      "D": "Function overriding"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 175,
+    "question": "Identify the access specifier used to declare members that are accessible only within the class itself.",
+    "options": {
+      "A": "Public",
+      "B": "Private",
+      "C": "Protected",
+      "D": "Internal"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 176,
+    "question": "Identify the function that is automatically invoked when an object is created.",
+    "options": {
+      "A": "Allocator",
+      "B": "Initializer",
+      "C": "Constructor",
+      "D": "Destructor"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 177,
+    "question": "Which of the following statements is/are true? Statement—I: In DBMS, DDL is used to create and modify the structure of objects in a database. Statement—II: In DBMS, DCL is used for accessing and manipulating data in a database.",
+    "options": {
+      "A": "Only I",
+      "B": "Only II",
+      "C": "Both I and II",
+      "D": "Neither I nor II"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 178,
+    "question": "An attribute that has more than one value for a particular entity is",
+    "options": {
+      "A": "composite attribute",
+      "B": "key attribute",
+      "C": "multivalued attribute",
+      "D": "derived attribute"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 179,
+    "question": "The relation STUDENT_DETAILS has 8 attributes out of which Roll_No and Reg_No always take unique values. Therefore these two attributes are ____ keys as they both are candidates for ____ key.",
+    "options": {
+      "A": "primary, candidate",
+      "B": "composite, primary",
+      "C": "candidate, composite",
+      "D": "candidate, primary"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 180,
+    "question": "Which of the following factors must be considered while creating a table in SQL?",
+    "options": {
+      "A": "Default value",
+      "B": "Primary key",
+      "C": "Data types",
+      "D": "All of the above"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 181,
+    "question": "Which type of join returns only the rows that have matching values in both tables being joined?",
+    "options": {
+      "A": "Inner join",
+      "B": "Outer join",
+      "C": "Left join",
+      "D": "Right join"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 182,
+    "question": "What is the process of combining tables based on a related column between them called?",
+    "options": {
+      "A": "Aggregation",
+      "B": "Normalization",
+      "C": "Joins",
+      "D": "Indexing"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 183,
+    "question": "Identify the process of reducing data redundancy in a database system.",
+    "options": {
+      "A": "Normalization",
+      "B": "Denormalization",
+      "C": "Indexing",
+      "D": "Partitioning"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 184,
+    "question": "Data in a database at a particular moment in time is called",
+    "options": {
+      "A": "current set of occurring",
+      "B": "database instance",
+      "C": "snapshot",
+      "D": "All of the above"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 185,
+    "question": "The attribute which is not the part of any candidate key is called",
+    "options": {
+      "A": "prime attribute",
+      "B": "non-prime attribute",
+      "C": "atomic attribute",
+      "D": "composite attribute"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 186,
+    "question": "Which of the following is an example of single-user single-tasking operating system?",
+    "options": {
+      "A": "Windows",
+      "B": "Linux",
+      "C": "MS-DOS",
+      "D": "macOS"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 187,
+    "question": "A page fault occurs due to",
+    "options": {
+      "A": "the deadlock",
+      "B": "the page present in memory",
+      "C": "the page not present in memory",
+      "D": "None of the above"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 188,
+    "question": "Which of the following statements is true in terms of deadlock?",
+    "options": {
+      "A": "A condition where each process is terminated and started again.",
+      "B": "A condition where each process is blocked and waiting for others to release resources.",
+      "C": "A condition where each process is blocked except the child process.",
+      "D": "A condition where each process is ready to be executed one-by-one."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 189,
+    "question": "There is a component of operating system (OS) which is responsible for managing memory resources. Identify it.",
+    "options": {
+      "A": "Kernel",
+      "B": "Scheduler",
+      "C": "File system",
+      "D": "Memory manager"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 190,
+    "question": "Which scheduling algorithm ensures that each process gets an equal amount of CPU time?",
+    "options": {
+      "A": "Round Robin (RR)",
+      "B": "First Come First Served (FCFS)",
+      "C": "Shortest Job Next (SJN)",
+      "D": "Shortest Remaining Time Next (SRTN)"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 191,
+    "question": "The purpose of using virtual memory in an operating system is",
+    "options": {
+      "A": "to increase CPU speed",
+      "B": "to expand the physical memory capacity",
+      "C": "to protect the OS from malware",
+      "D": "to manage peripheral devices"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 192,
+    "question": "What is the full form of FAT?",
+    "options": {
+      "A": "File Attribute Table",
+      "B": "File Allocation Table",
+      "C": "Font Allocation Table",
+      "D": "Format Allocation Table"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 193,
+    "question": "The size of virtual memory is based on",
+    "options": {
+      "A": "CPU",
+      "B": "RAM",
+      "C": "address bus",
+      "D": "data bus"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 194,
+    "question": "Which one of the following errors will be handled by an operating system?",
+    "options": {
+      "A": "Lack of paper in printer",
+      "B": "Connection failure in the network",
+      "C": "Power failure",
+      "D": "All of the above"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 195,
+    "question": "Identify the data structure which follows the Last In First Out (LIFO) principle.",
+    "options": {
+      "A": "Queue",
+      "B": "Stack",
+      "C": "Linked list",
+      "D": "Tree"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 196,
+    "question": "Which of the following data structures allows deletion at both ends of the list but insertion at only one end?",
+    "options": {
+      "A": "Circular queue",
+      "B": "Priority queue",
+      "C": "Output-restricted dequeue",
+      "D": "Input-restricted dequeue"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 197,
+    "question": "The worst-case time complexity of the linear search algorithm is",
+    "options": {
+      "A": "O(1)",
+      "B": "O(log n)",
+      "C": "O(n)",
+      "D": "O(n^2)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 198,
+    "question": "What happens if a POP operation is performed on an empty stack?",
+    "options": {
+      "A": "Stack overflow error will occur",
+      "B": "Stack underflow error will occur",
+      "C": "The top element is removed and returned",
+      "D": "The stack remains unchanged"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 199,
+    "question": "Find the data structure which represents a collection of elements with no particular order.",
+    "options": {
+      "A": "Stack",
+      "B": "Queue",
+      "C": "Array",
+      "D": "Set"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 200,
+    "question": "Which data structure type is used to represent a hierarchical structure with a set of connected nodes?",
+    "options": {
+      "A": "Graph",
+      "B": "Tree",
+      "C": "Stack",
+      "D": "Heap"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 201,
+    "question": "Identify the data structure which provides FIFO access to elements.",
+    "options": {
+      "A": "Stack",
+      "B": "Heap",
+      "C": "Queue",
+      "D": "Hash table"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 202,
+    "question": "Which data structure represents a collection of interconnected nodes with no specific starting point?",
+    "options": {
+      "A": "Tree",
+      "B": "Graph",
+      "C": "Stack",
+      "D": "Queue"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 203,
+    "question": "A microprocessor consists of",
+    "options": {
+      "A": "ALU",
+      "B": "control unit",
+      "C": "register array",
+      "D": "All of the above"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 204,
+    "question": "The maximum number of different addresses that can be addressed by the address bus of 8085 is",
+    "options": {
+      "A": "2^8",
+      "B": "2^16",
+      "C": "2^32",
+      "D": "None of the above"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 205,
+    "question": "The instruction JNC 16-bit refers to jump to a 16-bit address if",
+    "options": {
+      "A": "carry flag is reset",
+      "B": "carry flag is set",
+      "C": "parity flag is reset",
+      "D": "zero flag is set"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 206,
+    "question": "With reference to the 8085 microprocessor, which of the following statements are correct? Statement—I: INR is 1-byte instruction. Statement—II: OUT is 2-byte instruction. Statement—III: STA is 3-byte instruction.",
+    "options": {
+      "A": "I and II only",
+      "B": "II and III only",
+      "C": "I and III only",
+      "D": "I, II and III"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 207,
+    "question": "While a program is being executed in the 8085 microprocessor, the program counter (PC) of the microprocessor contains",
+    "options": {
+      "A": "the memory address of the instruction that is being currently executed",
+      "B": "the memory address of the instruction that is to be executed next",
+      "C": "the number of instructions that have already been executed",
+      "D": "the total number of instructions in the current program still to be executed"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 208,
+    "question": "Identify the addressing mode which is used when the operand is specified directly in the instruction.",
+    "options": {
+      "A": "Immediate addressing",
+      "B": "Direct addressing",
+      "C": "Indirect addressing",
+      "D": "Register addressing"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 209,
+    "question": "Which instruction is used to transfer control to a subroutine in assembly language?",
+    "options": {
+      "A": "JMP",
+      "B": "CALL",
+      "C": "RET",
+      "D": "LOOP"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 210,
+    "question": "Identify the addressing mode which is used when the operand is specified through a memory address stored in a register.",
+    "options": {
+      "A": "Immediate addressing",
+      "B": "Direct addressing",
+      "C": "Indirect addressing",
+      "D": "Register addressing"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 211,
+    "question": "Identify the instruction which is used to store a value from a register to memory in assembly language programming.",
+    "options": {
+      "A": "MOV",
+      "B": "LOAD",
+      "C": "STORE",
+      "D": "PUSH"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 212,
+    "question": "The role of a DNS server in computer networking is",
+    "options": {
+      "A": "to provide wireless access to device on a network",
+      "B": "to forward data packet between different networks",
+      "C": "to convert domain name into IP address",
+      "D": "to manage and assign IP addresses to devices on a network"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 213,
+    "question": "Which of the following is not a type of network topology?",
+    "options": {
+      "A": "Circuit",
+      "B": "Star",
+      "C": "Mesh",
+      "D": "Bus"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 214,
+    "question": "Which networking device operates at the physical layer of the OSI model?",
+    "options": {
+      "A": "Switch",
+      "B": "Router",
+      "C": "Hub",
+      "D": "Repeater"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 215,
+    "question": "Which of the following protocols is used for secure communication over the Internet?",
+    "options": {
+      "A": "HTTP",
+      "B": "FTP",
+      "C": "HTTPS",
+      "D": "SMTP"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 216,
+    "question": "The purpose of subnetting in computer networking is",
+    "options": {
+      "A": "to extend the range of available IP address",
+      "B": "to increase the security of a network",
+      "C": "to manage and assign IP addresses to devices on a network",
+      "D": "to split a large network into smaller networks"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 217,
+    "question": "Which layer of OSI model is responsible for ensuring reliable end-to-end communication between application on different hosts?",
+    "options": {
+      "A": "Network layer",
+      "B": "Transport layer",
+      "C": "Presentation layer",
+      "D": "Application layer"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 218,
+    "question": "Which protocol is commonly used to retrieve e-mail from a mail server?",
+    "options": {
+      "A": "SMTP",
+      "B": "POP3",
+      "C": "HTTP",
+      "D": "FTP"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 219,
+    "question": "Find the layer of the OSI model that is responsible for the transmission of raw data between devices.",
+    "options": {
+      "A": "Data-link layer",
+      "B": "Network layer",
+      "C": "Physical layer",
+      "D": "Transport layer"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 220,
+    "question": "Which networking device operates at the data-link layer of the OSI model and forwards data based on MAC address?",
+    "options": {
+      "A": "Router",
+      "B": "Hub",
+      "C": "Switch",
+      "D": "Repeater"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 221,
+    "question": "Which device is used to amplify and regenerate network signals to extend the range of a network?",
+    "options": {
+      "A": "Router",
+      "B": "Hub",
+      "C": "Repeater",
+      "D": "Switch"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 222,
+    "question": "Which principle(s) is/are used in the digitization of multimedia content? I: Quantization; II: Sampling",
+    "options": {
+      "A": "Only I",
+      "B": "Only II",
+      "C": "Both I and II",
+      "D": "Neither I nor II"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 223,
+    "question": "What is the purpose of synchronization in multimedia presentation?",
+    "options": {
+      "A": "To ensure proper coordination between audio and video elements",
+      "B": "To enhance the visual quality of images and videos",
+      "C": "To compress multimedia files for efficient storage",
+      "D": "To convert multimedia data into different file formats"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 224,
+    "question": "AM stations are allowed carrier frequencies anywhere between",
+    "options": {
+      "A": "55–150 kHz",
+      "B": "350–1200 kHz",
+      "C": "530–1700 kHz",
+      "D": "750–2500 kHz"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 225,
+    "question": "If an image has a width of 4 inches and an aspect ratio of 3:2, then what is its height?",
+    "options": {
+      "A": "16/3 inches",
+      "B": "8/3 inches",
+      "C": "2/3 inch",
+      "D": "4/3 inches"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 226,
+    "question": "What small program can be embedded inside a GIF (Graphics Interchange Format) image?",
+    "options": {
+      "A": "Web bug",
+      "B": "Cookie",
+      "C": "Spyware application",
+      "D": "Spam"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 227,
+    "question": "Which of the following describes the quality of sound that distinguishes it from other sounds of the same pitch and loudness?",
+    "options": {
+      "A": "Amplitude",
+      "B": "Frequency",
+      "C": "Timbre",
+      "D": "Phase"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 228,
+    "question": "Which file format is commonly used for compressing and storing audio files?",
+    "options": {
+      "A": "MP3",
+      "B": "GIF",
+      "C": "JPEG",
+      "D": "WAV"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 229,
+    "question": "In an HTML document, the correct sequence of the tags for starting a Web page is",
+    "options": {
+      "A": "HTML, Head, Title, Body",
+      "B": "HTML, Title, Head, Body",
+      "C": "Head, Title, HTML, Body",
+      "D": "HTML, Body, Title, Head"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 230,
+    "question": "Which programming language is used to define the structure and presentation of Web content?",
+    "options": {
+      "A": "JavaScript",
+      "B": "HTML",
+      "C": "CSS",
+      "D": "PHP"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 231,
+    "question": "Identify the type of memory which is non-volatile and retains data even when the power is turned off.",
+    "options": {
+      "A": "RAM",
+      "B": "Cache memory",
+      "C": "ROM",
+      "D": "Register"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 232,
+    "question": "Which of the following uses a small set of simple instructions?",
+    "options": {
+      "A": "RISC",
+      "B": "CISC",
+      "C": "MIPS",
+      "D": "ARM"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 233,
+    "question": "Which component of a CPU is responsible for temporarily storing intermediate calculation results?",
+    "options": {
+      "A": "Control unit",
+      "B": "ALU",
+      "C": "Register",
+      "D": "Cache memory"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 234,
+    "question": "Identify the computer memory which has the fastest access time but the smallest storage capacity.",
+    "options": {
+      "A": "ROM",
+      "B": "RAM",
+      "C": "Cache memory",
+      "D": "Hard disk"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 235,
+    "question": "Computer address bus is",
+    "options": {
+      "A": "unidirectional",
+      "B": "bidirectional",
+      "C": "multidirectional",
+      "D": "None of the above"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 236,
+    "question": "A combinational logic circuit that is used when it is desired to send data from two or more sources through a single transmission line is known as",
+    "options": {
+      "A": "encoder",
+      "B": "multiplexer",
+      "C": "decoder",
+      "D": "demultiplexer"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 237,
+    "question": "Which of the following statements about memory and storage is correct?",
+    "options": {
+      "A": "Memory is slow, storage is fast.",
+      "B": "Memory is fast, storage is slow.",
+      "C": "Memory is permanent, storage is temporary.",
+      "D": "Memory is temporary, storage is permanent."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 238,
+    "question": "Which of the following gates are known as universal gates?",
+    "options": {
+      "A": "NAND, NOR",
+      "B": "NOT, AND",
+      "C": "NAND, NOR and AND",
+      "D": "XOR, OR"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 239,
+    "question": "A 16-bit register consists of",
+    "options": {
+      "A": "8 flip-flops",
+      "B": "32 flip-flops",
+      "C": "16 flip-flops",
+      "D": "12 flip-flops"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 240,
+    "question": "Which memory organization scheme divides the main memory into fixed-size blocks and uses a page table for address translation?",
+    "options": {
+      "A": "Segmentation",
+      "B": "Paging",
+      "C": "Virtual memory",
+      "D": "Cache memory"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 241,
+    "question": "How many bits are required to represent a single hexadecimal digit?",
+    "options": {
+      "A": "2 bits",
+      "B": "4 bits",
+      "C": "8 bits",
+      "D": "16 bits"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 242,
+    "question": "What is the decimal equivalent of the octal number (575)8?",
+    "options": {
+      "A": "(381)10",
+      "B": "(454)10",
+      "C": "(556)10",
+      "D": "(55)10"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 243,
+    "question": "What is the hexadecimal equivalent of the binary number (101010)2?",
+    "options": {
+      "A": "A",
+      "B": "B",
+      "C": "2A",
+      "D": "32"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 244,
+    "question": "Which component on the motherboard stores the firmware and system settings of the computer?",
+    "options": {
+      "A": "BIOS",
+      "B": "RAM",
+      "C": "CPU",
+      "D": "GPU"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 245,
+    "question": "Which interface is commonly used for transmitting high quality audio and video signals between devices such as from a blue-ray player to a TV?",
+    "options": {
+      "A": "USB",
+      "B": "HDMI",
+      "C": "VGA",
+      "D": "Ethernet"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 246,
+    "question": "What is the purpose of defragmenting a hard drive?",
+    "options": {
+      "A": "To optimize the file storage and improve system performance",
+      "B": "To remove malware and viruses from the computer",
+      "C": "To clean up temporary files and free up disk space",
+      "D": "To update the device drivers for better compatibility"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 247,
+    "question": "What is the purpose of updating device drivers on a laptop?",
+    "options": {
+      "A": "To extend the battery life of a laptop",
+      "B": "To optimize the network connection speed",
+      "C": "To improve the compatibility and performance of hardware devices",
+      "D": "To remove unwanted software and toolbars from the browser"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 248,
+    "question": "When a peripheral device needs immediate attention from the operating system, it generates",
+    "options": {
+      "A": "spool",
+      "B": "page file",
+      "C": "interrupt",
+      "D": "stack"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 249,
+    "question": "____ is also called the visual or logical architecture as it tells us how the data are organized in a database.",
+    "options": {
+      "A": "Data dictionary",
+      "B": "Data instance",
+      "C": "Data constraint",
+      "D": "Data schema"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 250,
+    "question": "The purpose of inter-process communication (IPC) in an operating system is",
+    "options": {
+      "A": "to enable the concurrent execution of multiple processes",
+      "B": "to manage the execution of multiple threads within a process",
+      "C": "to allocate resources fairly and effectively among processes",
+      "D": "to facilitate communication and data sharing between processes"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 251,
+    "question": "Which architectural design enables the CPU to execute multiple threads concurrently within a single process?",
+    "options": {
+      "A": "Pipelining",
+      "B": "Superscalar",
+      "C": "Multithreading",
+      "D": "Multiprocessing"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 252,
+    "question": "When a relation contains an atomic value, it is a ____ relation.",
+    "options": {
+      "A": "1NF",
+      "B": "2NF",
+      "C": "3NF",
+      "D": "BCNF"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 253,
+    "question": "In SQL, the statement \"Select * from R, S\" is equivalent to",
+    "options": {
+      "A": "Select * from R natural join S",
+      "B": "Select * from R cross join S",
+      "C": "Select * from R union join S",
+      "D": "Select * from R inner join S"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 254,
+    "question": "Assume transaction A holds a shared lock R. If a transaction B also requests for a shared lock on R",
+    "options": {
+      "A": "it will occur in deadlock situation",
+      "B": "it will immediately be granted",
+      "C": "it will be rejected",
+      "D": "it will be granted as soon as it will be released"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 255,
+    "question": "An advantage of views is",
+    "options": {
+      "A": "data security",
+      "B": "derived columns",
+      "C": "hiding of complex queries",
+      "D": "All of the above"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 256,
+    "question": "System call used to create process is",
+    "options": {
+      "A": "fork( )",
+      "B": "signal( )",
+      "C": "wait( )",
+      "D": "return( )"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 257,
+    "question": "The scheduling policy that is most suitable for time-sharing operating system is",
+    "options": {
+      "A": "FCFS",
+      "B": "shortest job first",
+      "C": "priority based",
+      "D": "round-robin"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 258,
+    "question": "The major part of the time taken when accessing data on the disk is",
+    "options": {
+      "A": "settle time",
+      "B": "rotational latency",
+      "C": "seek time",
+      "D": "waiting time"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 259,
+    "question": "Banker's algorithm for resource allocation deals with",
+    "options": {
+      "A": "deadlock prevention",
+      "B": "deadlock avoidance",
+      "C": "deadlock recovery",
+      "D": "circular wait"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 260,
+    "question": "Locality of reference implies that the page reference being made by a process",
+    "options": {
+      "A": "will always be to the page used in the previous page reference",
+      "B": "will always be one of the pages existing in memory",
+      "C": "is likely to be one of the pages used in the last few page references",
+      "D": "will always lead to page faults"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 261,
+    "question": "In LRU page replacement policy, LRU stands for",
+    "options": {
+      "A": "Last Replaced Unit",
+      "B": "Last Restored Unit",
+      "C": "Least Recently Used",
+      "D": "Least Required Unit"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 262,
+    "question": "A program in execution is called",
+    "options": {
+      "A": "process",
+      "B": "procedure",
+      "C": "instruction",
+      "D": "function"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 263,
+    "question": "Worst time complexity of binary search algorithm is",
+    "options": {
+      "A": "O(n)",
+      "B": "O(n^2)",
+      "C": "O(log n)",
+      "D": "O(n log n)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 264,
+    "question": "Which of the following algorithm design techniques is used in the quick-sort algorithm?",
+    "options": {
+      "A": "Dynamic multiprogramming",
+      "B": "Backtracking",
+      "C": "Divide and conquer",
+      "D": "Greedy method"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 265,
+    "question": "When ____ traversal is applied on binary search tree, it prints all the data of the binary tree in the ascending order.",
+    "options": {
+      "A": "post-order",
+      "B": "in-order",
+      "C": "pre-order",
+      "D": "None of the above"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 266,
+    "question": "Consider the following operation performed on a stack of size 5: push(1); pop(); push(2); push(3); pop(); push(4); pop(); pop(); push(5); After the completion of all operations, the number of elements present in the stack is",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 267,
+    "question": "The post-order traversal of the following binary tree (root F; F's children B and G; B's children A and D; D's children C and E; G's child I; I's child H) is",
+    "options": {
+      "A": "ABCDEFGHI",
+      "B": "ACEDBHIGF",
+      "C": "FBADCEGIH",
+      "D": "FABCDEHIG"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 268,
+    "question": "Sorting algorithm to sort a random list in shortest time is",
+    "options": {
+      "A": "insertion sort",
+      "B": "quicksort",
+      "C": "heapsort",
+      "D": "merge sort"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 269,
+    "question": "A graph is a tree if and only if the graph",
+    "options": {
+      "A": "is directed graph",
+      "B": "contains no cycle",
+      "C": "is planar",
+      "D": "is completely connected"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 270,
+    "question": "The asymptotic time complexity to add a node at the end of singly linked list when the pointer is at the head of the list is",
+    "options": {
+      "A": "O(1)",
+      "B": "O(n)",
+      "C": "θ(n)",
+      "D": "θ(1)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 271,
+    "question": "Suppose a complete binary tree has height h > 0. The minimum number of leaf nodes possible in terms of h is",
+    "options": {
+      "A": "2^h − 1",
+      "B": "2^(h−1) + 1",
+      "C": "2^(h−1)",
+      "D": "2^h + 1"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 272,
+    "question": "The size of registers of 8086 is",
+    "options": {
+      "A": "8 bits",
+      "B": "12 bits",
+      "C": "16 bits",
+      "D": "20 bits"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 273,
+    "question": "The direction flag is used with",
+    "options": {
+      "A": "stack instructions",
+      "B": "string instructions",
+      "C": "arithmetic instructions",
+      "D": "branch instructions"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 274,
+    "question": "Ready pin of a microprocessor is used to",
+    "options": {
+      "A": "provide direct memory access",
+      "B": "introduce wait states",
+      "C": "indicate that the microprocessor is ready to receive inputs",
+      "D": "indicate that the microprocessor is ready to receive outputs"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 275,
+    "question": "The DEN pin of Intel 8086 microprocessor is for",
+    "options": {
+      "A": "direct enable",
+      "B": "data entered",
+      "C": "data enable",
+      "D": "data encoding"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 276,
+    "question": "In 8086 microprocessor, which one of the following is not true?",
+    "options": {
+      "A": "Coprocessor is interfaced in max mode",
+      "B": "Coprocessor is interfaced in min mode",
+      "C": "I/O can be interfaced in min/max mode",
+      "D": "Supports pipelining"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 277,
+    "question": "Which flag of flag register is set to 1 when the result of arithmetic or logical operation is zero?",
+    "options": {
+      "A": "Binary bit",
+      "B": "Zero flag",
+      "C": "Sign flag",
+      "D": "Overflow flag"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 278,
+    "question": "AX, BX, CX and DX are known as",
+    "options": {
+      "A": "segment registers",
+      "B": "general-purpose registers",
+      "C": "index registers",
+      "D": "special-purpose registers"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 279,
+    "question": "In assembly language programming, DS stands for",
+    "options": {
+      "A": "Direct Segment",
+      "B": "Declare Segment",
+      "C": "Divide Segment",
+      "D": "Data Segment"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 280,
+    "question": "The alternate way of writing the instruction ADD#5, R1 is",
+    "options": {
+      "A": "ADDI 5, R1",
+      "B": "ADD [5], [R1]",
+      "C": "ADDIME 5, [R1]",
+      "D": "None of the above"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 281,
+    "question": "The protocol primarily used for browsing data is",
+    "options": {
+      "A": "FTB",
+      "B": "HTTP",
+      "C": "TCP",
+      "D": "SMTP"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 282,
+    "question": "Which of the following layers of OSI model is not present in the TCP/IP model?",
+    "options": {
+      "A": "Transport layer",
+      "B": "Application layer",
+      "C": "Session layer",
+      "D": "Network layer"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 283,
+    "question": "The length of IPv4 address is",
+    "options": {
+      "A": "16 bits",
+      "B": "32 bits",
+      "C": "64 bits",
+      "D": "128 bits"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 284,
+    "question": "The device used to connect two dissimilar types of network is",
+    "options": {
+      "A": "switch",
+      "B": "bridge",
+      "C": "gateway",
+      "D": "modem"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 285,
+    "question": "BNC connector is generally used in",
+    "options": {
+      "A": "ring topology",
+      "B": "bus topology",
+      "C": "tree topology",
+      "D": "mesh topology"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 286,
+    "question": "The data link layer takes the packet from ____ and breaks it into frames.",
+    "options": {
+      "A": "network layer",
+      "B": "data link layer",
+      "C": "application layer",
+      "D": "transport layer"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 287,
+    "question": "Packet in the IP layer is called as",
+    "options": {
+      "A": "datagram",
+      "B": "segment",
+      "C": "fragment",
+      "D": "frame"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 288,
+    "question": "TCP/IP layer is equivalent to combined session, presentation and ____.",
+    "options": {
+      "A": "network layer",
+      "B": "application layer",
+      "C": "transport layer",
+      "D": "physical layer"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 289,
+    "question": "Which of the following services use TCP? I. DHCP; II. SMTP; III. HTTP; IV. TFTP; V. FTP",
+    "options": {
+      "A": "I and II",
+      "B": "II, III and V",
+      "C": "I, II and IV",
+      "D": "I, III and IV"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 290,
+    "question": "The file format that uses a shorthand representation of musical notes and durations stored in numeric form is",
+    "options": {
+      "A": "AIF",
+      "B": "WAV",
+      "C": "MIDI",
+      "D": "TIFF"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 291,
+    "question": "Expand JPEG.",
+    "options": {
+      "A": "Joint Photo Expert Gross",
+      "B": "Joint Photographic Experts Group",
+      "C": "Joint Processor Experts Group",
+      "D": "Joint Photographic Expression Group"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 292,
+    "question": "A 4-bit color image can have ____ different colors.",
+    "options": {
+      "A": "4",
+      "B": "8",
+      "C": "16",
+      "D": "32"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 293,
+    "question": "The color model used for printing is",
+    "options": {
+      "A": "CMYK",
+      "B": "YUV",
+      "C": "RGB",
+      "D": "additive"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 294,
+    "question": "Dynamic web pages are not generated using",
+    "options": {
+      "A": "CSS",
+      "B": "PHP",
+      "C": "JSP",
+      "D": "ASP.NET"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 295,
+    "question": "There are ____ levels of heading in HTML.",
+    "options": {
+      "A": "three",
+      "B": "four",
+      "C": "five",
+      "D": "six"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 296,
+    "question": "HTML attribute used to define the inline styles is",
+    "options": {
+      "A": "class",
+      "B": "type",
+      "C": "style",
+      "D": "None of the above"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 297,
+    "question": "Common gateway interface is used to",
+    "options": {
+      "A": "generate web pages",
+      "B": "generate executable files from web content",
+      "C": "stream videos",
+      "D": "download media files"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 298,
+    "question": "The HTML tags used to add rows in a table are",
+    "options": {
+      "A": "<td> and </td>",
+      "B": "<th> and </th>",
+      "C": "<tr> and </tr>",
+      "D": "<tb> and </tb>"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 299,
+    "question": "The decoded instructions are stored in the",
+    "options": {
+      "A": "accumulator",
+      "B": "memory address register",
+      "C": "general-purpose register",
+      "D": "instruction register"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 300,
+    "question": "Memory that requires to be refreshed many times per second is",
+    "options": {
+      "A": "static RAM",
+      "B": "dynamic RAM",
+      "C": "ROM",
+      "D": "EPROM"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 301,
+    "question": "Cache memory acts between",
+    "options": {
+      "A": "ROM and RAM",
+      "B": "CPU and ROM",
+      "C": "CPU and RAM",
+      "D": "CPU and hard disk"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 302,
+    "question": "Floating-point representation is used to store",
+    "options": {
+      "A": "real integers",
+      "B": "whole numbers",
+      "C": "Boolean values",
+      "D": "integers"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 303,
+    "question": "The circuit that converts binary data to decimal is",
+    "options": {
+      "A": "encoder",
+      "B": "multiplexer",
+      "C": "decoder",
+      "D": "code converter"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 304,
+    "question": "The I/O devices are connected to CPU by",
+    "options": {
+      "A": "control circuit",
+      "B": "BUS",
+      "C": "signal",
+      "D": "memory"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 305,
+    "question": "Convert 187(10) to binary.",
+    "options": {
+      "A": "10111011(2)",
+      "B": "11011101(2)",
+      "C": "10111101(2)",
+      "D": "10111100(2)"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 306,
+    "question": "The addressing mode of the instruction MOV CX, [BX + SI + 20 H] is",
+    "options": {
+      "A": "immediate addressing mode",
+      "B": "relative-based index addressing mode",
+      "C": "implicit addressing mode",
+      "D": "register relative addressing mode"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 307,
+    "question": "How many two-input AND and OR gates are required to realize Y = CD + EF + G?",
+    "options": {
+      "A": "2, 2",
+      "B": "2, 3",
+      "C": "3, 3",
+      "D": "3, 2"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 308,
+    "question": "If one of the inputs to a gate suddenly becomes low but still the output is high, the gate is",
+    "options": {
+      "A": "AND",
+      "B": "NAND",
+      "C": "NOR",
+      "D": "OR"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 309,
+    "question": "Boolean expression for the given logic circuit (inputs A, B through an OR gate; combined with C via AND; combined with D via OR; combined with E via AND) is",
+    "options": {
+      "A": "(A + B * C)DE",
+      "B": "C(A + B)DE",
+      "C": "A + BCDE",
+      "D": "ABCDE"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 310,
+    "question": "According to Boolean law, A + 1 =",
+    "options": {
+      "A": "1",
+      "B": "A",
+      "C": "0",
+      "D": "A'"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 311,
+    "question": "A D flip-flop is transparent when",
+    "options": {
+      "A": "the output is low",
+      "B": "the output follows clock",
+      "C": "the output follows input",
+      "D": "the output is high"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 312,
+    "question": "Logic family with minimum power dissipation is",
+    "options": {
+      "A": "ECL",
+      "B": "CMOS",
+      "C": "TTL",
+      "D": "JFET"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 313,
+    "question": "In a full-wave rectifier, the current in each diode flows",
+    "options": {
+      "A": "for complete cycle of the input signal",
+      "B": "for half-cycle of the input signal",
+      "C": "for less than half of the input signal",
+      "D": "only for the positive half-cycle of the input signal"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 314,
+    "question": "In a p-n-p transistor, the current carriers are",
+    "options": {
+      "A": "acceptor ions",
+      "B": "donor ions",
+      "C": "free electrons",
+      "D": "holes"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 315,
+    "question": "Which device is used to back up the data?",
+    "options": {
+      "A": "Optical disc",
+      "B": "Tape",
+      "C": "Network drive",
+      "D": "All of the above"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 316,
+    "question": "Which of the following is not correct model in software development paradigm?",
+    "options": {
+      "A": "Waterfall model",
+      "B": "P-model",
+      "C": "Spiral model",
+      "D": "V-model"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 317,
+    "question": "Which of the following is also known as 'behavioral' testing?",
+    "options": {
+      "A": "Black-box testing",
+      "B": "White-box testing",
+      "C": "Grey-box testing",
+      "D": "Green-box testing"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 318,
+    "question": "Alpha testing is done at",
+    "options": {
+      "A": "developer's end",
+      "B": "user's end",
+      "C": "developer's and user's end",
+      "D": "None of the above"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 319,
+    "question": "Which of the following is not a phase of prototyping model?",
+    "options": {
+      "A": "Quick design",
+      "B": "Coding",
+      "C": "Prototype refinement",
+      "D": "User requirement"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 320,
+    "question": "Functional testing is also known as",
+    "options": {
+      "A": "white-box testing",
+      "B": "black-box testing",
+      "C": "grey-box testing",
+      "D": "glass-box testing"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 321,
+    "question": "Checking quality of software in both simulated and live environments is known as",
+    "options": {
+      "A": "verification",
+      "B": "correctness",
+      "C": "validation",
+      "D": "confirmation"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 322,
+    "question": "In the spiral model, 'risk analysis' is performed",
+    "options": {
+      "A": "in the first loop",
+      "B": "in the first and second loop",
+      "C": "in every loop",
+      "D": "It is performed before using spiral model"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 323,
+    "question": "Identify the term not related to testing.",
+    "options": {
+      "A": "Failure",
+      "B": "Error",
+      "C": "Test case",
+      "D": "Test bot"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 324,
+    "question": "Structure chart is a product of",
+    "options": {
+      "A": "requirements gathering",
+      "B": "requirements analysis",
+      "C": "design",
+      "D": "coding"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 325,
+    "question": "Identify which of these is/are not input device(s).",
+    "options": {
+      "A": "OMR, OCR, MICR",
+      "B": "Biometric sensor",
+      "C": "Scanner, microphone",
+      "D": "Projector, plotter"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 326,
+    "question": "VGA stands for",
+    "options": {
+      "A": "Visual Graphics Adapter",
+      "B": "Video Graphics Adapter",
+      "C": "Video Graphics Array",
+      "D": "Visual Graphics Array"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 327,
+    "question": "Hardware testing and loading of OS is known as",
+    "options": {
+      "A": "self-testing",
+      "B": "POST",
+      "C": "booting",
+      "D": "operation testing"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 328,
+    "question": "SMPS stands for",
+    "options": {
+      "A": "Switched Mode Power Supply",
+      "B": "Start Mode Power Supply",
+      "C": "Store Mode Power Supply",
+      "D": "Single Mode Power Supply"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 329,
+    "question": "A personal computer uses a number of chips mounted on a circuit board called",
+    "options": {
+      "A": "microprocessor",
+      "B": "system board",
+      "C": "daughterboard",
+      "D": "motherboard"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 330,
+    "question": "The example of an impact printer is",
+    "options": {
+      "A": "dot-matrix printer",
+      "B": "inkjet printer",
+      "C": "laser printer",
+      "D": "thermal printer"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 331,
+    "question": "RS-232 is a standard which applies for",
+    "options": {
+      "A": "parallel port",
+      "B": "serial port",
+      "C": "network port",
+      "D": "game port"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 332,
+    "question": "Valid I/O address for configuring a new network interface card is",
+    "options": {
+      "A": "356",
+      "B": "360",
+      "C": "2F8",
+      "D": "3F8"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 333,
+    "question": "Computer component that is environmentally recycled easily is",
+    "options": {
+      "A": "CMOS battery",
+      "B": "motherboard",
+      "C": "cathode-ray tube",
+      "D": "toner cartridge"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 334,
+    "question": "Operator overloading is an example of",
+    "options": {
+      "A": "simple inheritance",
+      "B": "compile-time polymorphism",
+      "C": "run-time polymorphism",
+      "D": "multiple inheritance"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 335,
+    "question": "The operator that cannot be overloaded in C++ is",
+    "options": {
+      "A": "::",
+      "B": "--",
+      "C": "+",
+      "D": "++"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 336,
+    "question": "The private and protected members of a class can be accessed by",
+    "options": {
+      "A": "friend of a class",
+      "B": "member function of a derived class",
+      "C": "Both (A) and (B)",
+      "D": "Neither (A) nor (B)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 337,
+    "question": "The destructor in inheritance of C++ is executed",
+    "options": {
+      "A": "from base class to the derived class",
+      "B": "from derived class to the base class",
+      "C": "only in the base class",
+      "D": "only in the derived class"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 338,
+    "question": "In C++, virtual function is used in",
+    "options": {
+      "A": "function overloading",
+      "B": "function overriding",
+      "C": "constructor overloading",
+      "D": "operator overloading"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 339,
+    "question": "The index number of the last element of an array with 9 elements is",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "8",
+      "D": "9"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 340,
+    "question": "A non-member function that can access the private data of a class is called",
+    "options": {
+      "A": "pure member function",
+      "B": "library function",
+      "C": "static function",
+      "D": "friend function"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 341,
+    "question": "In C++, the class variables are called as",
+    "options": {
+      "A": "functions",
+      "B": "constants",
+      "C": "objects",
+      "D": "methods"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 342,
+    "question": "Which of the following is the correct identifier?",
+    "options": {
+      "A": "$var_name",
+      "B": "VAR_123",
+      "C": "varname@",
+      "D": "None of the above"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 343,
+    "question": "Identify the odd one out.",
+    "options": {
+      "A": "Default constructor",
+      "B": "Friend constructor",
+      "C": "Parameterized constructor",
+      "D": "Copy constructor"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 344,
+    "question": "Instance and schemas are parts of",
+    "options": {
+      "A": "data definition",
+      "B": "data manipulation",
+      "C": "data models",
+      "D": "data redundancy"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 345,
+    "question": "A foreign key is a/an",
+    "options": {
+      "A": "primary key of a relation which is an attribute in another relation",
+      "B": "superkey of a relation which is an attribute in more than one other relation",
+      "C": "attribute of a relation that is a primary key of another relation",
+      "D": "primary key of a relation that does not occur anywhere else in the schema"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 346,
+    "question": "____ is based on the concept of full functional dependency.",
+    "options": {
+      "A": "1NF",
+      "B": "2NF",
+      "C": "3NF",
+      "D": "BCNF"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 347,
+    "question": "Which of the following is an aggregate function in SQL?",
+    "options": {
+      "A": "GROUP BY",
+      "B": "UNION",
+      "C": "COUNT",
+      "D": "GRANT"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 348,
+    "question": "Transaction state that makes changes to the database is",
+    "options": {
+      "A": "partially commit state",
+      "B": "abort state",
+      "C": "ready state",
+      "D": "commit state"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 349,
+    "question": "Lost update and dirty read problems are associated with",
+    "options": {
+      "A": "normalization",
+      "B": "transaction processing",
+      "C": "database recovery",
+      "D": "concurrency control"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 350,
+    "question": "A relation is in 2NF but not in 3NF if it has",
+    "options": {
+      "A": "a partial dependency",
+      "B": "a transitive dependency",
+      "C": "a multivalued dependency",
+      "D": "no dependency"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 351,
+    "question": "In SQL, which join returns all rows from both tables, with NULLs where there is no match?",
+    "options": {
+      "A": "Inner join",
+      "B": "Left join",
+      "C": "Right join",
+      "D": "Full outer join"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 352,
+    "question": "Which of the following is NOT a valid transaction state?",
+    "options": {
+      "A": "Active",
+      "B": "Partially committed",
+      "C": "Failed",
+      "D": "Suspended"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 353,
+    "question": "The concept of storing the same data at multiple places, leading to inconsistency, is called",
+    "options": {
+      "A": "Normalization",
+      "B": "Data redundancy",
+      "C": "Indexing",
+      "D": "Data integrity"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 354,
+    "question": "Which SQL clause is used to filter groups after using GROUP BY?",
+    "options": {
+      "A": "WHERE",
+      "B": "HAVING",
+      "C": "FILTER",
+      "D": "ORDER BY"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 355,
+    "question": "A schedule is said to be serializable if it is equivalent to",
+    "options": {
+      "A": "some serial schedule",
+      "B": "a concurrent schedule",
+      "C": "a deadlocked schedule",
+      "D": "none of the above"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 356,
+    "question": "In an ER diagram, a diamond shape represents",
+    "options": {
+      "A": "an entity",
+      "B": "an attribute",
+      "C": "a relationship",
+      "D": "a key"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 357,
+    "question": "Which of the following is used to enforce referential integrity in SQL?",
+    "options": {
+      "A": "Primary key",
+      "B": "Foreign key",
+      "C": "Unique key",
+      "D": "Composite key"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 358,
+    "question": "In C++, which operator is used to allocate memory dynamically?",
+    "options": {
+      "A": "malloc",
+      "B": "alloc",
+      "C": "new",
+      "D": "create"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 359,
+    "question": "Which operator is used in C++ to access the value pointed to by a pointer?",
+    "options": {
+      "A": "&",
+      "B": "*",
+      "C": "->",
+      "D": "%"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 360,
+    "question": "In C++, the operator used to obtain the address of a variable is",
+    "options": {
+      "A": "*",
+      "B": "&",
+      "C": "@",
+      "D": "#"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 361,
+    "question": "Which C++ function is used to determine the length of a C-style string?",
+    "options": {
+      "A": "length()",
+      "B": "size()",
+      "C": "strlen()",
+      "D": "strcount()"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 362,
+    "question": "A pointer that does not point to any valid memory location is called a",
+    "options": {
+      "A": "null pointer",
+      "B": "void pointer",
+      "C": "wild pointer",
+      "D": "dangling pointer"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 363,
+    "question": "A pointer that points to a memory location that has already been freed is called a",
+    "options": {
+      "A": "null pointer",
+      "B": "dangling pointer",
+      "C": "void pointer",
+      "D": "smart pointer"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 364,
+    "question": "In C++, an array name essentially acts as a",
+    "options": {
+      "A": "constant pointer to its first element",
+      "B": "variable pointer",
+      "C": "reference to the last element",
+      "D": "structure"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 365,
+    "question": "Which C++ keyword is used to prevent a function from modifying the object it is called on?",
+    "options": {
+      "A": "static",
+      "B": "const",
+      "C": "final",
+      "D": "volatile"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 366,
+    "question": "Which of the following correctly declares a pointer to an integer in C++?",
+    "options": {
+      "A": "int ptr;",
+      "B": "int &ptr;",
+      "C": "int *ptr;",
+      "D": "ptr int;"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 367,
+    "question": "In C++, a virtual function is resolved at",
+    "options": {
+      "A": "compile time",
+      "B": "run time",
+      "C": "link time",
+      "D": "load time"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 368,
+    "question": "A pure virtual function in C++ is declared by",
+    "options": {
+      "A": "assigning it a value of 1",
+      "B": "assigning it a value of 0",
+      "C": "using the keyword 'pure'",
+      "D": "using the keyword 'abstract'"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 369,
+    "question": "Which type of inheritance involves a derived class inheriting from more than one base class?",
+    "options": {
+      "A": "Single inheritance",
+      "B": "Multiple inheritance",
+      "C": "Multilevel inheritance",
+      "D": "Hierarchical inheritance"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 370,
+    "question": "The scheduling algorithm that can lead to the 'convoy effect' is",
+    "options": {
+      "A": "Round Robin",
+      "B": "FCFS",
+      "C": "Priority scheduling",
+      "D": "SJF"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 371,
+    "question": "Thrashing in an operating system occurs due to",
+    "options": {
+      "A": "excessive paging activity",
+      "B": "CPU overheating",
+      "C": "disk fragmentation",
+      "D": "network congestion"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 372,
+    "question": "Which of the following is a necessary condition for deadlock to occur?",
+    "options": {
+      "A": "Mutual exclusion",
+      "B": "Preemption",
+      "C": "Sequential access",
+      "D": "Multitasking"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 373,
+    "question": "Which file allocation method suffers most from external fragmentation?",
+    "options": {
+      "A": "Linked allocation",
+      "B": "Indexed allocation",
+      "C": "Contiguous allocation",
+      "D": "None of the above"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 374,
+    "question": "In operating systems, access control lists (ACLs) are primarily used for",
+    "options": {
+      "A": "process scheduling",
+      "B": "file and resource protection",
+      "C": "memory allocation",
+      "D": "CPU pipelining"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 375,
+    "question": "Which scheduling algorithm gives preference to the process with the smallest burst time?",
+    "options": {
+      "A": "FCFS",
+      "B": "Round Robin",
+      "C": "SJF",
+      "D": "Priority"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 376,
+    "question": "In operating systems, a semaphore is primarily used for",
+    "options": {
+      "A": "process synchronization",
+      "B": "memory compaction",
+      "C": "file indexing",
+      "D": "CPU scheduling"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 377,
+    "question": "Which directory structure allows a file to appear in multiple directories?",
+    "options": {
+      "A": "Single-level directory",
+      "B": "Two-level directory",
+      "C": "Acyclic-graph directory",
+      "D": "Tree-structured directory"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 378,
+    "question": "The time taken to bring a page from disk into memory during a page fault is called",
+    "options": {
+      "A": "seek time",
+      "B": "page fault service time",
+      "C": "rotational latency",
+      "D": "access time"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 379,
+    "question": "Belady's anomaly is associated with which page replacement algorithm?",
+    "options": {
+      "A": "LRU",
+      "B": "Optimal",
+      "C": "FIFO",
+      "D": "LFU"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 380,
+    "question": "The maximum depth of recursion a program can achieve is limited by the size of the",
+    "options": {
+      "A": "heap",
+      "B": "stack",
+      "C": "data segment",
+      "D": "code segment"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 381,
+    "question": "Breadth First Search (BFS) traversal of a graph uses which data structure?",
+    "options": {
+      "A": "Stack",
+      "B": "Queue",
+      "C": "Tree",
+      "D": "Heap"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 382,
+    "question": "Depth First Search (DFS) traversal of a graph uses which data structure?",
+    "options": {
+      "A": "Queue",
+      "B": "Stack",
+      "C": "Array",
+      "D": "Hash table"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 383,
+    "question": "In a doubly linked list, each node contains",
+    "options": {
+      "A": "only a pointer to the next node",
+      "B": "only a pointer to the previous node",
+      "C": "pointers to both next and previous nodes",
+      "D": "no pointers"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 384,
+    "question": "A linked list in which the last node points back to the first node is called a",
+    "options": {
+      "A": "singly linked list",
+      "B": "doubly linked list",
+      "C": "circular linked list",
+      "D": "header linked list"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 385,
+    "question": "The technique used to resolve collisions in a hash table by storing multiple elements at the same index using a linked list is called",
+    "options": {
+      "A": "Open addressing",
+      "B": "Chaining",
+      "C": "Linear probing",
+      "D": "Rehashing"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 386,
+    "question": "The average time complexity of searching in a well-implemented hash table is",
+    "options": {
+      "A": "O(n)",
+      "B": "O(log n)",
+      "C": "O(1)",
+      "D": "O(n^2)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 387,
+    "question": "Which sorting algorithm has the best worst-case time complexity of O(n log n)?",
+    "options": {
+      "A": "Bubble sort",
+      "B": "Insertion sort",
+      "C": "Merge sort",
+      "D": "Selection sort"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 388,
+    "question": "A complete binary tree with n nodes has a height of approximately",
+    "options": {
+      "A": "O(n)",
+      "B": "O(log n)",
+      "C": "O(n log n)",
+      "D": "O(n^2)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 389,
+    "question": "In a min-heap, the smallest element is always located at the",
+    "options": {
+      "A": "leaf node",
+      "B": "root node",
+      "C": "middle node",
+      "D": "rightmost node"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 390,
+    "question": "Which data structure is used to implement priority queues most efficiently?",
+    "options": {
+      "A": "Array",
+      "B": "Linked list",
+      "C": "Heap",
+      "D": "Stack"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 391,
+    "question": "DMA stands for",
+    "options": {
+      "A": "Direct Memory Access",
+      "B": "Dynamic Memory Allocation",
+      "C": "Data Movement Address",
+      "D": "Direct Module Access"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 392,
+    "question": "DMA is primarily used to",
+    "options": {
+      "A": "increase CPU clock speed",
+      "B": "transfer data between I/O devices and memory without CPU intervention",
+      "C": "manage virtual memory",
+      "D": "compile programs faster"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 393,
+    "question": "During a DMA transfer, the technique in which the DMA controller and CPU take turns using the memory bus is called",
+    "options": {
+      "A": "Burst mode",
+      "B": "Cycle stealing",
+      "C": "Interrupt mode",
+      "D": "Programmed I/O"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 394,
+    "question": "Which of the following is the slowest method of I/O data transfer?",
+    "options": {
+      "A": "DMA",
+      "B": "Interrupt-driven I/O",
+      "C": "Programmed I/O",
+      "D": "Memory-mapped I/O"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 395,
+    "question": "In DMA, the CPU is interrupted by the DMA controller only",
+    "options": {
+      "A": "before the transfer starts",
+      "B": "after the entire block of data has been transferred",
+      "C": "for every byte transferred",
+      "D": "continuously during transfer"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 396,
+    "question": "Memory-mapped I/O means that",
+    "options": {
+      "A": "I/O devices are assigned addresses in the same address space as memory",
+      "B": "memory is stored on I/O devices",
+      "C": "I/O devices have their own separate CPU",
+      "D": "memory access requires an I/O request"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 397,
+    "question": "The instruction cycle consists mainly of",
+    "options": {
+      "A": "fetch, decode, execute",
+      "B": "compile, link, load",
+      "C": "read, write, erase",
+      "D": "encode, transmit, decode"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 398,
+    "question": "The 8085 microprocessor is a",
+    "options": {
+      "A": "4-bit processor",
+      "B": "8-bit processor",
+      "C": "16-bit processor",
+      "D": "32-bit processor"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 399,
+    "question": "Which flag in the 8085 microprocessor is set when there is a carry out of the most significant bit?",
+    "options": {
+      "A": "Zero flag",
+      "B": "Carry flag",
+      "C": "Sign flag",
+      "D": "Parity flag"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 400,
+    "question": "The number of address lines in the 8085 microprocessor is",
+    "options": {
+      "A": "8",
+      "B": "12",
+      "C": "16",
+      "D": "20"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 401,
+    "question": "In assembly language, the instruction that transfers control unconditionally to a specified address is",
+    "options": {
+      "A": "CALL",
+      "B": "JMP",
+      "C": "RET",
+      "D": "NOP"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 402,
+    "question": "Which of the following instructions is used to halt the execution of a program in 8085?",
+    "options": {
+      "A": "STOP",
+      "B": "END",
+      "C": "HLT",
+      "D": "EXIT"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 403,
+    "question": "The number of registers directly accessible in the 8085 microprocessor's general-purpose set is",
+    "options": {
+      "A": "4",
+      "B": "6",
+      "C": "8",
+      "D": "16"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 404,
+    "question": "Twisted pair cable is most susceptible to which type of interference?",
+    "options": {
+      "A": "Electromagnetic interference",
+      "B": "Light interference",
+      "C": "Sound interference",
+      "D": "Radioactive interference"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 405,
+    "question": "Which transmission medium offers the highest bandwidth and immunity to electromagnetic interference?",
+    "options": {
+      "A": "Coaxial cable",
+      "B": "Twisted pair cable",
+      "C": "Fiber optic cable",
+      "D": "Microwave"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 406,
+    "question": "Which network topology requires the most cabling and offers the highest redundancy?",
+    "options": {
+      "A": "Bus topology",
+      "B": "Star topology",
+      "C": "Mesh topology",
+      "D": "Ring topology"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 407,
+    "question": "In a star topology, if the central hub fails, then",
+    "options": {
+      "A": "only one node is affected",
+      "B": "the entire network goes down",
+      "C": "the network automatically reconfigures",
+      "D": "nothing happens"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 408,
+    "question": "Which protocol is used to dynamically assign IP addresses to devices on a network?",
+    "options": {
+      "A": "DNS",
+      "B": "DHCP",
+      "C": "ARP",
+      "D": "SNMP"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 409,
+    "question": "Which layer of the OSI model is responsible for routing packets between different networks?",
+    "options": {
+      "A": "Data link layer",
+      "B": "Network layer",
+      "C": "Transport layer",
+      "D": "Session layer"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 410,
+    "question": "Which protocol resolves an IP address to a MAC address?",
+    "options": {
+      "A": "RARP",
+      "B": "ARP",
+      "C": "DHCP",
+      "D": "ICMP"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 411,
+    "question": "The default port number used by HTTP is",
+    "options": {
+      "A": "21",
+      "B": "25",
+      "C": "80",
+      "D": "443"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 412,
+    "question": "The default port number used by HTTPS is",
+    "options": {
+      "A": "80",
+      "B": "21",
+      "C": "443",
+      "D": "23"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 413,
+    "question": "Which protocol is used to send email from a client to a server?",
+    "options": {
+      "A": "POP3",
+      "B": "IMAP",
+      "C": "SMTP",
+      "D": "FTP"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 414,
+    "question": "A network of computers spread across a large geographical area, such as a country, is called a",
+    "options": {
+      "A": "LAN",
+      "B": "MAN",
+      "C": "WAN",
+      "D": "PAN"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 415,
+    "question": "Which HTML tag is used to define an unordered list?",
+    "options": {
+      "A": "<ol>",
+      "B": "<ul>",
+      "C": "<list>",
+      "D": "<dl>"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 416,
+    "question": "Which HTML tag is used to create a hyperlink?",
+    "options": {
+      "A": "<link>",
+      "B": "<a>",
+      "C": "<href>",
+      "D": "<hlink>"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 417,
+    "question": "In CSS, which property is used to change the text color of an element?",
+    "options": {
+      "A": "font-color",
+      "B": "text-color",
+      "C": "color",
+      "D": "fg-color"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 418,
+    "question": "Which CSS selector is used to select an element with a specific id?",
+    "options": {
+      "A": ".",
+      "B": "#",
+      "C": "*",
+      "D": "@"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 419,
+    "question": "The process of reducing the size of an audio or video file by removing redundant data is called",
+    "options": {
+      "A": "Sampling",
+      "B": "Quantization",
+      "C": "Compression",
+      "D": "Rendering"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 420,
+    "question": "Sampling rate in digital audio refers to",
+    "options": {
+      "A": "the number of bits used per sample",
+      "B": "the number of samples taken per second",
+      "C": "the volume level of audio",
+      "D": "the compression ratio"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 421,
+    "question": "Which of the following image file formats supports lossless compression?",
+    "options": {
+      "A": "JPEG",
+      "B": "PNG",
+      "C": "BMP raw",
+      "D": "MPEG"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 422,
+    "question": "Which of the following is a lossy compression format commonly used for photographs?",
+    "options": {
+      "A": "PNG",
+      "B": "JPEG",
+      "C": "BMP",
+      "D": "GIF"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 423,
+    "question": "Which of the following software testing methods focuses on the internal structure and code of a program?",
+    "options": {
+      "A": "Black-box testing",
+      "B": "White-box testing",
+      "C": "Grey-box testing",
+      "D": "Acceptance testing"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 424,
+    "question": "Which of the following is an example of a non-functional requirement?",
+    "options": {
+      "A": "The system shall calculate payroll",
+      "B": "The system shall respond within 2 seconds",
+      "C": "The system shall generate a report",
+      "D": "The system shall allow login"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 425,
+    "question": "In the waterfall model, which phase comes immediately after requirement analysis?",
+    "options": {
+      "A": "Coding",
+      "B": "System design",
+      "C": "Testing",
+      "D": "Maintenance"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 426,
+    "question": "Which testing level is performed to check if individual modules of software work correctly in isolation?",
+    "options": {
+      "A": "System testing",
+      "B": "Integration testing",
+      "C": "Unit testing",
+      "D": "Acceptance testing"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 427,
+    "question": "Which type of testing checks that different modules work together correctly after being combined?",
+    "options": {
+      "A": "Unit testing",
+      "B": "Integration testing",
+      "C": "Regression testing",
+      "D": "Stress testing"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 428,
+    "question": "Which motherboard component stores the BIOS settings and system clock information even when the computer is powered off?",
+    "options": {
+      "A": "RAM",
+      "B": "CMOS battery",
+      "C": "Chipset",
+      "D": "CPU socket"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 429,
+    "question": "Which of the following storage devices provides the fastest data access due to having no moving parts?",
+    "options": {
+      "A": "HDD",
+      "B": "SSD",
+      "C": "CD-ROM",
+      "D": "Magnetic tape"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 430,
+    "question": "Which port/interface is commonly used to connect a keyboard or mouse to a modern computer?",
+    "options": {
+      "A": "VGA",
+      "B": "USB",
+      "C": "Ethernet",
+      "D": "SATA"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 431,
+    "question": "SATA is primarily used to connect which type of device to the motherboard?",
+    "options": {
+      "A": "Monitor",
+      "B": "Storage drives (HDD/SSD)",
+      "C": "Keyboard",
+      "D": "Speaker"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 432,
+    "question": "SMPS in a computer is responsible for",
+    "options": {
+      "A": "converting AC to regulated DC power",
+      "B": "cooling the CPU",
+      "C": "storing data permanently",
+      "D": "processing graphics"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 433,
+    "question": "POST in computer systems stands for",
+    "options": {
+      "A": "Power-On Self Test",
+      "B": "Program Output Self Test",
+      "C": "Post Operating System Test",
+      "D": "Primary Output Signal Transfer"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 434,
+    "question": "Which of the following is a common troubleshooting step when a computer does not boot?",
+    "options": {
+      "A": "Check power cable and connections",
+      "B": "Reinstall the browser",
+      "C": "Change the desktop wallpaper",
+      "D": "Update the antivirus"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 435,
+    "question": "Which number system uses digits 0 and 1 only?",
+    "options": {
+      "A": "Decimal",
+      "B": "Octal",
+      "C": "Binary",
+      "D": "Hexadecimal"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 436,
+    "question": "The 1's complement of the binary number 1010 is",
+    "options": {
+      "A": "0101",
+      "B": "1011",
+      "C": "0110",
+      "D": "1010"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 437,
+    "question": "The 2's complement of the binary number 1010 is",
+    "options": {
+      "A": "0101",
+      "B": "0110",
+      "C": "1011",
+      "D": "1001"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 438,
+    "question": "In Boolean algebra, the expression A.A' equals",
+    "options": {
+      "A": "1",
+      "B": "A",
+      "C": "0",
+      "D": "A'"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 439,
+    "question": "Which logic gate produces a HIGH output only when both inputs are different?",
+    "options": {
+      "A": "AND",
+      "B": "OR",
+      "C": "XOR",
+      "D": "NAND"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 440,
+    "question": "A JK flip-flop enters a toggle state when",
+    "options": {
+      "A": "J=0, K=0",
+      "B": "J=0, K=1",
+      "C": "J=1, K=0",
+      "D": "J=1, K=1"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 441,
+    "question": "Which operator is used to access members through pointers?",
+    "options": {
+      "A": "::",
+      "B": ".",
+      "C": "->",
+      "D": "*"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 442,
+    "question": "Which cannot be overloaded in C++?",
+    "options": {
+      "A": "sizeof",
+      "B": "+=",
+      "C": "[]",
+      "D": "()"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 443,
+    "question": "Which normal form removes partial dependency?",
+    "options": {
+      "A": "1NF",
+      "B": "2NF",
+      "C": "3NF",
+      "D": "BCNF"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 444,
+    "question": "Which normal form removes transitive dependency?",
+    "options": {
+      "A": "2NF",
+      "B": "3NF",
+      "C": "BCNF",
+      "D": "4NF"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 445,
+    "question": "TRUNCATE is",
+    "options": {
+      "A": "DDL",
+      "B": "DML",
+      "C": "DCL",
+      "D": "TCL"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 446,
+    "question": "Primary key cannot contain",
+    "options": {
+      "A": "Unique values",
+      "B": "NULL values",
+      "C": "Integers",
+      "D": "Strings"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 447,
+    "question": "ACID property A stands for",
+    "options": {
+      "A": "Atomicity",
+      "B": "Accuracy",
+      "C": "Availability",
+      "D": "Association"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 448,
+    "question": "Best CPU scheduling for minimum average waiting time",
+    "options": {
+      "A": "FCFS",
+      "B": "Round Robin",
+      "C": "SJF",
+      "D": "Priority"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 449,
+    "question": "Round Robin scheduling uses",
+    "options": {
+      "A": "Semaphore",
+      "B": "Time quantum",
+      "C": "Mutex",
+      "D": "Priority"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 450,
+    "question": "FIFO stands for",
+    "options": {
+      "A": "First In First Out",
+      "B": "Fast In Fast Out",
+      "C": "First Into File",
+      "D": "File In File Out"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 451,
+    "question": "Inorder traversal is",
+    "options": {
+      "A": "Root Left Right",
+      "B": "Left Root Right",
+      "C": "Left Right Root",
+      "D": "Right Root Left"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 452,
+    "question": "Postorder traversal is",
+    "options": {
+      "A": "Left Right Root",
+      "B": "Root Left Right",
+      "C": "Right Left Root",
+      "D": "Root Right Left"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 453,
+    "question": "Merge sort uses",
+    "options": {
+      "A": "Greedy",
+      "B": "Divide and Conquer",
+      "C": "Backtracking",
+      "D": "DP"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 454,
+    "question": "Router works at",
+    "options": {
+      "A": "Data Link",
+      "B": "Network",
+      "C": "Transport",
+      "D": "Physical"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 455,
+    "question": "FTP default port",
+    "options": {
+      "A": "20/21",
+      "B": "22",
+      "C": "23",
+      "D": "53"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 456,
+    "question": "8086 is a",
+    "options": {
+      "A": "8-bit",
+      "B": "16-bit",
+      "C": "32-bit",
+      "D": "64-bit"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 457,
+    "question": "RET instruction",
+    "options": {
+      "A": "Calls function",
+      "B": "Returns from subroutine",
+      "C": "Pushes stack",
+      "D": "Adds numbers"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 458,
+    "question": "MAR stores",
+    "options": {
+      "A": "Instruction",
+      "B": "Memory address",
+      "C": "Data",
+      "D": "Opcode"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 459,
+    "question": "Binary of decimal 10",
+    "options": {
+      "A": "1000",
+      "B": "1010",
+      "C": "1110",
+      "D": "1100"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 460,
+    "question": "Hexadecimal A equals",
+    "options": {
+      "A": "8",
+      "B": "9",
+      "C": "10",
+      "D": "11"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 461,
+    "question": "HTML largest heading tag",
+    "options": {
+      "A": "<h6>",
+      "B": "<head>",
+      "C": "<h1>",
+      "D": "<title>"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 462,
+    "question": "CSS stands for",
+    "options": {
+      "A": "Creative Style Sheets",
+      "B": "Cascading Style Sheets",
+      "C": "Computer Style Sheets",
+      "D": "Color Style Sheets"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 463,
+    "question": "BIOS is stored in",
+    "options": {
+      "A": "RAM",
+      "B": "ROM",
+      "C": "Cache",
+      "D": "Register"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 464,
+    "question": "Heap is mainly used for",
+    "options": {
+      "A": "Static allocation",
+      "B": "Dynamic allocation",
+      "C": "Sorting",
+      "D": "Networking"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 465,
+    "question": "Which sort is stable?",
+    "options": {
+      "A": "Quick",
+      "B": "Merge",
+      "C": "Heap",
+      "D": "Selection"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 466,
+    "question": "Quick sort average complexity",
+    "options": {
+      "A": "O(n²)",
+      "B": "O(log n)",
+      "C": "O(n log n)",
+      "D": "O(n)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 467,
+    "question": "Binary tree maximum children",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "Unlimited"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 468,
+    "question": "Graph without cycles is",
+    "options": {
+      "A": "Tree",
+      "B": "Forest",
+      "C": "Acyclic graph",
+      "D": "Heap"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 469,
+    "question": "Ping uses",
+    "options": {
+      "A": "HTTP",
+      "B": "ICMP",
+      "C": "TCP",
+      "D": "FTP"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 470,
+    "question": "Deadlock requires",
+    "options": {
+      "A": "4 conditions",
+      "B": "2 conditions",
+      "C": "1 condition",
+      "D": "5 conditions"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 471,
+    "question": "BCNF is stronger than",
+    "options": {
+      "A": "1NF",
+      "B": "2NF",
+      "C": "3NF",
+      "D": "4NF"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 472,
+    "question": "DCL command example",
+    "options": {
+      "A": "SELECT",
+      "B": "GRANT",
+      "C": "UPDATE",
+      "D": "DELETE"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 473,
+    "question": "TCL command example",
+    "options": {
+      "A": "COMMIT",
+      "B": "CREATE",
+      "C": "ALTER",
+      "D": "DROP"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 474,
+    "question": "HTTP is",
+    "options": {
+      "A": "Stateful",
+      "B": "Stateless",
+      "C": "Connectionless only",
+      "D": "Encrypted"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 475,
+    "question": "Compiler converts",
+    "options": {
+      "A": "Machine to source",
+      "B": "Source to machine",
+      "C": "Binary to decimal",
+      "D": "Assembly to C"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 476,
+    "question": "8086 address bus",
+    "options": {
+      "A": "16-bit",
+      "B": "20-bit",
+      "C": "32-bit",
+      "D": "8-bit"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 477,
+    "question": "Boolean expression A+A",
+    "options": {
+      "A": "0",
+      "B": "A",
+      "C": "1",
+      "D": "A'"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 478,
+    "question": "Primary memory includes",
+    "options": {
+      "A": "RAM",
+      "B": "Hard disk",
+      "C": "SSD",
+      "D": "DVD"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 479,
+    "question": "Motherboard connects",
+    "options": {
+      "A": "Only CPU",
+      "B": "All major components",
+      "C": "Only RAM",
+      "D": "Only storage"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 480,
+    "question": "Which OOP principle binds data and the functions operating on that data into a single unit while controlling access to the data?",
+    "options": {
+      "A": "Inheritance",
+      "B": "Encapsulation",
+      "C": "Polymorphism",
+      "D": "Abstraction"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 481,
+    "question": "In C++, if no access specifier is explicitly specified inside a class, its members are by default:",
+    "options": {
+      "A": "Public",
+      "B": "Protected",
+      "C": "Private",
+      "D": "Static"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 482,
+    "question": "Which statement about a C++ constructor is correct?",
+    "options": {
+      "A": "It must have an integer return type",
+      "B": "It must have the same name as the class",
+      "C": "It must be declared static",
+      "D": "It cannot be overloaded"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 483,
+    "question": "Which special member function is called when an object goes out of scope?",
+    "options": {
+      "A": "Constructor",
+      "B": "Destructor",
+      "C": "Copy constructor only",
+      "D": "Main function"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 484,
+    "question": "Which feature enables a base-class pointer to invoke an overridden derived-class function at runtime?",
+    "options": {
+      "A": "Static binding",
+      "B": "Virtual function",
+      "C": "Function overloading",
+      "D": "Friend function"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 485,
+    "question": "What does the expression *p represent when p is a valid pointer to an integer?",
+    "options": {
+      "A": "Address stored in p",
+      "B": "Size of p",
+      "C": "Value stored at the address held by p",
+      "D": "Address of p itself"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 486,
+    "question": "If int a[]={10,20,30,40}; and int *p=a;, what is *(p+2)?",
+    "options": {
+      "A": "10",
+      "B": "20",
+      "C": "30",
+      "D": "40"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 487,
+    "question": "Which inheritance relationship represents an 'is-a' relationship?",
+    "options": {
+      "A": "Composition",
+      "B": "Aggregation",
+      "C": "Inheritance",
+      "D": "Association only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 488,
+    "question": "Which of the following cannot be virtual in C++?",
+    "options": {
+      "A": "Member function",
+      "B": "Destructor",
+      "C": "Constructor",
+      "D": "Pure virtual function"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 489,
+    "question": "A class containing at least one pure virtual function is generally called:",
+    "options": {
+      "A": "Friend class",
+      "B": "Abstract class",
+      "C": "Static class",
+      "D": "Derived class"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 490,
+    "question": "Which operator is used for scope resolution in C++?",
+    "options": {
+      "A": "->",
+      "B": "::",
+      "C": ".",
+      "D": "=>"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 491,
+    "question": "Which function is invoked when an object is initialized from another object of the same class?",
+    "options": {
+      "A": "Destructor",
+      "B": "Copy constructor",
+      "C": "Default constructor only",
+      "D": "Virtual constructor"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 492,
+    "question": "Which of the following is NOT a characteristic of a destructor?",
+    "options": {
+      "A": "It has the same name as the class preceded by ~",
+      "B": "It has no return type",
+      "C": "It can take parameters",
+      "D": "It is called when an object is destroyed"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 493,
+    "question": "What is the output of int x=10; int *p=&x; *p=25; with respect to x?",
+    "options": {
+      "A": "10",
+      "B": "15",
+      "C": "25",
+      "D": "Undefined"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 494,
+    "question": "Which OOP concept allows one interface to be used for different underlying implementations?",
+    "options": {
+      "A": "Polymorphism",
+      "B": "Encapsulation",
+      "C": "Composition",
+      "D": "Data hiding"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 495,
+    "question": "Which level of database architecture describes the overall logical structure of the entire database?",
+    "options": {
+      "A": "External level",
+      "B": "Conceptual level",
+      "C": "Internal level",
+      "D": "Physical device level"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 496,
+    "question": "A relation in the relational model is represented as a:",
+    "options": {
+      "A": "Tree",
+      "B": "Graph",
+      "C": "Table",
+      "D": "Pointer"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 497,
+    "question": "A candidate key is a:",
+    "options": {
+      "A": "Superkey with no proper subset that is a superkey",
+      "B": "Foreign key only",
+      "C": "Key containing duplicate values",
+      "D": "Non-unique attribute"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 498,
+    "question": "Which SQL operation returns rows common to two compatible query results?",
+    "options": {
+      "A": "UNION",
+      "B": "INTERSECT",
+      "C": "EXCEPT",
+      "D": "CROSS JOIN"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 499,
+    "question": "Which join returns every row from the left relation and matching rows from the right relation?",
+    "options": {
+      "A": "INNER JOIN",
+      "B": "RIGHT JOIN",
+      "C": "LEFT OUTER JOIN",
+      "D": "CROSS JOIN"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 500,
+    "question": "In an ER diagram, a weak entity is typically identified using:",
+    "options": {
+      "A": "A double rectangle",
+      "B": "A single ellipse",
+      "C": "A diamond only",
+      "D": "A single rectangle"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 501,
+    "question": "Which property of a transaction means that either all operations are performed or none are?",
+    "options": {
+      "A": "Consistency",
+      "B": "Isolation",
+      "C": "Atomicity",
+      "D": "Durability"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 502,
+    "question": "Which ACID property ensures that committed changes survive subsequent failures?",
+    "options": {
+      "A": "Atomicity",
+      "B": "Consistency",
+      "C": "Isolation",
+      "D": "Durability"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 503,
+    "question": "In two-phase locking, the growing phase permits a transaction to:",
+    "options": {
+      "A": "Release locks only",
+      "B": "Acquire locks but not release them",
+      "C": "Acquire and release locks arbitrarily",
+      "D": "Commit only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 504,
+    "question": "Which lock permits multiple transactions to read a data item simultaneously but prevents conflicting writes?",
+    "options": {
+      "A": "Exclusive lock",
+      "B": "Shared lock",
+      "C": "Update lock only",
+      "D": "Intent-exclusive lock only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 505,
+    "question": "Which command removes selected rows based on a condition while retaining the table structure?",
+    "options": {
+      "A": "DROP",
+      "B": "DELETE",
+      "C": "ALTER",
+      "D": "RENAME"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 506,
+    "question": "Which database model organizes data primarily as records connected through parent-child relationships?",
+    "options": {
+      "A": "Relational",
+      "B": "Hierarchical",
+      "C": "Object-relational",
+      "D": "Document only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 507,
+    "question": "Which anomaly can occur when a relation is poorly normalized and a fact must be repeated in several rows?",
+    "options": {
+      "A": "Update anomaly",
+      "B": "Compilation anomaly",
+      "C": "Scheduling anomaly",
+      "D": "Parsing anomaly"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 508,
+    "question": "Which SQL keyword eliminates duplicate rows from a SELECT result?",
+    "options": {
+      "A": "UNIQUE",
+      "B": "DISTINCT",
+      "C": "REMOVE",
+      "D": "FILTER"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 509,
+    "question": "The primary role of an operating system is to:",
+    "options": {
+      "A": "Compile every program",
+      "B": "Act as an intermediary between users/applications and hardware",
+      "C": "Replace the CPU",
+      "D": "Store only user files"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 510,
+    "question": "Which data structure contains information about the state and resources of a process?",
+    "options": {
+      "A": "Page table",
+      "B": "PCB",
+      "C": "Inode",
+      "D": "Stack frame only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 511,
+    "question": "Which transition is normally caused by the CPU scheduler selecting a process from the ready queue?",
+    "options": {
+      "A": "Running to Ready",
+      "B": "Ready to Running",
+      "C": "Waiting to Terminated",
+      "D": "New to Waiting"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 512,
+    "question": "Which scheduling algorithm is specifically preemptive and always chooses the process with the shortest remaining CPU time?",
+    "options": {
+      "A": "FCFS",
+      "B": "SJF",
+      "C": "SRTF",
+      "D": "FIFO"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 513,
+    "question": "Which technique is commonly used to reduce starvation in priority scheduling?",
+    "options": {
+      "A": "Paging",
+      "B": "Aging",
+      "C": "Spooling",
+      "D": "Thrashing"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 514,
+    "question": "The time between submission of a process and its completion is called:",
+    "options": {
+      "A": "Waiting time",
+      "B": "Response time",
+      "C": "Turnaround time",
+      "D": "Burst time"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 515,
+    "question": "Which scheduling measure is the amount of time from submission until the first response is produced?",
+    "options": {
+      "A": "Response time",
+      "B": "Turnaround time",
+      "C": "Waiting time",
+      "D": "Throughput"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 516,
+    "question": "In paging, a physical memory block corresponding to a page is called a:",
+    "options": {
+      "A": "Segment",
+      "B": "Frame",
+      "C": "Sector",
+      "D": "Cluster"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 517,
+    "question": "Which page replacement algorithm is theoretically optimal but generally impractical because it requires future reference knowledge?",
+    "options": {
+      "A": "FIFO",
+      "B": "LRU",
+      "C": "Optimal",
+      "D": "Second Chance"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 518,
+    "question": "Which register contains the starting address of the page table for the current process?",
+    "options": {
+      "A": "Program Counter",
+      "B": "Page Table Base Register",
+      "C": "Instruction Register",
+      "D": "Stack Pointer"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 519,
+    "question": "Which OS technique allows a process to use an address space larger than the available physical memory?",
+    "options": {
+      "A": "Virtual memory",
+      "B": "Spooling",
+      "C": "Buffering",
+      "D": "Caching only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 520,
+    "question": "Which file allocation method stores a file's blocks in consecutive disk locations?",
+    "options": {
+      "A": "Linked allocation",
+      "B": "Indexed allocation",
+      "C": "Contiguous allocation",
+      "D": "Hashed allocation"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 521,
+    "question": "Which OS component is primarily responsible for managing input/output devices?",
+    "options": {
+      "A": "I/O management subsystem",
+      "B": "Linker",
+      "C": "Compiler",
+      "D": "Loader only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 522,
+    "question": "A context switch involves:",
+    "options": {
+      "A": "Changing only the disk partition",
+      "B": "Saving the state of one process and restoring another process's state",
+      "C": "Changing source code",
+      "D": "Replacing RAM physically"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 523,
+    "question": "Which condition is NOT one of the four Coffman conditions for deadlock?",
+    "options": {
+      "A": "Mutual exclusion",
+      "B": "Hold and wait",
+      "C": "Circular wait",
+      "D": "Preemption of resources"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 524,
+    "question": "In a circular queue, the next position after the last array index is generally:",
+    "options": {
+      "A": "Always invalid",
+      "B": "The first array position",
+      "C": "The previous position",
+      "D": "The queue front only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 525,
+    "question": "Which linked list allows traversal in both forward and backward directions?",
+    "options": {
+      "A": "Singly linked list",
+      "B": "Doubly linked list",
+      "C": "Circular singly linked list",
+      "D": "Header-only list"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 526,
+    "question": "Binary search requires the input sequence to be:",
+    "options": {
+      "A": "Randomly arranged",
+      "B": "Sorted",
+      "C": "Circular",
+      "D": "Hashed"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 527,
+    "question": "Which sorting algorithm has worst-case time complexity O(n^2) but can have O(n log n) average behavior depending on pivot selection?",
+    "options": {
+      "A": "Merge sort",
+      "B": "Quick sort",
+      "C": "Heap sort",
+      "D": "Counting sort"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 528,
+    "question": "Which sorting algorithm is generally stable and has O(n^2) worst-case time but performs well on nearly sorted data?",
+    "options": {
+      "A": "Insertion sort",
+      "B": "Heap sort",
+      "C": "Quick sort",
+      "D": "Selection sort"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 529,
+    "question": "A binary tree in which every level except possibly the last is completely filled and the last level is filled from left to right is called:",
+    "options": {
+      "A": "Full binary tree",
+      "B": "Complete binary tree",
+      "C": "Strict binary tree",
+      "D": "Skewed tree"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 530,
+    "question": "Which traversal order is Root-Left-Right?",
+    "options": {
+      "A": "Inorder",
+      "B": "Preorder",
+      "C": "Postorder",
+      "D": "Level order"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 531,
+    "question": "In hashing, a collision occurs when:",
+    "options": {
+      "A": "Two keys are equal",
+      "B": "Two different keys map to the same hash location",
+      "C": "A table is empty",
+      "D": "A key is deleted"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 532,
+    "question": "The 8086 has an address bus capable of addressing:",
+    "options": {
+      "A": "64 KB",
+      "B": "256 KB",
+      "C": "1 MB",
+      "D": "16 MB"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 533,
+    "question": "The physical address in 8086 is calculated as:",
+    "options": {
+      "A": "Segment + Offset",
+      "B": "Segment × 16 + Offset",
+      "C": "Segment × 8 + Offset",
+      "D": "Offset ÷ 16 + Segment"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 534,
+    "question": "Which 8086 register holds the offset of the next instruction to be executed?",
+    "options": {
+      "A": "SP",
+      "B": "IP",
+      "C": "BP",
+      "D": "SI"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 535,
+    "question": "Which unit of 8086 is responsible for fetching instructions and forming physical addresses?",
+    "options": {
+      "A": "Execution Unit",
+      "B": "Bus Interface Unit",
+      "C": "Arithmetic Logic Unit only",
+      "D": "Control Register Unit"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 536,
+    "question": "Which 8086 register is commonly used as the stack pointer?",
+    "options": {
+      "A": "SP",
+      "B": "SI",
+      "C": "DI",
+      "D": "IP"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 537,
+    "question": "Which register pair conceptually identifies the beginning of the current code segment in 8086?",
+    "options": {
+      "A": "CS",
+      "B": "DS",
+      "C": "SS",
+      "D": "ES"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 538,
+    "question": "Which instruction increments a destination operand by one?",
+    "options": {
+      "A": "DEC",
+      "B": "INC",
+      "C": "ADD1",
+      "D": "INCR"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 539,
+    "question": "Which assembly instruction is commonly used to compare two operands by performing a subtraction without storing the result?",
+    "options": {
+      "A": "CMP",
+      "B": "TEST",
+      "C": "XCHG",
+      "D": "LEA"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 540,
+    "question": "Which OSI layer is responsible for framing and MAC addressing?",
+    "options": {
+      "A": "Data Link",
+      "B": "Network",
+      "C": "Transport",
+      "D": "Physical"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 541,
+    "question": "Which topology connects all devices to a central connecting device?",
+    "options": {
+      "A": "Bus",
+      "B": "Ring",
+      "C": "Star",
+      "D": "Mesh"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 542,
+    "question": "Which topology provides a direct point-to-point link between every pair of devices?",
+    "options": {
+      "A": "Star",
+      "B": "Bus",
+      "C": "Full mesh",
+      "D": "Ring"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 543,
+    "question": "Which protocol is connection-oriented and provides reliable byte-stream delivery?",
+    "options": {
+      "A": "UDP",
+      "B": "IP",
+      "C": "TCP",
+      "D": "ARP"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 544,
+    "question": "Which protocol is connectionless and generally has lower overhead than TCP?",
+    "options": {
+      "A": "TCP",
+      "B": "UDP",
+      "C": "FTP",
+      "D": "HTTP"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 545,
+    "question": "In TCP/IP, IP primarily provides:",
+    "options": {
+      "A": "Process-to-process reliability",
+      "B": "Best-effort packet delivery and addressing/routing",
+      "C": "File transfer",
+      "D": "Encryption by default"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 546,
+    "question": "Which topology has a single shared backbone cable?",
+    "options": {
+      "A": "Star",
+      "B": "Bus",
+      "C": "Mesh",
+      "D": "Tree only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 547,
+    "question": "Which OSI layer is responsible for data format translation, encryption and compression?",
+    "options": {
+      "A": "Presentation",
+      "B": "Session",
+      "C": "Transport",
+      "D": "Network"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 548,
+    "question": "Which protocol is commonly used to transfer files between a client and server?",
+    "options": {
+      "A": "FTP",
+      "B": "ARP",
+      "C": "ICMP",
+      "D": "DHCP"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 549,
+    "question": "Which type of multimedia data represents continuous-time signals such as speech and music?",
+    "options": {
+      "A": "Text",
+      "B": "Audio",
+      "C": "Vector graphics only",
+      "D": "Hypertext"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 550,
+    "question": "Sampling in digital audio refers to:",
+    "options": {
+      "A": "Increasing speaker volume",
+      "B": "Measuring the amplitude of an analog signal at discrete time intervals",
+      "C": "Removing all noise",
+      "D": "Converting text to binary"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 551,
+    "question": "According to the Nyquist sampling theorem, the sampling frequency should be at least:",
+    "options": {
+      "A": "Equal to the highest signal frequency",
+      "B": "Twice the highest signal frequency",
+      "C": "Half the highest signal frequency",
+      "D": "Four times the bit depth"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 552,
+    "question": "Which attribute specifies the destination URL of an HTML hyperlink?",
+    "options": {
+      "A": "src",
+      "B": "href",
+      "C": "link",
+      "D": "targetURL"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 553,
+    "question": "CSS is primarily used for:",
+    "options": {
+      "A": "Database management",
+      "B": "Styling and presentation of web documents",
+      "C": "Server hardware control",
+      "D": "Network routing"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 554,
+    "question": "The World Wide Web was originally developed as a system for sharing:",
+    "options": {
+      "A": "Printed books only",
+      "B": "Hyperlinked information over the Internet",
+      "C": "Operating system kernels",
+      "D": "Local printer drivers"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 555,
+    "question": "Which image representation stores an image as a grid of pixels?",
+    "options": {
+      "A": "Raster",
+      "B": "Vector",
+      "C": "Bezier-only",
+      "D": "Object code"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 556,
+    "question": "Which representation describes graphics using mathematical primitives such as lines and curves?",
+    "options": {
+      "A": "Raster",
+      "B": "Vector",
+      "C": "Bitmap only",
+      "D": "Sampled audio"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 557,
+    "question": "Which addressing mode calculates an effective address using a base address plus an offset?",
+    "options": {
+      "A": "Immediate",
+      "B": "Base/displacement",
+      "C": "Implied",
+      "D": "Register only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 558,
+    "question": "Which register holds data being transferred to or from memory?",
+    "options": {
+      "A": "MDR",
+      "B": "MAR",
+      "C": "PC",
+      "D": "IR"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 559,
+    "question": "During DMA transfer, the DMA controller primarily takes control of the:",
+    "options": {
+      "A": "System bus",
+      "B": "Keyboard",
+      "C": "Compiler",
+      "D": "File system"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 560,
+    "question": "Which organization uses separate instruction and data memories or paths?",
+    "options": {
+      "A": "Von Neumann architecture",
+      "B": "Harvard architecture",
+      "C": "Stack architecture only",
+      "D": "Accumulator architecture only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 561,
+    "question": "A major limitation of the traditional Von Neumann architecture is the:",
+    "options": {
+      "A": "Absence of registers",
+      "B": "Von Neumann bottleneck due to shared instruction/data path",
+      "C": "Inability to execute arithmetic",
+      "D": "Lack of main memory"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 562,
+    "question": "Which I/O method allows the CPU to continue other work while an I/O device operates and later signals completion?",
+    "options": {
+      "A": "Interrupt-driven I/O",
+      "B": "Pure polling only",
+      "C": "Immediate addressing",
+      "D": "Direct arithmetic I/O"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 563,
+    "question": "Which memory is volatile?",
+    "options": {
+      "A": "ROM",
+      "B": "RAM",
+      "C": "Flash ROM only",
+      "D": "Optical storage"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 564,
+    "question": "Which logic gate produces a HIGH output only when all its inputs are HIGH?",
+    "options": {
+      "A": "OR",
+      "B": "AND",
+      "C": "XOR",
+      "D": "NOR"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 565,
+    "question": "Which gate produces a LOW output only when all its inputs are HIGH?",
+    "options": {
+      "A": "NAND",
+      "B": "NOR",
+      "C": "AND",
+      "D": "XOR"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 566,
+    "question": "What is the decimal equivalent of binary 101101?",
+    "options": {
+      "A": "43",
+      "B": "45",
+      "C": "47",
+      "D": "53"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 567,
+    "question": "What is the binary representation of decimal 25?",
+    "options": {
+      "A": "11001",
+      "B": "10101",
+      "C": "11100",
+      "D": "10011"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 568,
+    "question": "Which flip-flop has no invalid state when both inputs are simultaneously active, in its standard characteristic behavior?",
+    "options": {
+      "A": "SR flip-flop",
+      "B": "JK flip-flop",
+      "C": "D flip-flop",
+      "D": "T flip-flop"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 569,
+    "question": "A D flip-flop primarily transfers the value of D to Q on the active clock edge. Its main purpose is to:",
+    "options": {
+      "A": "Store one bit",
+      "B": "Perform division only",
+      "C": "Amplify analog signals",
+      "D": "Rectify AC"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 570,
+    "question": "Which flip-flop toggles its output when its input is HIGH at the active clock edge?",
+    "options": {
+      "A": "SR",
+      "B": "D",
+      "C": "T",
+      "D": "Latch only"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 571,
+    "question": "A semiconductor material whose electrical conductivity lies between that of a conductor and an insulator is called a:",
+    "options": {
+      "A": "Dielectric",
+      "B": "Semiconductor",
+      "C": "Superconductor",
+      "D": "Perfect conductor"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 572,
+    "question": "Adding a small controlled amount of impurity to a pure semiconductor is called:",
+    "options": {
+      "A": "Rectification",
+      "B": "Doping",
+      "C": "Modulation",
+      "D": "Filtering"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 573,
+    "question": "A semiconductor doped with a trivalent impurity becomes predominantly:",
+    "options": {
+      "A": "N-type",
+      "B": "P-type",
+      "C": "Intrinsic only",
+      "D": "Metallic"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 574,
+    "question": "A semiconductor doped with a pentavalent impurity becomes predominantly:",
+    "options": {
+      "A": "P-type",
+      "B": "N-type",
+      "C": "Intrinsic only",
+      "D": "Insulating"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 575,
+    "question": "Which rectifier uses both half cycles of an AC input?",
+    "options": {
+      "A": "Half-wave rectifier",
+      "B": "Full-wave rectifier",
+      "C": "Single diode clamp",
+      "D": "Zener regulator only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 576,
+    "question": "A capacitor filter in a rectifier circuit is primarily used to:",
+    "options": {
+      "A": "Increase ripple",
+      "B": "Reduce ripple in the rectified output",
+      "C": "Convert DC to AC",
+      "D": "Provide transistor gain"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 577,
+    "question": "A transistor can be used as an electronic switch when operated mainly between:",
+    "options": {
+      "A": "Cutoff and saturation",
+      "B": "Active and breakdown only",
+      "C": "Reverse bias only",
+      "D": "Thermal equilibrium only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 578,
+    "question": "In a BJT, the region used for linear amplification is generally the:",
+    "options": {
+      "A": "Cutoff region",
+      "B": "Active region",
+      "C": "Saturation region",
+      "D": "Breakdown region"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 579,
+    "question": "Which Boolean identity is represented by A + A' = 1?",
+    "options": {
+      "A": "Idempotent law",
+      "B": "Complement law",
+      "C": "Absorption law",
+      "D": "Associative law"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 580,
+    "question": "Which phase of software development primarily identifies and documents what the system must do?",
+    "options": {
+      "A": "Requirements analysis",
+      "B": "Coding",
+      "C": "Maintenance",
+      "D": "Deployment only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 581,
+    "question": "Which software development model follows a sequential progression through predefined phases?",
+    "options": {
+      "A": "Waterfall model",
+      "B": "Spiral model only",
+      "C": "Agile iteration only",
+      "D": "Prototype-only model"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 582,
+    "question": "In the V-model, testing activities are associated with:",
+    "options": {
+      "A": "Corresponding development phases",
+      "B": "Only after maintenance",
+      "C": "Only coding",
+      "D": "Database normalization"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 583,
+    "question": "Which testing technique divides the input domain into classes expected to behave similarly?",
+    "options": {
+      "A": "Equivalence partitioning",
+      "B": "Mutation testing",
+      "C": "Stress testing only",
+      "D": "Load balancing"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 584,
+    "question": "Boundary value analysis focuses primarily on:",
+    "options": {
+      "A": "Middle values only",
+      "B": "Values at and around input boundaries",
+      "C": "Source-code comments",
+      "D": "Network topology"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 585,
+    "question": "Black-box testing primarily derives test cases from:",
+    "options": {
+      "A": "Internal source-code paths",
+      "B": "External behavior and specified requirements",
+      "C": "CPU registers",
+      "D": "Database indexes only"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 586,
+    "question": "Regression testing is performed mainly to ensure that:",
+    "options": {
+      "A": "New changes have not broken existing functionality",
+      "B": "Only new code compiles",
+      "C": "Hardware is replaced",
+      "D": "Requirements are deleted"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 587,
+    "question": "Which design principle aims to make a module focused on a single, well-defined responsibility?",
+    "options": {
+      "A": "High cohesion",
+      "B": "High coupling",
+      "C": "Low cohesion",
+      "D": "Global dependency"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 588,
+    "question": "Good software design generally aims for:",
+    "options": {
+      "A": "High coupling and low cohesion",
+      "B": "Low coupling and high cohesion",
+      "C": "High coupling and high cohesion",
+      "D": "Low coupling and low cohesion"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 589,
+    "question": "Which feasibility study evaluates whether the proposed system is technically practical with available technology and skills?",
+    "options": {
+      "A": "Technical feasibility",
+      "B": "Social feasibility",
+      "C": "Legal feasibility only",
+      "D": "Marketing feasibility only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 590,
+    "question": "A defect discovered after a software modification is best handled initially by:",
+    "options": {
+      "A": "Ignoring all previous tests",
+      "B": "Investigating the change and performing appropriate regression testing",
+      "C": "Deleting the entire system",
+      "D": "Changing the operating system"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 591,
+    "question": "Which component on a motherboard provides the physical connection points for the CPU and other major components?",
+    "options": {
+      "A": "CPU socket",
+      "B": "Heat sink only",
+      "C": "CMOS battery only",
+      "D": "Speaker"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 592,
+    "question": "Which characteristic generally makes an SSD faster than a conventional HDD for random access?",
+    "options": {
+      "A": "Use of magnetic platters",
+      "B": "Absence of mechanical seek time",
+      "C": "Lower transistor density",
+      "D": "Use of optical media"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 593,
+    "question": "Which memory is normally used as high-speed temporary working memory for active programs?",
+    "options": {
+      "A": "RAM",
+      "B": "ROM",
+      "C": "EPROM only",
+      "D": "Optical disk"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 594,
+    "question": "Which device is primarily used to connect a computer to an Ethernet network?",
+    "options": {
+      "A": "NIC",
+      "B": "Sound card",
+      "C": "Graphics card only",
+      "D": "Power supply"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 595,
+    "question": "Which interface is commonly associated with modern internal SSDs and can use PCIe lanes for high-speed transfer?",
+    "options": {
+      "A": "NVMe",
+      "B": "PS/2",
+      "C": "VGA",
+      "D": "IDE only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 596,
+    "question": "A computer repeatedly shutting down under heavy load may most directly indicate:",
+    "options": {
+      "A": "Thermal or power-related protection",
+      "B": "A missing keyboard driver only",
+      "C": "A text formatting issue",
+      "D": "A browser cache problem"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 597,
+    "question": "What is the first recommended step before physically servicing internal computer hardware?",
+    "options": {
+      "A": "Increase CPU voltage",
+      "B": "Disconnect power and follow appropriate ESD precautions",
+      "C": "Run a game",
+      "D": "Remove the operating system"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 598,
+    "question": "ESD precautions are intended to protect electronic components from:",
+    "options": {
+      "A": "Electrostatic discharge",
+      "B": "Excessive storage capacity",
+      "C": "Software bugs",
+      "D": "Network congestion"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 599,
+    "question": "Which device converts digital computer data into a form suitable for transmission over certain communication media and vice versa?",
+    "options": {
+      "A": "Modem",
+      "B": "Heat sink",
+      "C": "UPS only",
+      "D": "Printer"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 600,
+    "question": "Which peripheral is primarily an input device?",
+    "options": {
+      "A": "Scanner",
+      "B": "Monitor",
+      "C": "Printer",
+      "D": "Projector"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 601,
+    "question": "Which peripheral is primarily an output device?",
+    "options": {
+      "A": "Keyboard",
+      "B": "Mouse",
+      "C": "Printer",
+      "D": "Scanner"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 602,
+    "question": "Which storage unit is generally larger in capacity than a megabyte?",
+    "options": {
+      "A": "Kilobyte",
+      "B": "Byte",
+      "C": "Gigabyte",
+      "D": "Bit"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 603,
+    "question": "Which component is primarily responsible for rendering graphics and parallel graphical computations?",
+    "options": {
+      "A": "GPU",
+      "B": "PSU",
+      "C": "NIC",
+      "D": "BIOS chip only"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 604,
+    "question": "A POST sequence during system startup is primarily used to:",
+    "options": {
+      "A": "Check basic hardware functionality",
+      "B": "Format the hard disk",
+      "C": "Install applications",
+      "D": "Compile the kernel"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 605,
+    "question": "If a computer powers on but produces no display and emits diagnostic beep codes, the most appropriate troubleshooting approach is to:",
+    "options": {
+      "A": "Ignore the codes",
+      "B": "Use the motherboard's diagnostic information to identify the hardware fault",
+      "C": "Immediately reinstall all applications",
+      "D": "Delete all user files"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 606,
+    "question": "Which maintenance practice is most appropriate for preventing overheating caused by accumulated dust?",
+    "options": {
+      "A": "Regularly clean vents, fans and heat sinks using safe procedures",
+      "B": "Disable all fans",
+      "C": "Increase CPU voltage",
+      "D": "Block ventilation openings"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 607,
+    "question": "Which attribute uniquely identifies a record in a database table?",
+    "options": {
+      "A": "Foreign key",
+      "B": "Superkey",
+      "C": "Primary key",
+      "D": "Composite key"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 608,
+    "question": "Which of the following is a Data Manipulation Language (DML) command in SQL?",
+    "options": {
+      "A": "CREATE",
+      "B": "ALTER",
+      "C": "DROP",
+      "D": "UPDATE"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 609,
+    "question": "In operating systems, a 'thread' is also commonly known as a:",
+    "options": {
+      "A": "Heavyweight process",
+      "B": "Child process",
+      "C": "Lightweight process",
+      "D": "Daemon"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 610,
+    "question": "A memory management technique that suffers heavily from internal fragmentation is:",
+    "options": {
+      "A": "Segmentation",
+      "B": "Paging",
+      "C": "Dynamic Partitioning",
+      "D": "Demand Segmentation"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 611,
+    "question": "What is the term for a situation where a system spends more time paging than executing processes?",
+    "options": {
+      "A": "Spooling",
+      "B": "Deadlock",
+      "C": "Thrashing",
+      "D": "Starvation"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 612,
+    "question": "What is the worst-case time complexity of the standard Quicksort algorithm?",
+    "options": {
+      "A": "O(log n)",
+      "B": "O(n)",
+      "C": "O(n log n)",
+      "D": "O(n^2)"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 613,
+    "question": "Which of the following data structures is non-linear?",
+    "options": {
+      "A": "Array",
+      "B": "Linked List",
+      "C": "Queue",
+      "D": "Graph"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 614,
+    "question": "Which of the following is an example of an immediate addressing mode instruction?",
+    "options": {
+      "A": "MOV A, B",
+      "B": "MVI A, 25H",
+      "C": "LDA 2000H",
+      "D": "ADD M"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 615,
+    "question": "How many bytes does the instruction 'STA 2050H' occupy in 8085 memory?",
+    "options": {
+      "A": "1 byte",
+      "B": "2 bytes",
+      "C": "3 bytes",
+      "D": "4 bytes"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 616,
+    "question": "Which 8085 interrupt has the highest priority?",
+    "options": {
+      "A": "RST 7.5",
+      "B": "TRAP",
+      "C": "INTR",
+      "D": "RST 6.5"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 617,
+    "question": "Which computer memory typically has the fastest access time?",
+    "options": {
+      "A": "Cache memory",
+      "B": "Registers",
+      "C": "Main Memory (RAM)",
+      "D": "Magnetic Disk"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 618,
+    "question": "What is the decimal equivalent of the binary number (1011)2?",
+    "options": {
+      "A": "9",
+      "B": "10",
+      "C": "11",
+      "D": "12"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 619,
+    "question": "During the initial boot process, which component is executed to perform hardware checks and load the OS?",
+    "options": {
+      "A": "CMOS",
+      "B": "ALU",
+      "C": "BIOS (POST)",
+      "D": "Virtual Memory"
+    },
+    "correctAnswer": "C"
+  }
+]
