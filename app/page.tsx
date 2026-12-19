@@ -620,7 +620,18 @@ function QuizApp() {
           const restoredPhase: Phase = s.phase === "quiz" && remaining <= 0 ? "results" : s.phase;
 
           setSelectedSetName(s.selectedSetName);
-          setActiveQuestions(s.activeQuestions);
+          // Refresh fields added to built-in data since the session was saved
+          // (e.g. source tags), matching by id.
+          const builtin = BUILTIN_SETS.find((set) => set.name === s.selectedSetName);
+          const fresh = builtin && new Map(builtin.questions.map((bq) => [bq.id, bq]));
+          setActiveQuestions(
+            fresh
+              ? s.activeQuestions.map((aq) => {
+                  const bq = fresh.get(aq.id);
+                  return bq?.sources ? { ...aq, sources: bq.sources } : aq;
+                })
+              : s.activeQuestions
+          );
           setAnswers(s.answers ?? {});
           setMarkedForReview(new Set(s.markedForReview ?? []));
           setCurrent(s.current ?? 0);
