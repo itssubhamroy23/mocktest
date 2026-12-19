@@ -20,6 +20,18 @@ const SOURCES = {
   N: "demo-gemini-questions.json",
 };
 
+// Tag shown next to each question in the full mock, naming the paper it came from.
+const SOURCE_LABELS = {
+  P: "APGCL JM",
+  M: "APGCL AM",
+  E: "AEGCL",
+  D: "APDCL",
+  C: "AI Mock · Claude",
+  G: "AI Mock · ChatGPT",
+  H: "AI Mock · ChatGPT 2",
+  N: "AI Mock · Gemini",
+};
+
 // Answers where the stored paper disagrees with the official APSC provisional
 // key (APGCL series A, AEGCL series A, APDCL series D).
 const OFFICIAL_KEY = { P91: "D", E17: "D", D18: "D", D20: "C", D24: "B", D53: "D", D70: "B" };
@@ -218,14 +230,24 @@ for (const [prefix, file] of Object.entries(SOURCES)) {
 
 const dropped = new Set();
 const kept = new Set();
+// kept question -> ids of its duplicates, so its tags list every paper that asked it.
+const dupesOf = new Map();
 for (const line of DUPLICATES.trim().split("\n")) {
   const [keep, rest] = line.split(":");
   kept.add(keep);
-  for (const id of rest.trim().split(/\s+/).filter(Boolean)) {
+  const ids = rest.trim().split(/\s+/).filter(Boolean);
+  dupesOf.set(keep, ids);
+  for (const id of ids) {
     if (dropped.has(id)) throw new Error(`${id} listed twice`);
     dropped.add(id);
   }
 }
+
+const prefixOrder = Object.keys(SOURCES);
+const sourcesFor = (key) =>
+  [...new Set([key, ...(dupesOf.get(key) ?? [])].map((id) => id[0]))]
+    .sort((a, b) => prefixOrder.indexOf(a) - prefixOrder.indexOf(b))
+    .map((p) => SOURCE_LABELS[p]);
 for (const id of [...dropped, ...kept, ...Object.keys(OFFICIAL_KEY)]) {
   if (!bank.has(id)) throw new Error(`Unknown question ${id}`);
 }
@@ -233,7 +255,12 @@ for (const id of kept) if (dropped.has(id)) throw new Error(`${id} both kept and
 
 const out = [...bank]
   .filter(([key]) => !dropped.has(key))
-  .map(([key, q], i) => ({ ...q, id: i + 1, correctAnswer: OFFICIAL_KEY[key] ?? q.correctAnswer }));
+  .map(([key, q], i) => ({
+    ...q,
+    id: i + 1,
+    correctAnswer: OFFICIAL_KEY[key] ?? q.correctAnswer,
+    sources: sourcesFor(key),
+  }));
 
 fs.writeFileSync(path.join(DATA, "technical-full-mock.json"), JSON.stringify(out, null, 2) + "\n");
 console.log(`${bank.size} questions, ${dropped.size} duplicates removed, ${out.length} written`);

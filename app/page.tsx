@@ -1076,6 +1076,22 @@ function QuizApp() {
 
         <div className="flex-1 flex flex-col lg:flex-row max-w-5xl mx-auto w-full gap-6 p-4">
           <div className="flex-1 bg-white dark:bg-zinc-900 rounded-xl shadow p-6 lg:sticky lg:top-20 lg:self-start">
+            {q.sources && q.sources.length > 0 && (
+              <div className="flex flex-wrap gap-1.5 mb-3" aria-label="Question source">
+                {q.sources.map((s) => (
+                  <span
+                    key={s}
+                    className={`rounded-full border px-2 py-0.5 text-xs font-medium ${
+                      s.startsWith("AI Mock")
+                        ? "border-zinc-300 dark:border-zinc-700 text-zinc-600 dark:text-zinc-400"
+                        : "border-emerald-300 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-900/20 text-emerald-700 dark:text-emerald-300"
+                    }`}
+                  >
+                    {s}
+                  </span>
+                ))}
+              </div>
+            )}
             <div className="flex items-start justify-between gap-3 mb-6">
               <p className="text-lg text-zinc-900 dark:text-zinc-50">
                 <span className="font-semibold text-zinc-500 dark:text-zinc-400 mr-2">

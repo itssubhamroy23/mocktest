@@ -8,7 +8,12 @@
       "C": "Inheritance",
       "D": "Encapsulation"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM",
+      "AEGCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 2,
@@ -19,7 +24,12 @@
       "C": "has some return type",
       "D": "of a derived class has a return type"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · ChatGPT",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 3,
@@ -30,7 +40,10 @@
       "C": "Constructor without any parameter",
       "D": "All of the above"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 4,
@@ -41,7 +54,10 @@
       "C": "private and default",
       "D": "default"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 5,
@@ -52,7 +68,10 @@
       "C": "Java",
       "D": "Smalltalk"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 6,
@@ -63,7 +82,10 @@
       "C": "in foreign key of R",
       "D": "only in the primary key of R"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 7,
@@ -74,7 +96,10 @@
       "C": "Single-user access only",
       "D": "Supports ACID property"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 8,
@@ -85,7 +110,12 @@
       "C": "Metadata",
       "D": "Relations"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · ChatGPT",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 9,
@@ -96,7 +126,10 @@
       "C": "Number of entries in the relation",
       "D": "Number of distinct domains of its relation schema"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 10,
@@ -107,7 +140,10 @@
       "C": "third normal form",
       "D": "All of the above"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 11,
@@ -118,7 +154,10 @@
       "C": "High resolution video display",
       "D": "Printer"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 12,
@@ -129,7 +168,10 @@
       "C": "database application, database",
       "D": "user, software"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 13,
@@ -140,7 +182,15 @@
       "C": "Purge",
       "D": "Remove"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM",
+      "APGCL AM",
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 14,
@@ -151,7 +201,10 @@
       "C": "Remove table teaches;",
       "D": "Drop table teaches;"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 15,
@@ -162,7 +215,10 @@
       "C": "Select empid from emp;",
       "D": "Select empid where empid=1009 and Lastname = 'GELLER';"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 16,
@@ -173,7 +229,11 @@
       "C": "Both (A) and (B)",
       "D": "None of the above"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 17,
@@ -184,7 +244,10 @@
       "C": "mapping",
       "D": "None of the above"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 18,
@@ -195,7 +258,10 @@
       "C": "Natural join",
       "D": "Right outer join"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 19,
@@ -206,7 +272,10 @@
       "C": "Avg(salary) should not be selected",
       "D": "None of the above"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 20,
@@ -217,7 +286,10 @@
       "C": "DDL (Data Definition Language)",
       "D": "DML (Data Manipulation Language)"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 21,
@@ -228,7 +300,11 @@
       "C": "Superkey",
       "D": "Candidate key"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 22,
@@ -239,7 +315,10 @@
       "C": "instruction register",
       "D": "program status word"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 23,
@@ -250,7 +329,10 @@
       "C": "Shortest job first",
       "D": "All of the above"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 24,
@@ -261,7 +343,10 @@
       "C": "time-sharing system",
       "D": "multiprogramming system"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 25,
@@ -272,7 +357,10 @@
       "C": "log file",
       "D": "None of the above"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 26,
@@ -283,7 +371,10 @@
       "C": "2^(36+32)",
       "D": "None of the above"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 27,
@@ -294,7 +385,11 @@
       "C": "using extremely small time slices increases performance",
       "D": "using very small time slices converts it into shortest job first algorithm"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 28,
@@ -305,7 +400,10 @@
       "C": "II and III only",
       "D": "I, II and III"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 29,
@@ -316,7 +414,10 @@
       "C": "they are in different memory spaces",
       "D": "they are in different logical addresses"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 30,
@@ -327,7 +428,12 @@
       "C": "List",
       "D": "Array"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 31,
@@ -338,7 +444,11 @@
       "C": "2^(i+1)",
       "D": "2^[(i+1)/2]"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 32,
@@ -349,7 +459,10 @@
       "C": "The pivot is not the 7, but it could be the 9.",
       "D": "Neither the 7 nor the 9 is the pivot."
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 33,
@@ -360,7 +473,11 @@
       "C": "Merge sort",
       "D": "Insertion sort"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 34,
@@ -371,7 +488,10 @@
       "C": "3",
       "D": "4"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 35,
@@ -382,7 +502,10 @@
       "C": "tree",
       "D": "array"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 36,
@@ -393,7 +516,11 @@
       "C": "Stack",
       "D": "Queue"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 37,
@@ -404,7 +531,10 @@
       "C": "22",
       "D": "40"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 38,
@@ -415,7 +545,10 @@
       "C": "Priority stack",
       "D": "Priority queue"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 39,
@@ -426,7 +559,11 @@
       "C": "Singly linked list",
       "D": "Binary tree"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 40,
@@ -437,7 +574,10 @@
       "C": "5 and 3",
       "D": "3 and 5"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 41,
@@ -448,7 +588,11 @@
       "C": "Exhibits good locality of reference",
       "D": "Very efficient for less number of entries"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 42,
@@ -459,7 +603,10 @@
       "C": "Both (A) and (B)",
       "D": "None of the above"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 43,
@@ -470,7 +617,10 @@
       "C": "Proxy ARP",
       "D": "Inverse ARP (IARP)"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 44,
@@ -481,7 +631,10 @@
       "C": "Session",
       "D": "Transport"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 45,
@@ -492,7 +645,11 @@
       "C": "Both (A) and (B)",
       "D": "None of the above"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 46,
@@ -503,7 +660,10 @@
       "C": "Local area network",
       "D": "Personal area network"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 47,
@@ -514,7 +674,11 @@
       "C": "4",
       "D": "6"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 48,
@@ -525,7 +689,10 @@
       "C": "Routing",
       "D": "Internetworking"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 49,
@@ -536,7 +703,11 @@
       "C": "Session layer",
       "D": "Application layer"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 50,
@@ -547,7 +718,10 @@
       "C": "Socket",
       "D": "Pipe"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 51,
@@ -558,7 +732,10 @@
       "C": "Jokes",
       "D": "Messages"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 52,
@@ -569,7 +746,10 @@
       "C": "transferring",
       "D": "downloading"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 53,
@@ -580,7 +760,10 @@
       "C": "authentication",
       "D": "logging in"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 54,
@@ -591,7 +774,10 @@
       "C": "NOT gate",
       "D": "NAND gate"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 55,
@@ -602,7 +788,10 @@
       "C": "holes are current carriers",
       "D": "None of the above"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 56,
@@ -613,7 +802,12 @@
       "C": "Both of the above",
       "D": "None of the above"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 57,
@@ -624,7 +818,11 @@
       "C": "heaps",
       "D": "high capacity RAMs"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 58,
@@ -635,7 +833,10 @@
       "C": "immediate",
       "D": "All of the above"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 59,
@@ -646,7 +847,10 @@
       "C": "IANA",
       "D": "CISC"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 60,
@@ -657,7 +861,10 @@
       "C": "Single bus",
       "D": "Multiple bus"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 61,
@@ -668,7 +875,11 @@
       "C": "To store program instruction",
       "D": "To transfer data to primary storage"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 62,
@@ -679,7 +890,10 @@
       "C": "Binary microinstruction",
       "D": "Binary microprogram"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 63,
@@ -690,7 +904,10 @@
       "C": "MAR",
       "D": "PC"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 64,
@@ -701,7 +918,10 @@
       "C": "Adds the value of LOCA to R0 and stores in the temp register",
       "D": "Adds the value of R0 to the address of LOCA"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 65,
@@ -712,7 +932,11 @@
       "C": "hit rate",
       "D": "miss rate"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 66,
@@ -723,7 +947,10 @@
       "C": "cost",
       "D": "All of the above"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 67,
@@ -734,7 +961,10 @@
       "C": "Octal",
       "D": "Hexadecimal"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 68,
@@ -745,7 +975,11 @@
       "C": "the register containing address of the operand is specified inside the instruction",
       "D": "the location of the operand is implicit"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 69,
@@ -756,7 +990,10 @@
       "C": "shift register",
       "D": "latch"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 70,
@@ -767,7 +1004,11 @@
       "C": "update bit",
       "D": "dirty bit"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 71,
@@ -778,7 +1019,10 @@
       "C": "write hit",
       "D": "write delay"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 72,
@@ -789,7 +1033,10 @@
       "C": "XOR gate",
       "D": "XNOR gate"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 73,
@@ -800,7 +1047,10 @@
       "C": "XOR gate",
       "D": "None of the above"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 74,
@@ -811,7 +1061,10 @@
       "C": "Latches",
       "D": "Flip-flops"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 75,
@@ -822,7 +1075,11 @@
       "C": "latches",
       "D": "flip-flops"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 76,
@@ -833,7 +1090,11 @@
       "C": "valence electrons",
       "D": "bound electrons"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 77,
@@ -844,7 +1105,10 @@
       "C": "They are made up of semiconductors.",
       "D": "All of the above"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 78,
@@ -855,7 +1119,10 @@
       "C": "a 4-input AND gate",
       "D": "a 4-input OR gate"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 79,
@@ -866,7 +1133,11 @@
       "C": "User's end",
       "D": "None of the above"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 80,
@@ -877,7 +1148,11 @@
       "C": "System testing",
       "D": "Preliminary investigation and analysis"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 81,
@@ -888,7 +1163,10 @@
       "C": "System analysis",
       "D": "System planning"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 82,
@@ -899,7 +1177,11 @@
       "C": "Relative Application Development",
       "D": "None of the above"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 83,
@@ -910,7 +1192,10 @@
       "C": "CPU",
       "D": "DVD"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 84,
@@ -921,7 +1206,10 @@
       "C": "dots per inch (DPI)",
       "D": "inches (diagonal)"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 85,
@@ -932,7 +1220,13 @@
       "C": "Both (A) and (B)",
       "D": "Register"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM",
+      "APGCL AM",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 86,
@@ -943,7 +1237,11 @@
       "C": "Control unit",
       "D": "Both (A) and (C)"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM",
+      "APGCL AM"
+    ]
   },
   {
     "id": 87,
@@ -954,7 +1252,10 @@
       "C": "running state",
       "D": "ready state"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 88,
@@ -965,7 +1266,10 @@
       "C": "It contains ALU, CU and registers",
       "D": "It uses Harvard architecture"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 89,
@@ -976,7 +1280,10 @@
       "C": "Control signals",
       "D": "Timing signals"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 90,
@@ -987,7 +1294,10 @@
       "C": "Website",
       "D": "Windows"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 91,
@@ -998,7 +1308,12 @@
       "C": "Hub",
       "D": "Router"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM",
+      "APGCL AM",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 92,
@@ -1009,7 +1324,10 @@
       "C": "Open System Interconnection",
       "D": "Operating System Interface"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 93,
@@ -1020,7 +1338,10 @@
       "C": "EPIC",
       "D": "All of the above"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 94,
@@ -1031,7 +1352,10 @@
       "C": "Computer network",
       "D": "Distributed system"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 95,
@@ -1042,7 +1366,10 @@
       "C": "LOCK",
       "D": "Chip select"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 96,
@@ -1053,7 +1380,12 @@
       "C": "<IMG>",
       "D": "<GRAPHICS>"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL JM",
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 97,
@@ -1064,7 +1396,10 @@
       "C": "Vertical align : Subscript",
       "D": "None of the above"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 98,
@@ -1075,7 +1410,10 @@
       "C": "MVI A, 90H is a three-byte instruction",
       "D": "The maximum number of T-states possible for the execution of an instruction is 16"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL JM"
+    ]
   },
   {
     "id": 99,
@@ -1086,7 +1424,10 @@
       "C": "A' + B",
       "D": "A + AB"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 100,
@@ -1097,7 +1438,10 @@
       "C": "11110011",
       "D": "10001101"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 101,
@@ -1108,7 +1452,10 @@
       "C": "16",
       "D": "4"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 102,
@@ -1119,7 +1466,10 @@
       "C": "52",
       "D": "62"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 103,
@@ -1130,7 +1480,10 @@
       "C": "512",
       "D": "1024"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 104,
@@ -1141,7 +1494,10 @@
       "C": "4",
       "D": "Compilation error"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 105,
@@ -1152,7 +1508,10 @@
       "C": "free()",
       "D": "calloc()"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 106,
@@ -1163,7 +1522,10 @@
       "C": "O(n)",
       "D": "O(n log n)"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 107,
@@ -1174,7 +1536,10 @@
       "C": "O(n log n)",
       "D": "O(log n)"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 108,
@@ -1185,7 +1550,11 @@
       "C": "Prim's algorithm",
       "D": "Topological sorting only"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 109,
@@ -1196,7 +1565,10 @@
       "C": "Binary search",
       "D": "Kruskal's algorithm"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 110,
@@ -1207,7 +1579,10 @@
       "C": "Linear bounded automaton only",
       "D": "Unrestricted grammar only"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 111,
@@ -1218,7 +1593,10 @@
       "C": "{a^n b^n | n >= 0}",
       "D": "Strings containing only a's"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 112,
@@ -1229,7 +1607,10 @@
       "C": "Combinational circuit",
       "D": "Simple encoder"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 113,
@@ -1240,7 +1621,10 @@
       "C": "Calculate a shortest path",
       "D": "Prove that certain languages are not regular"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 114,
@@ -1251,7 +1635,10 @@
       "C": "Sorting a finite array",
       "D": "Evaluating a finite arithmetic expression"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 115,
@@ -1262,7 +1649,10 @@
       "C": "Code generation",
       "D": "Linking"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 116,
@@ -1273,7 +1663,10 @@
       "C": "Shift-reduce parsing",
       "D": "Top-down backtracking"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 117,
@@ -1284,7 +1677,10 @@
       "C": "Schedule processes",
       "D": "Store information about identifiers and their attributes"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 118,
@@ -1295,7 +1691,10 @@
       "C": "Code expansion",
       "D": "Instruction decoding"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 119,
@@ -1306,7 +1705,10 @@
       "C": "Liveness analysis",
       "D": "Syntax recovery"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 120,
@@ -1317,7 +1719,10 @@
       "C": "Compiler token",
       "D": "Database index"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 121,
@@ -1328,7 +1733,10 @@
       "C": "No resource sharing",
       "D": "Circular wait"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 122,
@@ -1339,7 +1747,10 @@
       "C": "Round Robin",
       "D": "Shortest Job First"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 123,
@@ -1350,7 +1761,10 @@
       "C": "Linked allocation only",
       "D": "Indexed allocation"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 124,
@@ -1361,7 +1775,10 @@
       "C": "Rename",
       "D": "Cartesian product"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 125,
@@ -1372,7 +1789,10 @@
       "C": "BCNF",
       "D": "4NF"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 126,
@@ -1383,7 +1803,10 @@
       "C": "Queue",
       "D": "Finite automaton"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 127,
@@ -1394,7 +1817,10 @@
       "C": "The schedule is conflict-serialisable",
       "D": "Every transaction must be read-only"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 128,
@@ -1405,7 +1831,10 @@
       "C": "64",
       "D": "126"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 129,
@@ -1416,7 +1845,10 @@
       "C": "UDP",
       "D": "HTTP"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 130,
@@ -1427,7 +1859,10 @@
       "C": "Syntax analysis",
       "D": "Memory compaction"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 131,
@@ -1438,7 +1873,10 @@
       "C": "Flooding",
       "D": "Circuit switching"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 132,
@@ -1449,7 +1887,11 @@
       "C": "A AND NOT B",
       "D": "NOT A OR NOT B"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL AM",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 133,
@@ -1460,7 +1902,10 @@
       "C": "0 to 16",
       "D": "-15 to 15"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 134,
@@ -1471,7 +1916,10 @@
       "C": "6",
       "D": "8"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 135,
@@ -1482,7 +1930,10 @@
       "C": "Full adder",
       "D": "Comparator"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 136,
@@ -1493,7 +1944,10 @@
       "C": "Power hazard",
       "D": "Address-space hazard"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 137,
@@ -1504,7 +1958,10 @@
       "C": "Operand forwarding",
       "D": "Network address translation"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 138,
@@ -1515,7 +1972,10 @@
       "C": ".",
       "D": "&&"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 139,
@@ -1526,7 +1986,10 @@
       "C": "O(n^2)",
       "D": "O(1)"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 140,
@@ -1537,7 +2000,10 @@
       "C": "Bellman-Ford algorithm",
       "D": "Kruskal's algorithm"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 141,
@@ -1548,7 +2014,10 @@
       "C": "Lexical analysis",
       "D": "Direct addressing only"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 142,
@@ -1559,7 +2028,10 @@
       "C": "They require a stack in every recogniser",
       "D": "They are all finite"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 143,
@@ -1570,7 +2042,10 @@
       "C": "For each state and input symbol, it has exactly one transition",
       "D": "It cannot contain accepting states"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 144,
@@ -1581,7 +2056,10 @@
       "C": "Only regular languages",
       "D": "Only undecidable languages"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 145,
@@ -1592,7 +2070,10 @@
       "C": "Operator precedence parsing only",
       "D": "Top-down parsing"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 146,
@@ -1603,7 +2084,10 @@
       "C": "Page replacement",
       "D": "Instruction pipelining"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 147,
@@ -1614,7 +2098,10 @@
       "C": "Quadruple representation",
       "D": "Hash bucket only"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 148,
@@ -1625,7 +2112,10 @@
       "C": "Instruction decoding",
       "D": "Cache replacement"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 149,
@@ -1636,7 +2126,10 @@
       "C": "Instruction register",
       "D": "Semaphore"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 150,
@@ -1647,7 +2140,10 @@
       "C": "Checkpointing",
       "D": "Dirty read"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 151,
@@ -1658,7 +2154,10 @@
       "C": "1.1.1.1",
       "D": "203.0.113.200"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 152,
@@ -1669,7 +2168,10 @@
       "C": "ICMP",
       "D": "HTTP"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 153,
@@ -1680,7 +2182,10 @@
       "C": "ICMP",
       "D": "DHCP"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 154,
@@ -1691,7 +2196,10 @@
       "C": "Associative law",
       "D": "De Morgan's theorem"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 155,
@@ -1702,7 +2210,10 @@
       "C": "Minimise Boolean expressions",
       "D": "Schedule operating-system processes"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 156,
@@ -1713,7 +2224,10 @@
       "C": "Optical disk",
       "D": "Magnetic tape"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 157,
@@ -1724,7 +2238,10 @@
       "C": "O(log n)",
       "D": "O(n log n)"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 158,
@@ -1735,7 +2252,10 @@
       "C": "Selection sort",
       "D": "Quicksort"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 159,
@@ -1746,7 +2266,10 @@
       "C": "Arbitrary program equivalence",
       "D": "Every instance of the travelling salesperson problem"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 160,
@@ -1757,7 +2280,10 @@
       "C": "Depth-First Search",
       "D": "Floyd-Warshall algorithm"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 161,
@@ -1768,7 +2294,10 @@
       "C": "Combinational circuit",
       "D": "Simple encoder"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 162,
@@ -1779,7 +2308,10 @@
       "C": "Call stack",
       "D": "Cache directory"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 163,
@@ -1790,7 +2322,10 @@
       "C": "TFTP",
       "D": "ARP"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 164,
@@ -1801,7 +2336,10 @@
       "C": "ICMP",
       "D": "NAT"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 165,
@@ -1812,7 +2350,10 @@
       "C": "Twisted-pair copper cable",
       "D": "Ordinary telephone wire only"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 166,
@@ -1823,7 +2364,10 @@
       "C": "Loop-invariant code motion",
       "D": "Page replacement"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 167,
@@ -1834,7 +2378,10 @@
       "C": "/16",
       "D": "/32"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 168,
@@ -1845,7 +2392,10 @@
       "C": "500",
       "D": "404"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL AM"
+    ]
   },
   {
     "id": 169,
@@ -1856,7 +2406,10 @@
       "C": "Object",
       "D": "Typedef"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 170,
@@ -1867,7 +2420,10 @@
       "C": "stdlib.h",
       "D": "OOPs concepts can be implemented in C++ programs without a header file"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 171,
@@ -1878,7 +2434,10 @@
       "C": "::",
       "D": "→"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 172,
@@ -1889,7 +2448,10 @@
       "C": "Error",
       "D": "None of the above"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 173,
@@ -1900,7 +2462,10 @@
       "C": "Both I and II",
       "D": "Neither I nor II"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 174,
@@ -1911,7 +2476,13 @@
       "C": "Function overloading",
       "D": "Function overriding"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 175,
@@ -1922,7 +2493,11 @@
       "C": "Protected",
       "D": "Internal"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AEGCL",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 176,
@@ -1933,7 +2508,11 @@
       "C": "Constructor",
       "D": "Destructor"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 177,
@@ -1944,7 +2523,10 @@
       "C": "Both I and II",
       "D": "Neither I nor II"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 178,
@@ -1955,7 +2537,10 @@
       "C": "multivalued attribute",
       "D": "derived attribute"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 179,
@@ -1966,7 +2551,10 @@
       "C": "candidate, composite",
       "D": "candidate, primary"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 180,
@@ -1977,7 +2565,10 @@
       "C": "Data types",
       "D": "All of the above"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 181,
@@ -1988,7 +2579,11 @@
       "C": "Left join",
       "D": "Right join"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM",
+      "AEGCL"
+    ]
   },
   {
     "id": 182,
@@ -1999,7 +2594,10 @@
       "C": "Joins",
       "D": "Indexing"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 183,
@@ -2010,7 +2608,11 @@
       "C": "Indexing",
       "D": "Partitioning"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AEGCL",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 184,
@@ -2021,7 +2623,10 @@
       "C": "snapshot",
       "D": "All of the above"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 185,
@@ -2032,7 +2637,10 @@
       "C": "atomic attribute",
       "D": "composite attribute"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 186,
@@ -2043,7 +2651,10 @@
       "C": "MS-DOS",
       "D": "macOS"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 187,
@@ -2054,7 +2665,15 @@
       "C": "the page not present in memory",
       "D": "None of the above"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM",
+      "AEGCL",
+      "APDCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 188,
@@ -2065,7 +2684,10 @@
       "C": "A condition where each process is blocked except the child process.",
       "D": "A condition where each process is ready to be executed one-by-one."
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 189,
@@ -2076,7 +2698,10 @@
       "C": "File system",
       "D": "Memory manager"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 190,
@@ -2087,7 +2712,10 @@
       "C": "Shortest Job Next (SJN)",
       "D": "Shortest Remaining Time Next (SRTN)"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 191,
@@ -2098,7 +2726,12 @@
       "C": "to protect the OS from malware",
       "D": "to manage peripheral devices"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AEGCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 192,
@@ -2109,7 +2742,10 @@
       "C": "Font Allocation Table",
       "D": "Format Allocation Table"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 193,
@@ -2120,7 +2756,10 @@
       "C": "address bus",
       "D": "data bus"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 194,
@@ -2131,7 +2770,12 @@
       "C": "Power failure",
       "D": "All of the above"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL JM",
+      "AEGCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 195,
@@ -2142,7 +2786,13 @@
       "C": "Linked list",
       "D": "Tree"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AEGCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 196,
@@ -2153,7 +2803,10 @@
       "C": "Output-restricted dequeue",
       "D": "Input-restricted dequeue"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 197,
@@ -2164,7 +2817,10 @@
       "C": "O(n)",
       "D": "O(n^2)"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 198,
@@ -2175,7 +2831,11 @@
       "C": "The top element is removed and returned",
       "D": "The stack remains unchanged"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AEGCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 199,
@@ -2186,7 +2846,10 @@
       "C": "Array",
       "D": "Set"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 200,
@@ -2197,7 +2860,10 @@
       "C": "Stack",
       "D": "Heap"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 201,
@@ -2208,7 +2874,13 @@
       "C": "Queue",
       "D": "Hash table"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM",
+      "AEGCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 202,
@@ -2219,7 +2891,10 @@
       "C": "Stack",
       "D": "Queue"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 203,
@@ -2230,7 +2905,10 @@
       "C": "register array",
       "D": "All of the above"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 204,
@@ -2241,7 +2919,10 @@
       "C": "2^32",
       "D": "None of the above"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 205,
@@ -2252,7 +2933,11 @@
       "C": "parity flag is reset",
       "D": "zero flag is set"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AEGCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 206,
@@ -2263,7 +2948,10 @@
       "C": "I and III only",
       "D": "I, II and III"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 207,
@@ -2274,7 +2962,14 @@
       "C": "the number of instructions that have already been executed",
       "D": "the total number of instructions in the current program still to be executed"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM",
+      "AEGCL",
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 208,
@@ -2285,7 +2980,14 @@
       "C": "Indirect addressing",
       "D": "Register addressing"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM",
+      "AEGCL",
+      "APDCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 209,
@@ -2296,7 +2998,12 @@
       "C": "RET",
       "D": "LOOP"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AEGCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 210,
@@ -2307,7 +3014,12 @@
       "C": "Indirect addressing",
       "D": "Register addressing"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL",
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 211,
@@ -2318,7 +3030,10 @@
       "C": "STORE",
       "D": "PUSH"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 212,
@@ -2329,7 +3044,13 @@
       "C": "to convert domain name into IP address",
       "D": "to manage and assign IP addresses to devices on a network"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 213,
@@ -2340,7 +3061,10 @@
       "C": "Mesh",
       "D": "Bus"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 214,
@@ -2351,7 +3075,10 @@
       "C": "Hub",
       "D": "Repeater"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 215,
@@ -2362,7 +3089,11 @@
       "C": "HTTPS",
       "D": "SMTP"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 216,
@@ -2373,7 +3104,11 @@
       "C": "to manage and assign IP addresses to devices on a network",
       "D": "to split a large network into smaller networks"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "AEGCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 217,
@@ -2384,7 +3119,12 @@
       "C": "Presentation layer",
       "D": "Application layer"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AEGCL",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 218,
@@ -2395,7 +3135,10 @@
       "C": "HTTP",
       "D": "FTP"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 219,
@@ -2406,7 +3149,10 @@
       "C": "Physical layer",
       "D": "Transport layer"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 220,
@@ -2417,7 +3163,13 @@
       "C": "Switch",
       "D": "Repeater"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM",
+      "AEGCL",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 221,
@@ -2428,7 +3180,12 @@
       "C": "Repeater",
       "D": "Switch"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 222,
@@ -2439,7 +3196,11 @@
       "C": "Both I and II",
       "D": "Neither I nor II"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 223,
@@ -2450,7 +3211,10 @@
       "C": "To compress multimedia files for efficient storage",
       "D": "To convert multimedia data into different file formats"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 224,
@@ -2461,7 +3225,10 @@
       "C": "530–1700 kHz",
       "D": "750–2500 kHz"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 225,
@@ -2472,7 +3239,10 @@
       "C": "2/3 inch",
       "D": "4/3 inches"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 226,
@@ -2483,7 +3253,10 @@
       "C": "Spyware application",
       "D": "Spam"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 227,
@@ -2494,7 +3267,10 @@
       "C": "Timbre",
       "D": "Phase"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 228,
@@ -2505,7 +3281,10 @@
       "C": "JPEG",
       "D": "WAV"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 229,
@@ -2516,7 +3295,11 @@
       "C": "Head, Title, HTML, Body",
       "D": "HTML, Body, Title, Head"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AEGCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 230,
@@ -2527,7 +3310,11 @@
       "C": "CSS",
       "D": "PHP"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AEGCL",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 231,
@@ -2538,7 +3325,11 @@
       "C": "ROM",
       "D": "Register"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 232,
@@ -2549,7 +3340,11 @@
       "C": "MIPS",
       "D": "ARM"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AEGCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 233,
@@ -2560,7 +3355,10 @@
       "C": "Register",
       "D": "Cache memory"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 234,
@@ -2571,7 +3369,12 @@
       "C": "Cache memory",
       "D": "Hard disk"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL",
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 235,
@@ -2582,7 +3385,10 @@
       "C": "multidirectional",
       "D": "None of the above"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 236,
@@ -2593,7 +3399,11 @@
       "C": "decoder",
       "D": "demultiplexer"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AEGCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 237,
@@ -2604,7 +3414,10 @@
       "C": "Memory is permanent, storage is temporary.",
       "D": "Memory is temporary, storage is permanent."
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 238,
@@ -2615,7 +3428,13 @@
       "C": "NAND, NOR and AND",
       "D": "XOR, OR"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AEGCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 239,
@@ -2626,7 +3445,10 @@
       "C": "16 flip-flops",
       "D": "12 flip-flops"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 240,
@@ -2637,7 +3459,11 @@
       "C": "Virtual memory",
       "D": "Cache memory"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AEGCL",
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 241,
@@ -2648,7 +3474,11 @@
       "C": "8 bits",
       "D": "16 bits"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AEGCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 242,
@@ -2659,7 +3489,10 @@
       "C": "(556)10",
       "D": "(55)10"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 243,
@@ -2670,7 +3503,10 @@
       "C": "2A",
       "D": "32"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 244,
@@ -2681,7 +3517,10 @@
       "C": "CPU",
       "D": "GPU"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 245,
@@ -2692,7 +3531,12 @@
       "C": "VGA",
       "D": "Ethernet"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AEGCL",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 246,
@@ -2703,7 +3547,11 @@
       "C": "To clean up temporary files and free up disk space",
       "D": "To update the device drivers for better compatibility"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AEGCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 247,
@@ -2714,7 +3562,10 @@
       "C": "To improve the compatibility and performance of hardware devices",
       "D": "To remove unwanted software and toolbars from the browser"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 248,
@@ -2725,7 +3576,11 @@
       "C": "interrupt",
       "D": "stack"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 249,
@@ -2736,7 +3591,10 @@
       "C": "Data constraint",
       "D": "Data schema"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 250,
@@ -2747,7 +3605,10 @@
       "C": "to allocate resources fairly and effectively among processes",
       "D": "to facilitate communication and data sharing between processes"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 251,
@@ -2758,7 +3619,10 @@
       "C": "Multithreading",
       "D": "Multiprocessing"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL"
+    ]
   },
   {
     "id": 252,
@@ -2769,7 +3633,11 @@
       "C": "3NF",
       "D": "BCNF"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM",
+      "APDCL"
+    ]
   },
   {
     "id": 253,
@@ -2780,7 +3648,10 @@
       "C": "Select * from R union join S",
       "D": "Select * from R inner join S"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 254,
@@ -2791,7 +3662,10 @@
       "C": "it will be rejected",
       "D": "it will be granted as soon as it will be released"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 255,
@@ -2802,7 +3676,10 @@
       "C": "hiding of complex queries",
       "D": "All of the above"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 256,
@@ -2813,7 +3690,11 @@
       "C": "wait( )",
       "D": "return( )"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM",
+      "APDCL"
+    ]
   },
   {
     "id": 257,
@@ -2824,7 +3705,11 @@
       "C": "priority based",
       "D": "round-robin"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APDCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 258,
@@ -2835,7 +3720,10 @@
       "C": "seek time",
       "D": "waiting time"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 259,
@@ -2846,7 +3734,13 @@
       "C": "deadlock recovery",
       "D": "circular wait"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM",
+      "APDCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 260,
@@ -2857,7 +3751,10 @@
       "C": "is likely to be one of the pages used in the last few page references",
       "D": "will always lead to page faults"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 261,
@@ -2868,7 +3765,11 @@
       "C": "Least Recently Used",
       "D": "Least Required Unit"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 262,
@@ -2879,7 +3780,13 @@
       "C": "instruction",
       "D": "function"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APDCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 263,
@@ -2890,7 +3797,12 @@
       "C": "O(log n)",
       "D": "O(n log n)"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 264,
@@ -2901,7 +3813,11 @@
       "C": "Divide and conquer",
       "D": "Greedy method"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AEGCL",
+      "APDCL"
+    ]
   },
   {
     "id": 265,
@@ -2912,7 +3828,13 @@
       "C": "pre-order",
       "D": "None of the above"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM",
+      "APDCL",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 266,
@@ -2923,7 +3845,10 @@
       "C": "3",
       "D": "4"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 267,
@@ -2934,7 +3859,10 @@
       "C": "FBADCEGIH",
       "D": "FABCDEHIG"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 268,
@@ -2945,7 +3873,10 @@
       "C": "heapsort",
       "D": "merge sort"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 269,
@@ -2956,7 +3887,11 @@
       "C": "is planar",
       "D": "is completely connected"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 270,
@@ -2967,7 +3902,10 @@
       "C": "θ(n)",
       "D": "θ(1)"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 271,
@@ -2978,7 +3916,10 @@
       "C": "2^(h−1)",
       "D": "2^h + 1"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 272,
@@ -2989,7 +3930,11 @@
       "C": "16 bits",
       "D": "20 bits"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 273,
@@ -3000,7 +3945,10 @@
       "C": "arithmetic instructions",
       "D": "branch instructions"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 274,
@@ -3011,7 +3959,11 @@
       "C": "indicate that the microprocessor is ready to receive inputs",
       "D": "indicate that the microprocessor is ready to receive outputs"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 275,
@@ -3022,7 +3974,10 @@
       "C": "data enable",
       "D": "data encoding"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 276,
@@ -3033,7 +3988,10 @@
       "C": "I/O can be interfaced in min/max mode",
       "D": "Supports pipelining"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 277,
@@ -3044,7 +4002,12 @@
       "C": "Sign flag",
       "D": "Overflow flag"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 278,
@@ -3055,7 +4018,11 @@
       "C": "index registers",
       "D": "special-purpose registers"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 279,
@@ -3066,7 +4033,10 @@
       "C": "Divide Segment",
       "D": "Data Segment"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 280,
@@ -3077,7 +4047,10 @@
       "C": "ADDIME 5, [R1]",
       "D": "None of the above"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 281,
@@ -3088,7 +4061,12 @@
       "C": "TCP",
       "D": "SMTP"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL JM",
+      "APDCL",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 282,
@@ -3099,7 +4077,10 @@
       "C": "Session layer",
       "D": "Network layer"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 283,
@@ -3110,7 +4091,12 @@
       "C": "64 bits",
       "D": "128 bits"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 284,
@@ -3121,7 +4107,10 @@
       "C": "gateway",
       "D": "modem"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 285,
@@ -3132,7 +4121,10 @@
       "C": "tree topology",
       "D": "mesh topology"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 286,
@@ -3143,7 +4135,10 @@
       "C": "application layer",
       "D": "transport layer"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 287,
@@ -3154,7 +4149,10 @@
       "C": "fragment",
       "D": "frame"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 288,
@@ -3165,7 +4163,10 @@
       "C": "transport layer",
       "D": "physical layer"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 289,
@@ -3176,7 +4177,10 @@
       "C": "I, II and IV",
       "D": "I, III and IV"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 290,
@@ -3187,7 +4191,11 @@
       "C": "MIDI",
       "D": "TIFF"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 291,
@@ -3198,7 +4206,11 @@
       "C": "Joint Processor Experts Group",
       "D": "Joint Photographic Expression Group"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 292,
@@ -3209,7 +4221,10 @@
       "C": "16",
       "D": "32"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 293,
@@ -3220,7 +4235,11 @@
       "C": "RGB",
       "D": "additive"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APDCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 294,
@@ -3231,7 +4250,11 @@
       "C": "JSP",
       "D": "ASP.NET"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APDCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 295,
@@ -3242,7 +4265,11 @@
       "C": "five",
       "D": "six"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APDCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 296,
@@ -3253,7 +4280,12 @@
       "C": "style",
       "D": "None of the above"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 297,
@@ -3264,7 +4296,10 @@
       "C": "stream videos",
       "D": "download media files"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 298,
@@ -3275,7 +4310,11 @@
       "C": "<tr> and </tr>",
       "D": "<tb> and </tb>"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 299,
@@ -3286,7 +4325,13 @@
       "C": "general-purpose register",
       "D": "instruction register"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APDCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 300,
@@ -3297,7 +4342,10 @@
       "C": "ROM",
       "D": "EPROM"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 301,
@@ -3308,7 +4356,12 @@
       "C": "CPU and RAM",
       "D": "CPU and hard disk"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 302,
@@ -3319,7 +4372,11 @@
       "C": "Boolean values",
       "D": "integers"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APDCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 303,
@@ -3330,7 +4387,10 @@
       "C": "decoder",
       "D": "code converter"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 304,
@@ -3341,7 +4401,10 @@
       "C": "signal",
       "D": "memory"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 305,
@@ -3352,7 +4415,10 @@
       "C": "10111101(2)",
       "D": "10111100(2)"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 306,
@@ -3363,7 +4429,11 @@
       "C": "implicit addressing mode",
       "D": "register relative addressing mode"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 307,
@@ -3374,7 +4444,10 @@
       "C": "3, 3",
       "D": "3, 2"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 308,
@@ -3385,7 +4458,10 @@
       "C": "NOR",
       "D": "OR"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 309,
@@ -3396,7 +4472,10 @@
       "C": "A + BCDE",
       "D": "ABCDE"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 310,
@@ -3407,7 +4486,12 @@
       "C": "0",
       "D": "A'"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APDCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 311,
@@ -3418,7 +4502,11 @@
       "C": "the output follows input",
       "D": "the output is high"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 312,
@@ -3429,7 +4517,12 @@
       "C": "TTL",
       "D": "JFET"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 313,
@@ -3440,7 +4533,10 @@
       "C": "for less than half of the input signal",
       "D": "only for the positive half-cycle of the input signal"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 314,
@@ -3451,7 +4547,10 @@
       "C": "free electrons",
       "D": "holes"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 315,
@@ -3462,7 +4561,10 @@
       "C": "Network drive",
       "D": "All of the above"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 316,
@@ -3473,7 +4575,10 @@
       "C": "Spiral model",
       "D": "V-model"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 317,
@@ -3484,7 +4589,11 @@
       "C": "Grey-box testing",
       "D": "Green-box testing"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APDCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 318,
@@ -3495,7 +4604,12 @@
       "C": "developer's and user's end",
       "D": "None of the above"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APDCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 319,
@@ -3506,7 +4620,10 @@
       "C": "Prototype refinement",
       "D": "User requirement"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 320,
@@ -3517,7 +4634,11 @@
       "C": "grey-box testing",
       "D": "glass-box testing"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 321,
@@ -3528,7 +4649,10 @@
       "C": "validation",
       "D": "confirmation"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 322,
@@ -3539,7 +4663,12 @@
       "C": "in every loop",
       "D": "It is performed before using spiral model"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 323,
@@ -3550,7 +4679,10 @@
       "C": "Test case",
       "D": "Test bot"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 324,
@@ -3561,7 +4693,10 @@
       "C": "design",
       "D": "coding"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 325,
@@ -3572,7 +4707,10 @@
       "C": "Scanner, microphone",
       "D": "Projector, plotter"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 326,
@@ -3583,7 +4721,10 @@
       "C": "Video Graphics Array",
       "D": "Visual Graphics Array"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 327,
@@ -3594,7 +4735,11 @@
       "C": "booting",
       "D": "operation testing"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL",
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 328,
@@ -3605,7 +4750,12 @@
       "C": "Store Mode Power Supply",
       "D": "Single Mode Power Supply"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APDCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 329,
@@ -3616,7 +4766,11 @@
       "C": "daughterboard",
       "D": "motherboard"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APDCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 330,
@@ -3627,7 +4781,10 @@
       "C": "laser printer",
       "D": "thermal printer"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 331,
@@ -3638,7 +4795,10 @@
       "C": "network port",
       "D": "game port"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 332,
@@ -3649,7 +4809,10 @@
       "C": "2F8",
       "D": "3F8"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 333,
@@ -3660,7 +4823,10 @@
       "C": "cathode-ray tube",
       "D": "toner cartridge"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 334,
@@ -3671,7 +4837,10 @@
       "C": "run-time polymorphism",
       "D": "multiple inheritance"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 335,
@@ -3682,7 +4851,10 @@
       "C": "+",
       "D": "++"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 336,
@@ -3693,7 +4865,10 @@
       "C": "Both (A) and (B)",
       "D": "Neither (A) nor (B)"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 337,
@@ -3704,7 +4879,11 @@
       "C": "only in the base class",
       "D": "only in the derived class"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 338,
@@ -3715,7 +4894,10 @@
       "C": "constructor overloading",
       "D": "operator overloading"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 339,
@@ -3726,7 +4908,10 @@
       "C": "8",
       "D": "9"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 340,
@@ -3737,7 +4922,12 @@
       "C": "static function",
       "D": "friend function"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APDCL",
+      "AI Mock · ChatGPT",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 341,
@@ -3748,7 +4938,10 @@
       "C": "objects",
       "D": "methods"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 342,
@@ -3759,7 +4952,10 @@
       "C": "varname@",
       "D": "None of the above"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 343,
@@ -3770,7 +4966,10 @@
       "C": "Parameterized constructor",
       "D": "Copy constructor"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 344,
@@ -3781,7 +4980,10 @@
       "C": "data models",
       "D": "data redundancy"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 345,
@@ -3792,7 +4994,12 @@
       "C": "attribute of a relation that is a primary key of another relation",
       "D": "primary key of a relation that does not occur anywhere else in the schema"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL",
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 346,
@@ -3803,7 +5010,11 @@
       "C": "3NF",
       "D": "BCNF"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APDCL",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 347,
@@ -3814,7 +5025,10 @@
       "C": "COUNT",
       "D": "GRANT"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 348,
@@ -3825,7 +5039,10 @@
       "C": "ready state",
       "D": "commit state"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 349,
@@ -3836,7 +5053,10 @@
       "C": "database recovery",
       "D": "concurrency control"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APDCL"
+    ]
   },
   {
     "id": 350,
@@ -3847,7 +5067,10 @@
       "C": "a multivalued dependency",
       "D": "no dependency"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 351,
@@ -3858,7 +5081,10 @@
       "C": "Right join",
       "D": "Full outer join"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 352,
@@ -3869,7 +5095,10 @@
       "C": "Failed",
       "D": "Suspended"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 353,
@@ -3880,7 +5109,10 @@
       "C": "Indexing",
       "D": "Data integrity"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 354,
@@ -3891,7 +5123,13 @@
       "C": "FILTER",
       "D": "ORDER BY"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM",
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 355,
@@ -3902,7 +5140,11 @@
       "C": "a deadlocked schedule",
       "D": "none of the above"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 356,
@@ -3913,7 +5155,11 @@
       "C": "a relationship",
       "D": "a key"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 357,
@@ -3924,7 +5170,11 @@
       "C": "Unique key",
       "D": "Composite key"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 358,
@@ -3935,7 +5185,12 @@
       "C": "new",
       "D": "create"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 359,
@@ -3946,7 +5201,10 @@
       "C": "->",
       "D": "%"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 360,
@@ -3957,7 +5215,10 @@
       "C": "@",
       "D": "#"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 361,
@@ -3968,7 +5229,10 @@
       "C": "strlen()",
       "D": "strcount()"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 362,
@@ -3979,7 +5243,10 @@
       "C": "wild pointer",
       "D": "dangling pointer"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 363,
@@ -3990,7 +5257,10 @@
       "C": "void pointer",
       "D": "smart pointer"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 364,
@@ -4001,7 +5271,10 @@
       "C": "reference to the last element",
       "D": "structure"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 365,
@@ -4012,7 +5285,10 @@
       "C": "final",
       "D": "volatile"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 366,
@@ -4023,7 +5299,10 @@
       "C": "int *ptr;",
       "D": "ptr int;"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 367,
@@ -4034,7 +5313,11 @@
       "C": "link time",
       "D": "load time"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 368,
@@ -4045,7 +5328,11 @@
       "C": "using the keyword 'pure'",
       "D": "using the keyword 'abstract'"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 369,
@@ -4056,7 +5343,11 @@
       "C": "Multilevel inheritance",
       "D": "Hierarchical inheritance"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 370,
@@ -4067,7 +5358,10 @@
       "C": "Priority scheduling",
       "D": "SJF"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 371,
@@ -4078,7 +5372,11 @@
       "C": "disk fragmentation",
       "D": "network congestion"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 372,
@@ -4089,7 +5387,10 @@
       "C": "Sequential access",
       "D": "Multitasking"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 373,
@@ -4100,7 +5401,10 @@
       "C": "Contiguous allocation",
       "D": "None of the above"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 374,
@@ -4111,7 +5415,10 @@
       "C": "memory allocation",
       "D": "CPU pipelining"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 375,
@@ -4122,7 +5429,12 @@
       "C": "SJF",
       "D": "Priority"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM",
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 376,
@@ -4133,7 +5445,11 @@
       "C": "file indexing",
       "D": "CPU scheduling"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 377,
@@ -4144,7 +5460,10 @@
       "C": "Acyclic-graph directory",
       "D": "Tree-structured directory"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 378,
@@ -4155,7 +5474,10 @@
       "C": "rotational latency",
       "D": "access time"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 379,
@@ -4166,7 +5488,12 @@
       "C": "FIFO",
       "D": "LFU"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 380,
@@ -4177,7 +5504,10 @@
       "C": "data segment",
       "D": "code segment"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 381,
@@ -4188,7 +5518,13 @@
       "C": "Tree",
       "D": "Heap"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM",
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 382,
@@ -4199,7 +5535,12 @@
       "C": "Array",
       "D": "Hash table"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 383,
@@ -4210,7 +5551,10 @@
       "C": "pointers to both next and previous nodes",
       "D": "no pointers"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 384,
@@ -4221,7 +5565,10 @@
       "C": "circular linked list",
       "D": "header linked list"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 385,
@@ -4232,7 +5579,12 @@
       "C": "Linear probing",
       "D": "Rehashing"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM",
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 386,
@@ -4243,7 +5595,11 @@
       "C": "O(1)",
       "D": "O(n^2)"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 387,
@@ -4254,7 +5610,12 @@
       "C": "Merge sort",
       "D": "Selection sort"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM",
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 388,
@@ -4265,7 +5626,10 @@
       "C": "O(n log n)",
       "D": "O(n^2)"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 389,
@@ -4276,7 +5640,10 @@
       "C": "middle node",
       "D": "rightmost node"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 390,
@@ -4287,7 +5654,10 @@
       "C": "Heap",
       "D": "Stack"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 391,
@@ -4298,7 +5668,11 @@
       "C": "Data Movement Address",
       "D": "Direct Module Access"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 392,
@@ -4309,7 +5683,13 @@
       "C": "manage virtual memory",
       "D": "compile programs faster"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM",
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 393,
@@ -4320,7 +5700,10 @@
       "C": "Interrupt mode",
       "D": "Programmed I/O"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 394,
@@ -4331,7 +5714,10 @@
       "C": "Programmed I/O",
       "D": "Memory-mapped I/O"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 395,
@@ -4342,7 +5728,10 @@
       "C": "for every byte transferred",
       "D": "continuously during transfer"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 396,
@@ -4353,7 +5742,10 @@
       "C": "I/O devices have their own separate CPU",
       "D": "memory access requires an I/O request"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 397,
@@ -4364,7 +5756,10 @@
       "C": "read, write, erase",
       "D": "encode, transmit, decode"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 398,
@@ -4375,7 +5770,10 @@
       "C": "16-bit processor",
       "D": "32-bit processor"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 399,
@@ -4386,7 +5784,10 @@
       "C": "Sign flag",
       "D": "Parity flag"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 400,
@@ -4397,7 +5798,11 @@
       "C": "16",
       "D": "20"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 401,
@@ -4408,7 +5813,11 @@
       "C": "RET",
       "D": "NOP"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 402,
@@ -4419,7 +5828,10 @@
       "C": "HLT",
       "D": "EXIT"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 403,
@@ -4430,7 +5842,10 @@
       "C": "8",
       "D": "16"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 404,
@@ -4441,7 +5856,10 @@
       "C": "Sound interference",
       "D": "Radioactive interference"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 405,
@@ -4452,7 +5870,11 @@
       "C": "Fiber optic cable",
       "D": "Microwave"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 406,
@@ -4463,7 +5885,10 @@
       "C": "Mesh topology",
       "D": "Ring topology"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 407,
@@ -4474,7 +5899,10 @@
       "C": "the network automatically reconfigures",
       "D": "nothing happens"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 408,
@@ -4485,7 +5913,11 @@
       "C": "ARP",
       "D": "SNMP"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 409,
@@ -4496,7 +5928,12 @@
       "C": "Transport layer",
       "D": "Session layer"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 410,
@@ -4507,7 +5944,13 @@
       "C": "DHCP",
       "D": "ICMP"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM",
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 411,
@@ -4518,7 +5961,10 @@
       "C": "80",
       "D": "443"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 412,
@@ -4529,7 +5975,11 @@
       "C": "443",
       "D": "23"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 413,
@@ -4540,7 +5990,13 @@
       "C": "SMTP",
       "D": "FTP"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 414,
@@ -4551,7 +6007,10 @@
       "C": "WAN",
       "D": "PAN"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 415,
@@ -4562,7 +6021,10 @@
       "C": "<list>",
       "D": "<dl>"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 416,
@@ -4573,7 +6035,11 @@
       "C": "<href>",
       "D": "<hlink>"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 417,
@@ -4584,7 +6050,11 @@
       "C": "color",
       "D": "fg-color"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 418,
@@ -4595,7 +6065,10 @@
       "C": "*",
       "D": "@"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 419,
@@ -4606,7 +6079,10 @@
       "C": "Compression",
       "D": "Rendering"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 420,
@@ -4617,7 +6093,10 @@
       "C": "the volume level of audio",
       "D": "the compression ratio"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 421,
@@ -4628,7 +6107,11 @@
       "C": "BMP raw",
       "D": "MPEG"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 422,
@@ -4639,7 +6122,11 @@
       "C": "BMP",
       "D": "GIF"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 423,
@@ -4650,7 +6137,12 @@
       "C": "Grey-box testing",
       "D": "Acceptance testing"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 424,
@@ -4661,7 +6153,10 @@
       "C": "The system shall generate a report",
       "D": "The system shall allow login"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 425,
@@ -4672,7 +6167,10 @@
       "C": "Testing",
       "D": "Maintenance"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 426,
@@ -4683,7 +6181,11 @@
       "C": "Unit testing",
       "D": "Acceptance testing"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 427,
@@ -4694,7 +6196,11 @@
       "C": "Regression testing",
       "D": "Stress testing"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 428,
@@ -4705,7 +6211,11 @@
       "C": "Chipset",
       "D": "CPU socket"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 429,
@@ -4716,7 +6226,11 @@
       "C": "CD-ROM",
       "D": "Magnetic tape"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 430,
@@ -4727,7 +6241,10 @@
       "C": "Ethernet",
       "D": "SATA"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 431,
@@ -4738,7 +6255,10 @@
       "C": "Keyboard",
       "D": "Speaker"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 432,
@@ -4749,7 +6269,11 @@
       "C": "storing data permanently",
       "D": "processing graphics"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 433,
@@ -4760,7 +6284,11 @@
       "C": "Post Operating System Test",
       "D": "Primary Output Signal Transfer"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 434,
@@ -4771,7 +6299,10 @@
       "C": "Change the desktop wallpaper",
       "D": "Update the antivirus"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 435,
@@ -4782,7 +6313,10 @@
       "C": "Binary",
       "D": "Hexadecimal"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 436,
@@ -4793,7 +6327,10 @@
       "C": "0110",
       "D": "1010"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 437,
@@ -4804,7 +6341,10 @@
       "C": "1011",
       "D": "1001"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 438,
@@ -4815,7 +6355,10 @@
       "C": "0",
       "D": "A'"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 439,
@@ -4826,7 +6369,11 @@
       "C": "XOR",
       "D": "NAND"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM",
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 440,
@@ -4837,7 +6384,11 @@
       "C": "J=1, K=0",
       "D": "J=1, K=1"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL AM",
+      "AI Mock · Claude"
+    ]
   },
   {
     "id": 441,
@@ -4848,7 +6399,12 @@
       "C": "->",
       "D": "*"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 442,
@@ -4859,7 +6415,10 @@
       "C": "[]",
       "D": "()"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 443,
@@ -4870,7 +6429,11 @@
       "C": "3NF",
       "D": "BCNF"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 444,
@@ -4881,7 +6444,11 @@
       "C": "BCNF",
       "D": "4NF"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 445,
@@ -4892,7 +6459,10 @@
       "C": "DCL",
       "D": "TCL"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 446,
@@ -4903,7 +6473,10 @@
       "C": "Integers",
       "D": "Strings"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 447,
@@ -4914,7 +6487,10 @@
       "C": "Availability",
       "D": "Association"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 448,
@@ -4925,7 +6501,10 @@
       "C": "SJF",
       "D": "Priority"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 449,
@@ -4936,7 +6515,10 @@
       "C": "Mutex",
       "D": "Priority"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 450,
@@ -4947,7 +6529,10 @@
       "C": "First Into File",
       "D": "File In File Out"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 451,
@@ -4958,7 +6543,11 @@
       "C": "Left Right Root",
       "D": "Right Root Left"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 452,
@@ -4969,7 +6558,11 @@
       "C": "Right Left Root",
       "D": "Root Right Left"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 453,
@@ -4980,7 +6573,10 @@
       "C": "Backtracking",
       "D": "DP"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 454,
@@ -4991,7 +6587,10 @@
       "C": "Transport",
       "D": "Physical"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 455,
@@ -5002,7 +6601,10 @@
       "C": "23",
       "D": "53"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 456,
@@ -5013,7 +6615,11 @@
       "C": "32-bit",
       "D": "64-bit"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 457,
@@ -5024,7 +6630,11 @@
       "C": "Pushes stack",
       "D": "Adds numbers"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 458,
@@ -5035,7 +6645,11 @@
       "C": "Data",
       "D": "Opcode"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 459,
@@ -5046,7 +6660,10 @@
       "C": "1110",
       "D": "1100"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 460,
@@ -5057,7 +6674,10 @@
       "C": "10",
       "D": "11"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 461,
@@ -5068,7 +6688,11 @@
       "C": "<h1>",
       "D": "<title>"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 462,
@@ -5079,7 +6703,10 @@
       "C": "Computer Style Sheets",
       "D": "Color Style Sheets"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 463,
@@ -5090,7 +6717,10 @@
       "C": "Cache",
       "D": "Register"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 464,
@@ -5101,7 +6731,10 @@
       "C": "Sorting",
       "D": "Networking"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 465,
@@ -5112,7 +6745,10 @@
       "C": "Heap",
       "D": "Selection"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 466,
@@ -5123,7 +6759,10 @@
       "C": "O(n log n)",
       "D": "O(n)"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 467,
@@ -5134,7 +6773,10 @@
       "C": "3",
       "D": "Unlimited"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 468,
@@ -5145,7 +6787,10 @@
       "C": "Acyclic graph",
       "D": "Heap"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 469,
@@ -5156,7 +6801,10 @@
       "C": "TCP",
       "D": "FTP"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 470,
@@ -5167,7 +6815,10 @@
       "C": "1 condition",
       "D": "5 conditions"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 471,
@@ -5178,7 +6829,10 @@
       "C": "3NF",
       "D": "4NF"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 472,
@@ -5189,7 +6843,10 @@
       "C": "UPDATE",
       "D": "DELETE"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 473,
@@ -5200,7 +6857,10 @@
       "C": "ALTER",
       "D": "DROP"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 474,
@@ -5211,7 +6871,10 @@
       "C": "Connectionless only",
       "D": "Encrypted"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 475,
@@ -5222,7 +6885,10 @@
       "C": "Binary to decimal",
       "D": "Assembly to C"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 476,
@@ -5233,7 +6899,10 @@
       "C": "32-bit",
       "D": "8-bit"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 477,
@@ -5244,7 +6913,10 @@
       "C": "1",
       "D": "A'"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 478,
@@ -5255,7 +6927,10 @@
       "C": "SSD",
       "D": "DVD"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 479,
@@ -5266,7 +6941,10 @@
       "C": "Only RAM",
       "D": "Only storage"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT"
+    ]
   },
   {
     "id": 480,
@@ -5277,7 +6955,12 @@
       "C": "Polymorphism",
       "D": "Abstraction"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Claude",
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 481,
@@ -5288,7 +6971,11 @@
       "C": "Private",
       "D": "Static"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 482,
@@ -5299,7 +6986,10 @@
       "C": "It must be declared static",
       "D": "It cannot be overloaded"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 483,
@@ -5310,7 +7000,11 @@
       "C": "Copy constructor only",
       "D": "Main function"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 484,
@@ -5321,7 +7015,10 @@
       "C": "Function overloading",
       "D": "Friend function"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 485,
@@ -5332,7 +7029,10 @@
       "C": "Value stored at the address held by p",
       "D": "Address of p itself"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 486,
@@ -5343,7 +7043,10 @@
       "C": "30",
       "D": "40"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 487,
@@ -5354,7 +7057,10 @@
       "C": "Inheritance",
       "D": "Association only"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 488,
@@ -5365,7 +7071,10 @@
       "C": "Constructor",
       "D": "Pure virtual function"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 489,
@@ -5376,7 +7085,11 @@
       "C": "Static class",
       "D": "Derived class"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 490,
@@ -5387,7 +7100,11 @@
       "C": ".",
       "D": "=>"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 491,
@@ -5398,7 +7115,10 @@
       "C": "Default constructor only",
       "D": "Virtual constructor"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 492,
@@ -5409,7 +7129,10 @@
       "C": "It can take parameters",
       "D": "It is called when an object is destroyed"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 493,
@@ -5420,7 +7143,10 @@
       "C": "25",
       "D": "Undefined"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 494,
@@ -5431,7 +7157,10 @@
       "C": "Composition",
       "D": "Data hiding"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 495,
@@ -5442,7 +7171,10 @@
       "C": "Internal level",
       "D": "Physical device level"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 496,
@@ -5453,7 +7185,10 @@
       "C": "Table",
       "D": "Pointer"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 497,
@@ -5464,7 +7199,11 @@
       "C": "Key containing duplicate values",
       "D": "Non-unique attribute"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 498,
@@ -5475,7 +7214,10 @@
       "C": "EXCEPT",
       "D": "CROSS JOIN"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 499,
@@ -5486,7 +7228,11 @@
       "C": "LEFT OUTER JOIN",
       "D": "CROSS JOIN"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 500,
@@ -5497,7 +7243,10 @@
       "C": "A diamond only",
       "D": "A single rectangle"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 501,
@@ -5508,7 +7257,10 @@
       "C": "Atomicity",
       "D": "Durability"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 502,
@@ -5519,7 +7271,12 @@
       "C": "Isolation",
       "D": "Durability"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL AM",
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 503,
@@ -5530,7 +7287,10 @@
       "C": "Acquire and release locks arbitrarily",
       "D": "Commit only"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 504,
@@ -5541,7 +7301,10 @@
       "C": "Update lock only",
       "D": "Intent-exclusive lock only"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 505,
@@ -5552,7 +7315,11 @@
       "C": "ALTER",
       "D": "RENAME"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 506,
@@ -5563,7 +7330,10 @@
       "C": "Object-relational",
       "D": "Document only"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 507,
@@ -5574,7 +7344,10 @@
       "C": "Scheduling anomaly",
       "D": "Parsing anomaly"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 508,
@@ -5585,7 +7358,10 @@
       "C": "REMOVE",
       "D": "FILTER"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 509,
@@ -5596,7 +7372,10 @@
       "C": "Replace the CPU",
       "D": "Store only user files"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 510,
@@ -5607,7 +7386,10 @@
       "C": "Inode",
       "D": "Stack frame only"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 511,
@@ -5618,7 +7400,10 @@
       "C": "Waiting to Terminated",
       "D": "New to Waiting"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 512,
@@ -5629,7 +7414,10 @@
       "C": "SRTF",
       "D": "FIFO"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 513,
@@ -5640,7 +7428,10 @@
       "C": "Spooling",
       "D": "Thrashing"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 514,
@@ -5651,7 +7442,10 @@
       "C": "Turnaround time",
       "D": "Burst time"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 515,
@@ -5662,7 +7456,10 @@
       "C": "Waiting time",
       "D": "Throughput"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 516,
@@ -5673,7 +7470,10 @@
       "C": "Sector",
       "D": "Cluster"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 517,
@@ -5684,7 +7484,10 @@
       "C": "Optimal",
       "D": "Second Chance"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 518,
@@ -5695,7 +7498,10 @@
       "C": "Instruction Register",
       "D": "Stack Pointer"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 519,
@@ -5706,7 +7512,10 @@
       "C": "Buffering",
       "D": "Caching only"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 520,
@@ -5717,7 +7526,11 @@
       "C": "Contiguous allocation",
       "D": "Hashed allocation"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 521,
@@ -5728,7 +7541,10 @@
       "C": "Compiler",
       "D": "Loader only"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 522,
@@ -5739,7 +7555,10 @@
       "C": "Changing source code",
       "D": "Replacing RAM physically"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 523,
@@ -5750,7 +7569,11 @@
       "C": "Circular wait",
       "D": "Preemption of resources"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 524,
@@ -5761,7 +7584,10 @@
       "C": "The previous position",
       "D": "The queue front only"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 525,
@@ -5772,7 +7598,10 @@
       "C": "Circular singly linked list",
       "D": "Header-only list"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 526,
@@ -5783,7 +7612,10 @@
       "C": "Circular",
       "D": "Hashed"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 527,
@@ -5794,7 +7626,10 @@
       "C": "Heap sort",
       "D": "Counting sort"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 528,
@@ -5805,7 +7640,10 @@
       "C": "Quick sort",
       "D": "Selection sort"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 529,
@@ -5816,7 +7654,10 @@
       "C": "Strict binary tree",
       "D": "Skewed tree"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 530,
@@ -5827,7 +7668,10 @@
       "C": "Postorder",
       "D": "Level order"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 531,
@@ -5838,7 +7682,10 @@
       "C": "A table is empty",
       "D": "A key is deleted"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 532,
@@ -5849,7 +7696,10 @@
       "C": "1 MB",
       "D": "16 MB"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 533,
@@ -5860,7 +7710,10 @@
       "C": "Segment × 8 + Offset",
       "D": "Offset ÷ 16 + Segment"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 534,
@@ -5871,7 +7724,10 @@
       "C": "BP",
       "D": "SI"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 535,
@@ -5882,7 +7738,10 @@
       "C": "Arithmetic Logic Unit only",
       "D": "Control Register Unit"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 536,
@@ -5893,7 +7752,10 @@
       "C": "DI",
       "D": "IP"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 537,
@@ -5904,7 +7766,10 @@
       "C": "SS",
       "D": "ES"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 538,
@@ -5915,7 +7780,10 @@
       "C": "ADD1",
       "D": "INCR"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 539,
@@ -5926,7 +7794,10 @@
       "C": "XCHG",
       "D": "LEA"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 540,
@@ -5937,7 +7808,11 @@
       "C": "Transport",
       "D": "Physical"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 541,
@@ -5948,7 +7823,10 @@
       "C": "Star",
       "D": "Mesh"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 542,
@@ -5959,7 +7837,10 @@
       "C": "Full mesh",
       "D": "Ring"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 543,
@@ -5970,7 +7851,11 @@
       "C": "TCP",
       "D": "ARP"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 544,
@@ -5981,7 +7866,11 @@
       "C": "FTP",
       "D": "HTTP"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 545,
@@ -5992,7 +7881,10 @@
       "C": "File transfer",
       "D": "Encryption by default"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 546,
@@ -6003,7 +7895,11 @@
       "C": "Mesh",
       "D": "Tree only"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 547,
@@ -6014,7 +7910,10 @@
       "C": "Transport",
       "D": "Network"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 548,
@@ -6025,7 +7924,11 @@
       "C": "ICMP",
       "D": "DHCP"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "APGCL AM",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 549,
@@ -6036,7 +7939,10 @@
       "C": "Vector graphics only",
       "D": "Hypertext"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 550,
@@ -6047,7 +7953,10 @@
       "C": "Removing all noise",
       "D": "Converting text to binary"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 551,
@@ -6058,7 +7967,10 @@
       "C": "Half the highest signal frequency",
       "D": "Four times the bit depth"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 552,
@@ -6069,7 +7981,10 @@
       "C": "link",
       "D": "targetURL"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 553,
@@ -6080,7 +7995,11 @@
       "C": "Server hardware control",
       "D": "Network routing"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 554,
@@ -6091,7 +8010,10 @@
       "C": "Operating system kernels",
       "D": "Local printer drivers"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 555,
@@ -6102,7 +8024,10 @@
       "C": "Bezier-only",
       "D": "Object code"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 556,
@@ -6113,7 +8038,10 @@
       "C": "Bitmap only",
       "D": "Sampled audio"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 557,
@@ -6124,7 +8052,10 @@
       "C": "Implied",
       "D": "Register only"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 558,
@@ -6135,7 +8066,10 @@
       "C": "PC",
       "D": "IR"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 559,
@@ -6146,7 +8080,10 @@
       "C": "Compiler",
       "D": "File system"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 560,
@@ -6157,7 +8094,11 @@
       "C": "Stack architecture only",
       "D": "Accumulator architecture only"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "APGCL AM",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 561,
@@ -6168,7 +8109,10 @@
       "C": "Inability to execute arithmetic",
       "D": "Lack of main memory"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 562,
@@ -6179,7 +8123,10 @@
       "C": "Immediate addressing",
       "D": "Direct arithmetic I/O"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 563,
@@ -6190,7 +8137,11 @@
       "C": "Flash ROM only",
       "D": "Optical storage"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 564,
@@ -6201,7 +8152,10 @@
       "C": "XOR",
       "D": "NOR"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 565,
@@ -6212,7 +8166,10 @@
       "C": "AND",
       "D": "XOR"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 566,
@@ -6223,7 +8180,10 @@
       "C": "47",
       "D": "53"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 567,
@@ -6234,7 +8194,10 @@
       "C": "11100",
       "D": "10011"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 568,
@@ -6245,7 +8208,11 @@
       "C": "D flip-flop",
       "D": "T flip-flop"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT",
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 569,
@@ -6256,7 +8223,10 @@
       "C": "Amplify analog signals",
       "D": "Rectify AC"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 570,
@@ -6267,7 +8237,10 @@
       "C": "T",
       "D": "Latch only"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 571,
@@ -6278,7 +8251,10 @@
       "C": "Superconductor",
       "D": "Perfect conductor"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 572,
@@ -6289,7 +8265,10 @@
       "C": "Modulation",
       "D": "Filtering"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 573,
@@ -6300,7 +8279,10 @@
       "C": "Intrinsic only",
       "D": "Metallic"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 574,
@@ -6311,7 +8293,10 @@
       "C": "Intrinsic only",
       "D": "Insulating"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 575,
@@ -6322,7 +8307,10 @@
       "C": "Single diode clamp",
       "D": "Zener regulator only"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 576,
@@ -6333,7 +8321,10 @@
       "C": "Convert DC to AC",
       "D": "Provide transistor gain"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 577,
@@ -6344,7 +8335,10 @@
       "C": "Reverse bias only",
       "D": "Thermal equilibrium only"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 578,
@@ -6355,7 +8349,10 @@
       "C": "Saturation region",
       "D": "Breakdown region"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 579,
@@ -6366,7 +8363,10 @@
       "C": "Absorption law",
       "D": "Associative law"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 580,
@@ -6377,7 +8377,10 @@
       "C": "Maintenance",
       "D": "Deployment only"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 581,
@@ -6388,7 +8391,10 @@
       "C": "Agile iteration only",
       "D": "Prototype-only model"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 582,
@@ -6399,7 +8405,10 @@
       "C": "Only coding",
       "D": "Database normalization"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 583,
@@ -6410,7 +8419,10 @@
       "C": "Stress testing only",
       "D": "Load balancing"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 584,
@@ -6421,7 +8433,10 @@
       "C": "Source-code comments",
       "D": "Network topology"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 585,
@@ -6432,7 +8447,10 @@
       "C": "CPU registers",
       "D": "Database indexes only"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 586,
@@ -6443,7 +8461,10 @@
       "C": "Hardware is replaced",
       "D": "Requirements are deleted"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 587,
@@ -6454,7 +8475,10 @@
       "C": "Low cohesion",
       "D": "Global dependency"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 588,
@@ -6465,7 +8489,10 @@
       "C": "High coupling and high cohesion",
       "D": "Low coupling and low cohesion"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 589,
@@ -6476,7 +8503,10 @@
       "C": "Legal feasibility only",
       "D": "Marketing feasibility only"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 590,
@@ -6487,7 +8517,10 @@
       "C": "Deleting the entire system",
       "D": "Changing the operating system"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 591,
@@ -6498,7 +8531,10 @@
       "C": "CMOS battery only",
       "D": "Speaker"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 592,
@@ -6509,7 +8545,10 @@
       "C": "Lower transistor density",
       "D": "Use of optical media"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 593,
@@ -6520,7 +8559,10 @@
       "C": "EPROM only",
       "D": "Optical disk"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 594,
@@ -6531,7 +8573,10 @@
       "C": "Graphics card only",
       "D": "Power supply"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 595,
@@ -6542,7 +8587,10 @@
       "C": "VGA",
       "D": "IDE only"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 596,
@@ -6553,7 +8601,10 @@
       "C": "A text formatting issue",
       "D": "A browser cache problem"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 597,
@@ -6564,7 +8615,10 @@
       "C": "Run a game",
       "D": "Remove the operating system"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 598,
@@ -6575,7 +8629,10 @@
       "C": "Software bugs",
       "D": "Network congestion"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 599,
@@ -6586,7 +8643,10 @@
       "C": "UPS only",
       "D": "Printer"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 600,
@@ -6597,7 +8657,10 @@
       "C": "Printer",
       "D": "Projector"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 601,
@@ -6608,7 +8671,10 @@
       "C": "Printer",
       "D": "Scanner"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 602,
@@ -6619,7 +8685,10 @@
       "C": "Gigabyte",
       "D": "Bit"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 603,
@@ -6630,7 +8699,10 @@
       "C": "NIC",
       "D": "BIOS chip only"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 604,
@@ -6641,7 +8713,10 @@
       "C": "Install applications",
       "D": "Compile the kernel"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 605,
@@ -6652,7 +8727,10 @@
       "C": "Immediately reinstall all applications",
       "D": "Delete all user files"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 606,
@@ -6663,7 +8741,10 @@
       "C": "Increase CPU voltage",
       "D": "Block ventilation openings"
     },
-    "correctAnswer": "A"
+    "correctAnswer": "A",
+    "sources": [
+      "AI Mock · ChatGPT 2"
+    ]
   },
   {
     "id": 607,
@@ -6674,7 +8755,10 @@
       "C": "Primary key",
       "D": "Composite key"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 608,
@@ -6685,7 +8769,10 @@
       "C": "DROP",
       "D": "UPDATE"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 609,
@@ -6696,7 +8783,10 @@
       "C": "Lightweight process",
       "D": "Daemon"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 610,
@@ -6707,7 +8797,10 @@
       "C": "Dynamic Partitioning",
       "D": "Demand Segmentation"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 611,
@@ -6718,7 +8811,11 @@
       "C": "Thrashing",
       "D": "Starvation"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "APGCL AM",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 612,
@@ -6729,7 +8826,11 @@
       "C": "O(n log n)",
       "D": "O(n^2)"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "APGCL AM",
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 613,
@@ -6740,7 +8841,10 @@
       "C": "Queue",
       "D": "Graph"
     },
-    "correctAnswer": "D"
+    "correctAnswer": "D",
+    "sources": [
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 614,
@@ -6751,7 +8855,10 @@
       "C": "LDA 2000H",
       "D": "ADD M"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 615,
@@ -6762,7 +8869,10 @@
       "C": "3 bytes",
       "D": "4 bytes"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 616,
@@ -6773,7 +8883,10 @@
       "C": "INTR",
       "D": "RST 6.5"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 617,
@@ -6784,7 +8897,10 @@
       "C": "Main Memory (RAM)",
       "D": "Magnetic Disk"
     },
-    "correctAnswer": "B"
+    "correctAnswer": "B",
+    "sources": [
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 618,
@@ -6795,7 +8911,10 @@
       "C": "11",
       "D": "12"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Gemini"
+    ]
   },
   {
     "id": 619,
@@ -6806,6 +8925,9 @@
       "C": "BIOS (POST)",
       "D": "Virtual Memory"
     },
-    "correctAnswer": "C"
+    "correctAnswer": "C",
+    "sources": [
+      "AI Mock · Gemini"
+    ]
   }
 ]
