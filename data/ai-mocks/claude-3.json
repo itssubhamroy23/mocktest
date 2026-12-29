@@ -1,0 +1,1102 @@
+[
+ {
+  "id": 1,
+  "question": "Which OOP principle binds data and the functions that operate on it into a single unit?",
+  "options": {
+   "A": "Inheritance",
+   "B": "Encapsulation",
+   "C": "Polymorphism",
+   "D": "Message passing"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 2,
+  "question": "Which of these can access the private members of a class without being a member of it?",
+  "options": {
+   "A": "Member function of an unrelated class",
+   "B": "Any global function",
+   "C": "Inline function",
+   "D": "Friend function"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 3,
+  "question": "In C++, when a derived class object is created, constructors are called in which order?",
+  "options": {
+   "A": "Derived class first, then base class",
+   "B": "Only the derived class constructor runs",
+   "C": "The order is random",
+   "D": "Base class first, then derived class"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 4,
+  "question": "Which of the following is an example of run-time polymorphism in C++?",
+  "options": {
+   "A": "Operator overloading",
+   "B": "Function overloading",
+   "C": "Virtual function overriding",
+   "D": "Function templates"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 5,
+  "question": "Consider these statements about C++. Statement I: A constructor can be declared virtual. Statement II: A destructor can be declared virtual. Which is/are true?",
+  "options": {
+   "A": "Only I",
+   "B": "Only II",
+   "C": "Both I and II",
+   "D": "Neither I nor II"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 6,
+  "question": "If int a[] = {10, 20, 30}; int *p = a; what is the value of *(p + 2)?",
+  "options": {
+   "A": "12",
+   "B": "20",
+   "C": "10",
+   "D": "30"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 7,
+  "question": "Which operator cannot be overloaded in C++?",
+  "options": {
+   "A": "?:",
+   "B": "[]",
+   "C": "()",
+   "D": "->"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 8,
+  "question": "How many bytes does the string literal \"APGCL\" occupy, including the terminator?",
+  "options": {
+   "A": "4",
+   "B": "10",
+   "C": "6",
+   "D": "5"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 9,
+  "question": "Which constructor is invoked by the statement Box b2 = b1; where b1 is a Box object?",
+  "options": {
+   "A": "Copy constructor",
+   "B": "Parameterized constructor",
+   "C": "Default constructor",
+   "D": "Move assignment operator"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 10,
+  "question": "The ability to change the internal schema without changing the conceptual schema is called",
+  "options": {
+   "A": "logical data independence",
+   "B": "physical data independence",
+   "C": "data redundancy",
+   "D": "referential integrity"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 11,
+  "question": "In an ER diagram, a multivalued attribute is represented by a",
+  "options": {
+   "A": "diamond",
+   "B": "double rectangle",
+   "C": "dashed ellipse",
+   "D": "double ellipse"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 12,
+  "question": "A relation is in 2NF if it is in 1NF and has no",
+  "options": {
+   "A": "multivalued dependency",
+   "B": "partial dependency",
+   "C": "join dependency",
+   "D": "transitive dependency"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 13,
+  "question": "Statement I: Every relation in BCNF is also in 3NF. Statement II: Every relation in 3NF is also in BCNF. Which is/are true?",
+  "options": {
+   "A": "Only I",
+   "B": "Only II",
+   "C": "Both I and II",
+   "D": "Neither I nor II"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 14,
+  "question": "For relation R(A, B, C, D) with A -> B, B -> C and C -> D, the candidate key is",
+  "options": {
+   "A": "BC",
+   "B": "A",
+   "C": "B",
+   "D": "D"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 15,
+  "question": "Which SQL clause is used to filter the groups formed by GROUP BY?",
+  "options": {
+   "A": "ORDER BY",
+   "B": "HAVING",
+   "C": "DISTINCT",
+   "D": "WHERE"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 16,
+  "question": "Which DDL command removes all rows of a table but keeps its structure?",
+  "options": {
+   "A": "TRUNCATE",
+   "B": "REVOKE",
+   "C": "DROP",
+   "D": "DELETE"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 17,
+  "question": "Which ACID property ensures that a transaction is executed completely or not at all?",
+  "options": {
+   "A": "Isolation",
+   "B": "Consistency",
+   "C": "Atomicity",
+   "D": "Durability"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 18,
+  "question": "In two-phase locking, the phase in which a transaction may acquire locks but not release any is the",
+  "options": {
+   "A": "growing phase",
+   "B": "shrinking phase",
+   "C": "validation phase",
+   "D": "commit phase"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 19,
+  "question": "Basic two-phase locking guarantees",
+  "options": {
+   "A": "conflict serializability",
+   "B": "freedom from starvation",
+   "C": "freedom from deadlock",
+   "D": "elimination of redundancy"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 20,
+  "question": "Which is the first step in processing an SQL query?",
+  "options": {
+   "A": "Parsing and translation",
+   "B": "Evaluation",
+   "C": "Optimization",
+   "D": "Returning the result"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 21,
+  "question": "Which database model organises data as a tree of parent and child records?",
+  "options": {
+   "A": "Object-oriented model",
+   "B": "Network model",
+   "C": "Hierarchical model",
+   "D": "Relational model"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 22,
+  "question": "Statement I: Round robin scheduling is preemptive. Statement II: FCFS scheduling can suffer from the convoy effect. Which is/are true?",
+  "options": {
+   "A": "Only I",
+   "B": "Only II",
+   "C": "Both I and II",
+   "D": "Neither I nor II"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 23,
+  "question": "Which of these is NOT one of the necessary conditions for deadlock?",
+  "options": {
+   "A": "Circular wait",
+   "B": "Hold and wait",
+   "C": "Mutual exclusion",
+   "D": "Preemption"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 24,
+  "question": "Three processes arriving together have burst times 24, 3 and 3 ms. The average waiting time under FCFS in that order is",
+  "options": {
+   "A": "17 ms",
+   "B": "3 ms",
+   "C": "27 ms",
+   "D": "10 ms"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 25,
+  "question": "For processes arriving together with burst times 6, 8, 7 and 3 ms, the average waiting time under SJF is",
+  "options": {
+   "A": "10.25 ms",
+   "B": "7 ms",
+   "C": "6 ms",
+   "D": "13 ms"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 26,
+  "question": "Belady's anomaly can occur in which page replacement algorithm?",
+  "options": {
+   "A": "LRU",
+   "B": "FIFO",
+   "C": "LFU implemented as a stack algorithm",
+   "D": "Optimal"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 27,
+  "question": "The condition in which a system spends more time paging than executing is called",
+  "options": {
+   "A": "swapping",
+   "B": "compaction",
+   "C": "thrashing",
+   "D": "spooling"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 28,
+  "question": "A system with 4 KB pages uses logical address 8195 (decimal). Its page number and offset are",
+  "options": {
+   "A": "page 3, offset 2",
+   "B": "page 2, offset 195",
+   "C": "page 1, offset 4099",
+   "D": "page 2, offset 3"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 29,
+  "question": "In an access matrix used for protection, the rows usually represent",
+  "options": {
+   "A": "domains",
+   "B": "pages",
+   "C": "files only",
+   "D": "objects"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 30,
+  "question": "A semaphore is initialised to 7. After 10 wait operations and 4 signal operations its value is",
+  "options": {
+   "A": "0",
+   "B": "3",
+   "C": "1",
+   "D": "13"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 31,
+  "question": "Which technique lets a slow device such as a printer be shared by queuing output on disk?",
+  "options": {
+   "A": "Spooling",
+   "B": "Polling",
+   "C": "Segmentation",
+   "D": "Paging"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 32,
+  "question": "In a UNIX file system, the structure that stores a file's metadata is the",
+  "options": {
+   "A": "process control block",
+   "B": "boot block",
+   "C": "inode",
+   "D": "page table"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 33,
+  "question": "Batch processing operating systems are mainly associated with which generation of computers?",
+  "options": {
+   "A": "Third generation onwards only",
+   "B": "Fourth generation",
+   "C": "Second generation",
+   "D": "Fifth generation"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 34,
+  "question": "The worst-case time complexity of quicksort is",
+  "options": {
+   "A": "O(n^2)",
+   "B": "O(n)",
+   "C": "O(n log n)",
+   "D": "O(log n)"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 35,
+  "question": "Which sorting algorithm is stable and runs in O(n log n) time in the worst case?",
+  "options": {
+   "A": "Quicksort",
+   "B": "Selection sort",
+   "C": "Merge sort",
+   "D": "Heapsort"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 36,
+  "question": "The maximum number of comparisons needed by binary search on a sorted list of 1000 items is",
+  "options": {
+   "A": "100",
+   "B": "9",
+   "C": "10",
+   "D": "500"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 37,
+  "question": "The value of the postfix expression 5 3 + 8 2 - * is",
+  "options": {
+   "A": "40",
+   "B": "64",
+   "C": "48",
+   "D": "14"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 38,
+  "question": "The postfix form of A + B * C - D is",
+  "options": {
+   "A": "ABCD-*+",
+   "B": "AB+C*D-",
+   "C": "ABC*+D-",
+   "D": "AB*C+D-"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 39,
+  "question": "A circular queue is preferred over a simple array queue because it",
+  "options": {
+   "A": "sorts elements automatically",
+   "B": "allows insertion at any position",
+   "C": "reuses the space freed by deletions",
+   "D": "needs no front pointer"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 40,
+  "question": "Given only a pointer to a node, it can be unlinked in O(1) time without copying data in a",
+  "options": {
+   "A": "singly linked list",
+   "B": "static array",
+   "C": "simple queue",
+   "D": "doubly linked list"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 41,
+  "question": "The number of different binary search trees that can be formed with 3 distinct keys is",
+  "options": {
+   "A": "8",
+   "B": "3",
+   "C": "5",
+   "D": "6"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 42,
+  "question": "A binary tree has 20 nodes with two children. The number of leaf nodes is",
+  "options": {
+   "A": "21",
+   "B": "20",
+   "C": "19",
+   "D": "40"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 43,
+  "question": "The inorder traversal of a binary search tree gives the keys in",
+  "options": {
+   "A": "random order",
+   "B": "descending order",
+   "C": "level order",
+   "D": "ascending order"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 44,
+  "question": "Which graph traversal uses a queue?",
+  "options": {
+   "A": "Breadth-first search",
+   "B": "Depth-first search",
+   "C": "Preorder traversal",
+   "D": "Inorder traversal"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 45,
+  "question": "Using h(k) = k mod 10 with linear probing, keys 23, 43 and 13 are inserted into an empty table. Key 13 is stored at index",
+  "options": {
+   "A": "6",
+   "B": "5",
+   "C": "3",
+   "D": "4"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 46,
+  "question": "The data bus of the 8086 microprocessor is",
+  "options": {
+   "A": "20 bits wide",
+   "B": "16 bits wide",
+   "C": "32 bits wide",
+   "D": "8 bits wide"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 47,
+  "question": "The maximum memory that the 8086 can address is",
+  "options": {
+   "A": "16 MB",
+   "B": "64 KB",
+   "C": "1 MB",
+   "D": "4 GB"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 48,
+  "question": "If CS = 2000H and IP = 0100H in the 8086, the physical address is",
+  "options": {
+   "A": "20100H",
+   "B": "2100H",
+   "C": "21000H",
+   "D": "20010H"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 49,
+  "question": "The size of the instruction queue in the 8086 is",
+  "options": {
+   "A": "16 bytes",
+   "B": "6 bytes",
+   "C": "8 bytes",
+   "D": "4 bytes"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 50,
+  "question": "In the 8086, which register is used as the counter by the LOOP instruction?",
+  "options": {
+   "A": "AX",
+   "B": "DX",
+   "C": "BX",
+   "D": "CX"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 51,
+  "question": "After MOV AL, 0FFH followed by ADD AL, 01H, which pair of 8086 flags is set?",
+  "options": {
+   "A": "Sign and Overflow",
+   "B": "Carry and Sign",
+   "C": "Overflow and Zero",
+   "D": "Carry and Zero"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 52,
+  "question": "Which 8086 instruction exchanges the contents of two operands?",
+  "options": {
+   "A": "XLAT",
+   "B": "XCHG",
+   "C": "LEA",
+   "D": "MOV"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 53,
+  "question": "In the 8086, the Bus Interface Unit is responsible for",
+  "options": {
+   "A": "performing arithmetic operations",
+   "B": "storing the flag bits",
+   "C": "decoding and executing instructions",
+   "D": "fetching instructions and generating physical addresses"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 54,
+  "question": "Which topology needs n(n-1)/2 links to connect n devices?",
+  "options": {
+   "A": "Ring",
+   "B": "Bus",
+   "C": "Mesh",
+   "D": "Star"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 55,
+  "question": "Which transmission medium is immune to electromagnetic interference?",
+  "options": {
+   "A": "Microwave link",
+   "B": "Twisted pair",
+   "C": "Optical fibre",
+   "D": "Coaxial cable"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 56,
+  "question": "Which device separates broadcast domains?",
+  "options": {
+   "A": "Unmanaged switch",
+   "B": "Router",
+   "C": "Repeater",
+   "D": "Hub"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 57,
+  "question": "Framing and MAC addressing are functions of which OSI layer?",
+  "options": {
+   "A": "Physical layer",
+   "B": "Session layer",
+   "C": "Data link layer",
+   "D": "Network layer"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 58,
+  "question": "Which protocol resolves an IP address into a MAC address?",
+  "options": {
+   "A": "ARP",
+   "B": "ICMP",
+   "C": "DNS",
+   "D": "DHCP"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 59,
+  "question": "The number of usable host addresses in a /26 IPv4 subnet is",
+  "options": {
+   "A": "62",
+   "B": "126",
+   "C": "64",
+   "D": "30"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 60,
+  "question": "Which of the following is a private IPv4 address?",
+  "options": {
+   "A": "11.0.0.1",
+   "B": "172.20.5.1",
+   "C": "192.169.1.1",
+   "D": "172.40.5.1"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 61,
+  "question": "Statement I: TCP provides reliable delivery. Statement II: UDP guarantees in-order delivery. Which is/are true?",
+  "options": {
+   "A": "Only I",
+   "B": "Only II",
+   "C": "Both I and II",
+   "D": "Neither I nor II"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 62,
+  "question": "The default port number of HTTPS is",
+  "options": {
+   "A": "443",
+   "B": "80",
+   "C": "110",
+   "D": "25"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 63,
+  "question": "The length of an IPv6 address is",
+  "options": {
+   "A": "32 bits",
+   "B": "128 bits",
+   "C": "64 bits",
+   "D": "48 bits"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 64,
+  "question": "According to the Nyquist theorem, the minimum sampling rate for a signal with highest frequency 20 kHz is",
+  "options": {
+   "A": "80 kHz",
+   "B": "10 kHz",
+   "C": "20 kHz",
+   "D": "40 kHz"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 65,
+  "question": "The uncompressed size of a 1024 x 768 image with 24-bit colour is about",
+  "options": {
+   "A": "0.75 MB",
+   "B": "18 MB",
+   "C": "2.25 MB",
+   "D": "786 KB"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 66,
+  "question": "Which of these formats uses lossless compression?",
+  "options": {
+   "A": "MPEG",
+   "B": "MP3",
+   "C": "JPEG",
+   "D": "PNG"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 67,
+  "question": "Compared with raster graphics, vector graphics",
+  "options": {
+   "A": "cannot be edited",
+   "B": "can be scaled without losing quality",
+   "C": "are made of a fixed grid of pixels",
+   "D": "are best suited to photographs"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 68,
+  "question": "The bit rate of uncompressed CD audio (44.1 kHz, 16 bits, stereo) is about",
+  "options": {
+   "A": "128 kbps",
+   "B": "705 kbps",
+   "C": "1411 kbps",
+   "D": "2822 kbps"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 69,
+  "question": "The World Wide Web was proposed by",
+  "options": {
+   "A": "Charles Babbage",
+   "B": "Ray Tomlinson",
+   "C": "Tim Berners-Lee",
+   "D": "Vint Cerf"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 70,
+  "question": "Which HTML tag is used to create a hyperlink?",
+  "options": {
+   "A": "<href>",
+   "B": "<link>",
+   "C": "<nav>",
+   "D": "<a>"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 71,
+  "question": "Which HTML attribute makes one table cell span two or more columns?",
+  "options": {
+   "A": "width",
+   "B": "colspan",
+   "C": "cellspacing",
+   "D": "rowspan"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 72,
+  "question": "In CSS, which of these selectors has the highest specificity?",
+  "options": {
+   "A": "Universal selector",
+   "B": "ID selector",
+   "C": "Class selector",
+   "D": "Element selector"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 73,
+  "question": "In the CSS box model, the space between the content and the border is the",
+  "options": {
+   "A": "padding",
+   "B": "margin",
+   "C": "gap",
+   "D": "outline"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 74,
+  "question": "In register indirect addressing, the register holds the",
+  "options": {
+   "A": "opcode",
+   "B": "number of operands",
+   "C": "operand itself",
+   "D": "address of the operand"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 75,
+  "question": "Which register holds the address of the next instruction to be executed?",
+  "options": {
+   "A": "Accumulator",
+   "B": "Instruction register",
+   "C": "Program counter",
+   "D": "Memory data register"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 76,
+  "question": "A hardwired control unit, compared with a microprogrammed one, is generally",
+  "options": {
+   "A": "better suited to very complex instruction sets",
+   "B": "slower but easier to modify",
+   "C": "based on a control memory",
+   "D": "faster but harder to modify"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 77,
+  "question": "Cache access time is 10 ns, main memory access time is 100 ns and hit ratio is 0.9. If the cache is checked first and memory only on a miss, the average access time is",
+  "options": {
+   "A": "20 ns",
+   "B": "19 ns",
+   "C": "55 ns",
+   "D": "110 ns"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 78,
+  "question": "In a DMA transfer, data moves between",
+  "options": {
+   "A": "two CPU registers",
+   "B": "an I/O device and the accumulator",
+   "C": "CPU registers and cache only",
+   "D": "an I/O device and memory without the CPU handling each word"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 79,
+  "question": "The DMA mode in which the controller takes the bus for one word at a time is called",
+  "options": {
+   "A": "programmed I/O",
+   "B": "cycle stealing",
+   "C": "burst mode",
+   "D": "daisy chaining"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 80,
+  "question": "The mapping in which a main memory block can be placed in any cache line is",
+  "options": {
+   "A": "fully associative mapping",
+   "B": "set associative with one line per set",
+   "C": "direct mapping",
+   "D": "paging"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 81,
+  "question": "An ideal pipeline with 5 stages executes 100 instructions in how many clock cycles?",
+  "options": {
+   "A": "105",
+   "B": "500",
+   "C": "100",
+   "D": "104"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 82,
+  "question": "In memory-mapped I/O,",
+  "options": {
+   "A": "separate IN and OUT instructions are essential",
+   "B": "devices cannot use interrupts",
+   "C": "I/O devices share the memory address space",
+   "D": "no address bus is needed"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 83,
+  "question": "The 2's complement of the 8-bit number 00101100 is",
+  "options": {
+   "A": "11010100",
+   "B": "11010011",
+   "C": "10101100",
+   "D": "11001100"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 84,
+  "question": "By De Morgan's theorem, the complement of (A + B) is",
+  "options": {
+   "A": "A + B'",
+   "B": "A' + B'",
+   "C": "A . B",
+   "D": "A' . B'"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 85,
+  "question": "Which flip-flop toggles its output when both of its inputs are 1?",
+  "options": {
+   "A": "SR flip-flop",
+   "B": "JK flip-flop",
+   "C": "D flip-flop",
+   "D": "SR latch"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 86,
+  "question": "The ripple frequency of a full-wave rectifier fed from a 50 Hz supply is",
+  "options": {
+   "A": "200 Hz",
+   "B": "50 Hz",
+   "C": "100 Hz",
+   "D": "25 Hz"
+  },
+  "correctAnswer": "C"
+ },
+ {
+  "id": 87,
+  "question": "The main purpose of a filter circuit after a rectifier is to",
+  "options": {
+   "A": "reduce ripple in the output",
+   "B": "increase the supply frequency",
+   "C": "step up the AC voltage",
+   "D": "convert DC into AC"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 88,
+  "question": "If a transistor has beta = 100 and base current 20 microampere, its collector current is",
+  "options": {
+   "A": "2 mA",
+   "B": "20 mA",
+   "C": "5 mA",
+   "D": "0.2 mA"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 89,
+  "question": "Which of these memories can be erased electrically, byte by byte?",
+  "options": {
+   "A": "Mask ROM",
+   "B": "EPROM",
+   "C": "PROM",
+   "D": "EEPROM"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 90,
+  "question": "Adding a trivalent impurity to pure silicon produces",
+  "options": {
+   "A": "an insulator",
+   "B": "an intrinsic semiconductor",
+   "C": "an n-type semiconductor",
+   "D": "a p-type semiconductor"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 91,
+  "question": "Which process model suits a project whose requirements are clear and fixed?",
+  "options": {
+   "A": "Agile model",
+   "B": "Waterfall model",
+   "C": "Spiral model",
+   "D": "Prototype model"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 92,
+  "question": "In a Gane-Sarson or Yourdon data flow diagram, which element shows data at rest?",
+  "options": {
+   "A": "Data store",
+   "B": "Process",
+   "C": "External entity",
+   "D": "Data flow"
+  },
+  "correctAnswer": "A"
+ },
+ {
+  "id": 93,
+  "question": "A good software design should have",
+  "options": {
+   "A": "low cohesion and low coupling",
+   "B": "high cohesion and high coupling",
+   "C": "low cohesion and high coupling",
+   "D": "high cohesion and low coupling"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 94,
+  "question": "Testing done to check that a recent change has not broken existing features is",
+  "options": {
+   "A": "alpha testing",
+   "B": "regression testing",
+   "C": "stress testing",
+   "D": "unit testing"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 95,
+  "question": "For an integer field accepting 1 to 100, which set best represents boundary value test data?",
+  "options": {
+   "A": "1, 2, 3, 4",
+   "B": "25, 50, 75, 90",
+   "C": "10, 20, 30, 40",
+   "D": "0, 1, 100, 101"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 96,
+  "question": "Which component keeps the real-time clock and BIOS settings when a PC is switched off?",
+  "options": {
+   "A": "SMPS fan",
+   "B": "CMOS battery",
+   "C": "Northbridge",
+   "D": "Cache memory"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 97,
+  "question": "Which interface is used by an NVMe solid state drive?",
+  "options": {
+   "A": "PS/2",
+   "B": "RS-232",
+   "C": "VGA",
+   "D": "PCI Express"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 98,
+  "question": "RAID level 1 provides",
+  "options": {
+   "A": "striping with double parity",
+   "B": "striping without redundancy",
+   "C": "striping with single parity",
+   "D": "mirroring"
+  },
+  "correctAnswer": "D"
+ },
+ {
+  "id": 99,
+  "question": "A PC gives repeated beeps at power-on with no display. Which of these should be checked first?",
+  "options": {
+   "A": "Mouse driver",
+   "B": "RAM seating",
+   "C": "Free hard disk space",
+   "D": "Printer cable"
+  },
+  "correctAnswer": "B"
+ },
+ {
+  "id": 100,
+  "question": "A UPS differs from an SMPS because a UPS mainly",
+  "options": {
+   "A": "stores the BIOS",
+   "B": "supplies backup power during a mains failure",
+   "C": "produces the several DC voltages used by the motherboard",
+   "D": "cools the processor"
+  },
+  "correctAnswer": "B"
+ }
+]

@@ -11,6 +11,7 @@ import aegclItQuestionsData from "@/data/aegcl/jm-it.json";
 import apdclItQuestionsData from "@/data/apdcl/jm-it.json";
 import demoClaudeQuestionsData from "@/data/ai-mocks/claude-1.json";
 import demoClaudeMock2QuestionsData from "@/data/ai-mocks/claude-2.json";
+import demoClaudeMock3QuestionsData from "@/data/ai-mocks/claude-3.json";
 import demoChatgptQuestionsData from "@/data/ai-mocks/chatgpt-1.json";
 import demoChatgptMock2QuestionsData from "@/data/ai-mocks/chatgpt-2.json";
 import demoGeminiQuestionsData from "@/data/ai-mocks/gemini-1.json";
@@ -26,6 +27,7 @@ const AEGCL_IT_QUESTIONS = aegclItQuestionsData as Question[];
 const APDCL_IT_QUESTIONS = apdclItQuestionsData as Question[];
 const DEMO_CLAUDE_QUESTIONS = demoClaudeQuestionsData as Question[];
 const DEMO_CLAUDE_MOCK2_QUESTIONS = demoClaudeMock2QuestionsData as Question[];
+const DEMO_CLAUDE_MOCK3_QUESTIONS = demoClaudeMock3QuestionsData as Question[];
 const DEMO_CHATGPT_QUESTIONS = demoChatgptQuestionsData as Question[];
 const DEMO_CHATGPT_MOCK2_QUESTIONS = demoChatgptMock2QuestionsData as Question[];
 const DEMO_GEMINI_QUESTIONS = demoGeminiQuestionsData as Question[];
@@ -75,8 +77,9 @@ const BUILTIN_SECTIONS: { post: string; groups: { org: string; papers: QuestionS
         org: "AI Demo",
         papers: [
           { name: "AI Demo — Claude", questions: DEMO_CLAUDE_QUESTIONS },
-          // Kept separate: not merged into the full mock.
+          // Claude Mock 2 and 3 are kept separate: not merged into the full mock.
           { name: "AI Demo — Claude Mock 2", questions: DEMO_CLAUDE_MOCK2_QUESTIONS },
+          { name: "AI Demo — Claude Mock 3", questions: DEMO_CLAUDE_MOCK3_QUESTIONS },
           { name: "AI Demo — ChatGPT", questions: DEMO_CHATGPT_QUESTIONS },
           { name: "AI Demo — ChatGPT Mock 2", questions: DEMO_CHATGPT_MOCK2_QUESTIONS },
           { name: "AI Demo — Gemini", questions: DEMO_GEMINI_QUESTIONS },
