@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 1,
+    "question": "Which OOP feature allows a base class pointer to call the derived class version of a function at run time?",
+    "options": {
+      "A": "Data hiding",
+      "B": "Run-time polymorphism",
+      "C": "Encapsulation",
+      "D": "Function overloading"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 2,
+    "question": "What is the output of this C++ code: class A { public: A() { cout << \"A\"; } ~A() { cout << \"a\"; } }; class B : public A { public: B() { cout << \"B\"; } ~B() { cout << \"b\"; } }; int main() { B x; }",
+    "options": {
+      "A": "ABba",
+      "B": "BAba",
+      "C": "BAab",
+      "D": "ABab"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 3,
+    "question": "A class that contains at least one pure virtual function is called ____.",
+    "options": {
+      "A": "an abstract class",
+      "B": "a static class",
+      "C": "a friend class",
+      "D": "a template class"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 4,
+    "question": "Which of the following operators cannot be overloaded in C++?",
+    "options": {
+      "A": "->",
+      "B": "?:",
+      "C": "[]",
+      "D": "()"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 5,
+    "question": "What is the output of this C++ code: int a[] = {10, 20, 30, 40}; int *p = a; cout << *(p + 2) + *p;",
+    "options": {
+      "A": "40",
+      "B": "32",
+      "C": "30",
+      "D": "50"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 6,
+    "question": "How many times is the copy constructor called in this code, where T is a class: T a; T b = a; T c; c = a;",
+    "options": {
+      "A": "3",
+      "B": "0",
+      "C": "1",
+      "D": "2"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 7,
+    "question": "In public inheritance, a protected member of the base class becomes ____ in the derived class.",
+    "options": {
+      "A": "private",
+      "B": "inaccessible",
+      "C": "public",
+      "D": "protected"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 8,
+    "question": "Which of the following is not automatically inherited by a derived class in classical C++ (before C++11)?",
+    "options": {
+      "A": "Static data member",
+      "B": "Protected data member",
+      "C": "Constructor",
+      "D": "Public member function"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 9,
+    "question": "The ambiguity caused by the diamond problem in multiple inheritance is removed by using ____.",
+    "options": {
+      "A": "an inline function",
+      "B": "a virtual base class",
+      "C": "a friend function",
+      "D": "a static member"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 10,
+    "question": "What does strlen(\"APGCL\\0IT\") return in C++?",
+    "options": {
+      "A": "8",
+      "B": "6",
+      "C": "7",
+      "D": "5"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 11,
+    "question": "In the three-schema architecture, the ability to change the conceptual schema without changing external schemas is called ____.",
+    "options": {
+      "A": "referential integrity",
+      "B": "physical data independence",
+      "C": "logical data independence",
+      "D": "view serializability"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 12,
+    "question": "A relation is in BCNF if, for every non-trivial functional dependency X -> Y, ____.",
+    "options": {
+      "A": "Y is a prime attribute",
+      "B": "X is a super key",
+      "C": "Y is a super key",
+      "D": "X is a non-prime attribute"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 13,
+    "question": "Relation R(A, B, C, D) has functional dependencies A -> B, B -> C and C -> D. What is the candidate key of R?",
+    "options": {
+      "A": "ABC",
+      "B": "A",
+      "C": "AD",
+      "D": "B"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 14,
+    "question": "In an ER diagram, a derived attribute is represented by a ____.",
+    "options": {
+      "A": "double ellipse",
+      "B": "double rectangle",
+      "C": "double diamond",
+      "D": "dashed ellipse"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 15,
+    "question": "Which SQL clause is used to filter groups formed by GROUP BY?",
+    "options": {
+      "A": "ORDER BY",
+      "B": "WHERE",
+      "C": "DISTINCT",
+      "D": "HAVING"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 16,
+    "question": "A column marks of a table has the values 40, NULL, 60, 80. What does SELECT COUNT(marks) return?",
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "180",
+      "D": "NULL"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 17,
+    "question": "Which SQL command removes all rows of a table but keeps its structure, and is classified as DDL?",
+    "options": {
+      "A": "DELETE",
+      "B": "DROP",
+      "C": "TRUNCATE",
+      "D": "REVOKE"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 18,
+    "question": "Which ACID property ensures that a transaction is executed completely or not at all?",
+    "options": {
+      "A": "Atomicity",
+      "B": "Isolation",
+      "C": "Durability",
+      "D": "Consistency"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 19,
+    "question": "In the basic two-phase locking protocol, the phase in which a transaction may only release locks is the ____ phase.",
+    "options": {
+      "A": "growing",
+      "B": "validation",
+      "C": "commit",
+      "D": "shrinking"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 20,
+    "question": "If the precedence graph of a schedule contains a cycle, the schedule is ____.",
+    "options": {
+      "A": "a serial schedule",
+      "B": "conflict serializable",
+      "C": "not conflict serializable",
+      "D": "always recoverable"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 21,
+    "question": "Table R has 6 rows and 3 columns, and table S has 4 rows and 2 columns. How many rows and columns does R CROSS JOIN S have?",
+    "options": {
+      "A": "10 rows and 5 columns",
+      "B": "10 rows and 6 columns",
+      "C": "24 rows and 5 columns",
+      "D": "24 rows and 6 columns"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 22,
+    "question": "Three processes P1, P2 and P3 arrive at time 0 in that order with burst times 24, 3 and 3. What is the average waiting time under FCFS?",
+    "options": {
+      "A": "17",
+      "B": "27",
+      "C": "3",
+      "D": "13"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 23,
+    "question": "Processes with burst times 6, 8, 7 and 3 all arrive at time 0. What is the average waiting time under non-preemptive SJF?",
+    "options": {
+      "A": "6",
+      "B": "8",
+      "C": "7",
+      "D": "10.25"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 24,
+    "question": "Which of the following is NOT one of the four necessary conditions for deadlock?",
+    "options": {
+      "A": "Preemption",
+      "B": "Mutual exclusion",
+      "C": "Circular wait",
+      "D": "Hold and wait"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 25,
+    "question": "For the page reference string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 with 3 empty frames, how many page faults occur using FIFO?",
+    "options": {
+      "A": "8",
+      "B": "12",
+      "C": "10",
+      "D": "9"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 26,
+    "question": "Belady's anomaly can occur in which page replacement algorithm?",
+    "options": {
+      "A": "LRU",
+      "B": "Optimal",
+      "C": "Stack-based algorithms",
+      "D": "FIFO"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 27,
+    "question": "A counting semaphore is initialized to 7. After 10 wait (P) operations and 4 signal (V) operations, its value is ____.",
+    "options": {
+      "A": "1",
+      "B": "13",
+      "C": "3",
+      "D": "-3"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 28,
+    "question": "Which scheduler controls the degree of multiprogramming?",
+    "options": {
+      "A": "Short-term scheduler",
+      "B": "Long-term scheduler",
+      "C": "I/O scheduler",
+      "D": "Dispatcher"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 29,
+    "question": "The problem in which the CPU spends more time swapping pages than executing processes is called ____.",
+    "options": {
+      "A": "compaction",
+      "B": "spooling",
+      "C": "thrashing",
+      "D": "paging"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 30,
+    "question": "Contiguous allocation of variable-sized partitions mainly suffers from ____.",
+    "options": {
+      "A": "internal fragmentation only",
+      "B": "Belady's anomaly",
+      "C": "page faults",
+      "D": "external fragmentation"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 31,
+    "question": "In UNIX, a process calls fork() three times in sequence with no conditions. How many child processes are created in total?",
+    "options": {
+      "A": "6",
+      "B": "3",
+      "C": "8",
+      "D": "7"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 32,
+    "question": "What is the worst-case time complexity of quicksort?",
+    "options": {
+      "A": "O(log n)",
+      "B": "O(n^2)",
+      "C": "O(n)",
+      "D": "O(n log n)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 33,
+    "question": "How many comparisons at most does binary search need to find an element in a sorted array of 1000 elements?",
+    "options": {
+      "A": "500",
+      "B": "9",
+      "C": "1000",
+      "D": "10"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 34,
+    "question": "What is the postfix form of the expression A + B * C - D?",
+    "options": {
+      "A": "ABC*+D-",
+      "B": "ABCD-*+",
+      "C": "AB+C*D-",
+      "D": "ABC+*D-"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 35,
+    "question": "The value of the postfix expression 8 2 3 * + 4 - is ____.",
+    "options": {
+      "A": "10",
+      "B": "26",
+      "C": "6",
+      "D": "34"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 36,
+    "question": "A binary tree has preorder A B D E C and inorder D B E A C. What is its postorder?",
+    "options": {
+      "A": "A C B E D",
+      "B": "E D B C A",
+      "C": "D E B C A",
+      "D": "D B E C A"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 37,
+    "question": "The maximum number of nodes in a binary tree of height 4, where the root is at height 0, is ____.",
+    "options": {
+      "A": "15",
+      "B": "32",
+      "C": "31",
+      "D": "16"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 38,
+    "question": "In a circular queue of size n implemented with an array, where one slot is kept empty, the queue is full when ____.",
+    "options": {
+      "A": "front == 0",
+      "B": "front == rear",
+      "C": "(rear + 1) % n == front",
+      "D": "rear == n - 1"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 39,
+    "question": "Which data structure is normally used for Breadth First Search of a graph?",
+    "options": {
+      "A": "Queue",
+      "B": "Stack",
+      "C": "Priority stack",
+      "D": "Binary search tree"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 40,
+    "question": "A hash table has 10 slots, uses h(k) = k mod 10 and linear probing. Keys 23, 43, 13 and 27 are inserted in that order. In which slot is 13 stored?",
+    "options": {
+      "A": "6",
+      "B": "5",
+      "C": "4",
+      "D": "3"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 41,
+    "question": "Which sorting algorithm has O(n log n) worst-case time and sorts in place?",
+    "options": {
+      "A": "Merge sort",
+      "B": "Heap sort",
+      "C": "Insertion sort",
+      "D": "Quick sort"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 42,
+    "question": "The number of edges in a complete undirected graph with 8 vertices is ____.",
+    "options": {
+      "A": "16",
+      "B": "56",
+      "C": "64",
+      "D": "28"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 43,
+    "question": "How many address lines does the 8086 microprocessor have?",
+    "options": {
+      "A": "20",
+      "B": "32",
+      "C": "24",
+      "D": "16"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 44,
+    "question": "The physical address in 8086 when CS = 2000H and IP = 0500H is ____.",
+    "options": {
+      "A": "02500H",
+      "B": "25000H",
+      "C": "2500H",
+      "D": "20500H"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 45,
+    "question": "The Bus Interface Unit of the 8086 has an instruction queue of length ____.",
+    "options": {
+      "A": "16 bytes",
+      "B": "4 bytes",
+      "C": "6 bytes",
+      "D": "8 bytes"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 46,
+    "question": "After executing MOV AL, 0FFH followed by ADD AL, 01H in 8086, which statement is correct?",
+    "options": {
+      "A": "AL = 00H, CF = 1 and ZF = 1",
+      "B": "AL = 0FFH, CF = 1 and ZF = 0",
+      "C": "AL = 01H, CF = 0 and ZF = 0",
+      "D": "AL = 00H, CF = 0 and ZF = 1"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 47,
+    "question": "Which register is used by default as the counter by the LOOP instruction in 8086?",
+    "options": {
+      "A": "DX",
+      "B": "BX",
+      "C": "AX",
+      "D": "CX"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 48,
+    "question": "After MUL BL is executed in 8086, the result is stored in ____.",
+    "options": {
+      "A": "DX",
+      "B": "AX",
+      "C": "AL only",
+      "D": "BX"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 49,
+    "question": "Which 8086 instruction exchanges the contents of two operands?",
+    "options": {
+      "A": "MOVS",
+      "B": "LEA",
+      "C": "XCHG",
+      "D": "XLAT"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 50,
+    "question": "In 8086, the MN/MX pin is used to ____.",
+    "options": {
+      "A": "select minimum or maximum mode",
+      "B": "multiply or divide operands",
+      "C": "select memory or I/O transfer",
+      "D": "enable memory refresh"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 51,
+    "question": "How many usable host addresses are available in an IPv4 network with prefix /27?",
+    "options": {
+      "A": "62",
+      "B": "27",
+      "C": "32",
+      "D": "30"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 52,
+    "question": "The IP address 172.16.5.10 belongs to which class?",
+    "options": {
+      "A": "Class B",
+      "B": "Class A",
+      "C": "Class C",
+      "D": "Class D"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 53,
+    "question": "Which protocol maps a known IP address to a MAC address?",
+    "options": {
+      "A": "ARP",
+      "B": "RARP",
+      "C": "DNS",
+      "D": "DHCP"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 54,
+    "question": "The default port number of HTTPS is ____.",
+    "options": {
+      "A": "25",
+      "B": "110",
+      "C": "443",
+      "D": "80"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 55,
+    "question": "How many links are required to connect 6 devices in a full mesh topology?",
+    "options": {
+      "A": "12",
+      "B": "30",
+      "C": "15",
+      "D": "6"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 56,
+    "question": "The protocol data unit at the transport layer for TCP is called a ____.",
+    "options": {
+      "A": "segment",
+      "B": "bit",
+      "C": "frame",
+      "D": "datagram of the network layer"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 57,
+    "question": "Which transmission medium is immune to electromagnetic interference?",
+    "options": {
+      "A": "Optical fibre",
+      "B": "Coaxial cable",
+      "C": "Shielded twisted pair",
+      "D": "Unshielded twisted pair"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 58,
+    "question": "The size of an IPv6 address is ____.",
+    "options": {
+      "A": "32 bits",
+      "B": "128 bits",
+      "C": "48 bits",
+      "D": "64 bits"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 59,
+    "question": "Which device separates broadcast domains?",
+    "options": {
+      "A": "Hub",
+      "B": "Repeater",
+      "C": "Unmanaged switch without VLANs",
+      "D": "Router"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 60,
+    "question": "Which of the following is the correct order of TCP three-way handshake messages?",
+    "options": {
+      "A": "SYN-ACK, SYN, ACK",
+      "B": "SYN, ACK, FIN",
+      "C": "ACK, SYN, SYN-ACK",
+      "D": "SYN, SYN-ACK, ACK"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 61,
+    "question": "According to the Nyquist theorem, an audio signal with a highest frequency of 20 kHz must be sampled at a rate of at least ____.",
+    "options": {
+      "A": "80 kHz",
+      "B": "10 kHz",
+      "C": "40 kHz",
+      "D": "20 kHz"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 62,
+    "question": "What is the uncompressed size of a 1024 x 768 image with 24-bit colour depth, taking 1 MB = 1024 x 1024 bytes?",
+    "options": {
+      "A": "2.25 MB",
+      "B": "18 MB",
+      "C": "0.75 MB",
+      "D": "3 MB"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 63,
+    "question": "Which of the following is a lossless image compression format?",
+    "options": {
+      "A": "PNG",
+      "B": "JPEG",
+      "C": "MP3",
+      "D": "MPEG"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 64,
+    "question": "Vector graphics differ from raster graphics because they ____.",
+    "options": {
+      "A": "can be scaled without losing quality",
+      "B": "are made of a fixed grid of pixels",
+      "C": "always have larger file sizes",
+      "D": "are best suited for photographs"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 65,
+    "question": "Which HTML tag is used to create a hyperlink?",
+    "options": {
+      "A": "<link>",
+      "B": "<a>",
+      "C": "<nav>",
+      "D": "<href>"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 66,
+    "question": "Which CSS selector selects the element whose id is main?",
+    "options": {
+      "A": "*main",
+      "B": "main",
+      "C": ".main",
+      "D": "#main"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 67,
+    "question": "In the CSS box model, which property sets the space between the content of an element and its border?",
+    "options": {
+      "A": "margin",
+      "B": "outline",
+      "C": "padding",
+      "D": "border-spacing"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 68,
+    "question": "Who is credited with inventing the World Wide Web?",
+    "options": {
+      "A": "Vint Cerf",
+      "B": "Ray Tomlinson",
+      "C": "Charles Babbage",
+      "D": "Tim Berners-Lee"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 69,
+    "question": "In which addressing mode does the address field of the instruction give the address of a memory location that holds the effective address?",
+    "options": {
+      "A": "Immediate addressing",
+      "B": "Indirect addressing",
+      "C": "Direct addressing",
+      "D": "Register addressing"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 70,
+    "question": "A cache has an access time of 10 ns, main memory has 100 ns and the hit ratio is 0.9. With hierarchical access (cache checked first), the average access time is ____.",
+    "options": {
+      "A": "20 ns",
+      "B": "19 ns",
+      "C": "110 ns",
+      "D": "91 ns"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 71,
+    "question": "In DMA transfer mode called cycle stealing, the DMA controller ____.",
+    "options": {
+      "A": "takes the bus for one memory cycle at a time",
+      "B": "waits for the program to end before transferring",
+      "C": "transfers data only through the CPU accumulator",
+      "D": "holds the bus until the whole block is transferred"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 72,
+    "question": "Which control unit design stores control signals as microinstructions in a control memory?",
+    "options": {
+      "A": "Arithmetic logic unit",
+      "B": "Microprogrammed control unit",
+      "C": "DMA controller",
+      "D": "Hardwired control unit"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 73,
+    "question": "A memory has 4096 words of 16 bits each. How many address lines are needed for word addressing?",
+    "options": {
+      "A": "4",
+      "B": "12",
+      "C": "16",
+      "D": "10"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 74,
+    "question": "A direct-mapped cache has 128 lines. To which cache line is main memory block 500 mapped?",
+    "options": {
+      "A": "116",
+      "B": "500",
+      "C": "124",
+      "D": "3"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 75,
+    "question": "Which of the following is a typical feature of RISC processors?",
+    "options": {
+      "A": "Very few general-purpose registers",
+      "B": "Variable-length complex instructions",
+      "C": "Only load and store instructions access memory",
+      "D": "A large number of addressing modes"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 76,
+    "question": "In a non-pipelined processor an instruction takes 50 ns. A 5-stage pipeline has a clock of 10 ns. What is the speed-up for 100 instructions, ignoring hazards?",
+    "options": {
+      "A": "5.20",
+      "B": "4.00",
+      "C": "5.00",
+      "D": "4.81"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 77,
+    "question": "In programmed I/O, the CPU learns that a device is ready by ____.",
+    "options": {
+      "A": "receiving a bus grant from the DMA controller",
+      "B": "receiving an interrupt from the device",
+      "C": "repeatedly checking the device status",
+      "D": "waiting for a page fault"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 78,
+    "question": "The 2's complement of the 8-bit binary number 00101100 is ____.",
+    "options": {
+      "A": "00101101",
+      "B": "11010011",
+      "C": "11010101",
+      "D": "11010100"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 79,
+    "question": "The decimal equivalent of the hexadecimal number 2F is ____.",
+    "options": {
+      "A": "47",
+      "B": "57",
+      "C": "215",
+      "D": "32"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 80,
+    "question": "The binary number 110101.11 is equal to which decimal number?",
+    "options": {
+      "A": "53.3",
+      "B": "53.75",
+      "C": "54.75",
+      "D": "51.75"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 81,
+    "question": "According to De Morgan's theorem, the complement of (A + B) equals ____.",
+    "options": {
+      "A": "A' + B'",
+      "B": "(A . B)'",
+      "C": "A' . B'",
+      "D": "A . B"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 82,
+    "question": "What is the minimum number of 2-input NAND gates needed to build an XOR gate?",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 83,
+    "question": "In a JK flip-flop, when J = 1 and K = 1, the output on a clock pulse ____.",
+    "options": {
+      "A": "is reset to 0",
+      "B": "remains unchanged",
+      "C": "toggles",
+      "D": "is set to 1"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 84,
+    "question": "How many flip-flops are needed for a mod-12 counter?",
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "6",
+      "D": "12"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 85,
+    "question": "The ripple factor of an ideal full-wave rectifier without a filter is about ____.",
+    "options": {
+      "A": "1.21",
+      "B": "0.48",
+      "C": "0.81",
+      "D": "0.406"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 86,
+    "question": "In which region does a transistor operate when it is used as an amplifier?",
+    "options": {
+      "A": "Saturation region",
+      "B": "Breakdown region",
+      "C": "Active region",
+      "D": "Cut-off region"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 87,
+    "question": "Which memory is erased by exposure to ultraviolet light?",
+    "options": {
+      "A": "Flash memory",
+      "B": "EPROM",
+      "C": "PROM",
+      "D": "EEPROM"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 88,
+    "question": "Which SDLC model is most suitable when requirements are well understood and unlikely to change?",
+    "options": {
+      "A": "Spiral model",
+      "B": "Waterfall model",
+      "C": "Prototype model",
+      "D": "Agile model"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 89,
+    "question": "In a Data Flow Diagram, a circle or bubble represents a ____.",
+    "options": {
+      "A": "external entity",
+      "B": "data flow",
+      "C": "data store",
+      "D": "process"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 90,
+    "question": "The testing done to check that recent changes have not broken existing features is called ____.",
+    "options": {
+      "A": "stress testing",
+      "B": "alpha testing",
+      "C": "unit testing",
+      "D": "regression testing"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 91,
+    "question": "A module has a control flow graph with 9 edges, 7 nodes and 1 connected component. Its cyclomatic complexity is ____.",
+    "options": {
+      "A": "16",
+      "B": "4",
+      "C": "3",
+      "D": "2"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 92,
+    "question": "Which of the following is the most desirable combination in modular design?",
+    "options": {
+      "A": "High cohesion and high coupling",
+      "B": "High cohesion and low coupling",
+      "C": "Low cohesion and low coupling",
+      "D": "Low cohesion and high coupling"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 93,
+    "question": "Boundary value analysis is a technique of ____ testing.",
+    "options": {
+      "A": "mutation",
+      "B": "white-box",
+      "C": "path",
+      "D": "black-box"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 94,
+    "question": "The small battery on a motherboard mainly supplies power to the ____.",
+    "options": {
+      "A": "processor cooling fan",
+      "B": "real-time clock and CMOS settings",
+      "C": "main memory during shutdown",
+      "D": "hard disk controller"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 95,
+    "question": "A computer beeps and does not display anything after a RAM module is loosened. Which routine reports this fault?",
+    "options": {
+      "A": "Device Manager",
+      "B": "POST",
+      "C": "Bootstrap loader in the hard disk",
+      "D": "Disk defragmenter"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 96,
+    "question": "In an ATX power supply, the wire that carries +5 V is usually coloured ____.",
+    "options": {
+      "A": "black",
+      "B": "orange",
+      "C": "yellow",
+      "D": "red"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 97,
+    "question": "Which interface is used to connect modern solid state drives directly over PCI Express?",
+    "options": {
+      "A": "Floppy connector",
+      "B": "IDE (PATA)",
+      "C": "NVMe",
+      "D": "PS/2"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 98,
+    "question": "Which RAID level provides mirroring without striping?",
+    "options": {
+      "A": "RAID 5",
+      "B": "RAID 0",
+      "C": "RAID 6",
+      "D": "RAID 1"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 99,
+    "question": "Which of these is a non-impact printer?",
+    "options": {
+      "A": "Dot-matrix printer",
+      "B": "Daisy-wheel printer",
+      "C": "Laser printer",
+      "D": "Line printer"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 100,
+    "question": "A PC shows the wrong date and time every time it is switched on. The most likely cause is a ____.",
+    "options": {
+      "A": "full hard disk",
+      "B": "damaged network card",
+      "C": "weak CMOS battery",
+      "D": "faulty monitor cable"
+    },
+    "correctAnswer": "C"
+  }
+]
