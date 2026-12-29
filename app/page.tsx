@@ -2,18 +2,18 @@
 
 import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import questionsData from "@/data/questions.json";
-import aegclQuestionsData from "@/data/aegcl-questions.json";
-import apdclQuestionsData from "@/data/apdcl-questions.json";
-import apgclItQuestionsData from "@/data/apgcl-it-questions.json";
-import apgclAmItQuestionsData from "@/data/apgcl-am-it-questions.json";
-import aegclItQuestionsData from "@/data/aegcl-it-questions.json";
-import apdclItQuestionsData from "@/data/apdcl-it-questions.json";
-import demoClaudeQuestionsData from "@/data/demo-claude-questions.json";
-import demoClaudeMock2QuestionsData from "@/data/demo-claude-mock2-questions.json";
-import demoChatgptQuestionsData from "@/data/demo-chatgpt-questions.json";
-import demoChatgptMock2QuestionsData from "@/data/demo-chatgpt-mock2-questions.json";
-import demoGeminiQuestionsData from "@/data/demo-gemini-questions.json";
+import questionsData from "@/data/apgcl/jm-gs.json";
+import aegclQuestionsData from "@/data/aegcl/jm-gs.json";
+import apdclQuestionsData from "@/data/apdcl/jm-gs.json";
+import apgclItQuestionsData from "@/data/apgcl/jm-it.json";
+import apgclAmItQuestionsData from "@/data/apgcl/am-it.json";
+import aegclItQuestionsData from "@/data/aegcl/jm-it.json";
+import apdclItQuestionsData from "@/data/apdcl/jm-it.json";
+import demoClaudeQuestionsData from "@/data/ai-mocks/claude-1.json";
+import demoClaudeMock2QuestionsData from "@/data/ai-mocks/claude-2.json";
+import demoChatgptQuestionsData from "@/data/ai-mocks/chatgpt-1.json";
+import demoChatgptMock2QuestionsData from "@/data/ai-mocks/chatgpt-2.json";
+import demoGeminiQuestionsData from "@/data/ai-mocks/gemini-1.json";
 import technicalFullMockData from "@/data/technical-full-mock.json";
 import type { OptionKey, Question } from "@/lib/types";
 

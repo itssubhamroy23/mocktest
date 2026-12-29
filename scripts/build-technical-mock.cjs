@@ -10,14 +10,14 @@ const path = require("path");
 
 const DATA = path.join(__dirname, "..", "data");
 const SOURCES = {
-  P: "apgcl-it-questions.json",
-  M: "apgcl-am-it-questions.json",
-  E: "aegcl-it-questions.json",
-  D: "apdcl-it-questions.json",
-  C: "demo-claude-questions.json",
-  G: "demo-chatgpt-questions.json",
-  H: "demo-chatgpt-mock2-questions.json",
-  N: "demo-gemini-questions.json",
+  P: "apgcl/jm-it.json",
+  M: "apgcl/am-it.json",
+  E: "aegcl/jm-it.json",
+  D: "apdcl/jm-it.json",
+  C: "ai-mocks/claude-1.json",
+  G: "ai-mocks/chatgpt-1.json",
+  H: "ai-mocks/chatgpt-2.json",
+  N: "ai-mocks/gemini-1.json",
 };
 
 // Tag shown next to each question in the full mock, naming the paper it came from.

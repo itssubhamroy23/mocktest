@@ -12,15 +12,15 @@ async function extract(pdfPath, outPath) {
 }
 
 async function main() {
-  const dir = path.join(__dirname, "..", "source-pdfs");
-  const outDir = path.join(__dirname, "..", "source-pdfs", "extracted");
+  const dir = path.join(__dirname, "..", "source-pdfs", "apgcl");
+  const outDir = path.join(__dirname, "..", "source-pdfs", "apgcl", "jm-gs-extracted");
   fs.mkdirSync(outDir, { recursive: true });
   await extract(
-    path.join(dir, "GS_JR_Manager_APGCL_12_2023_dated_25_04_2023.pdf"),
+    path.join(dir, "jm-gs.pdf"),
     path.join(outDir, "question-paper.txt")
   );
   await extract(
-    path.join(dir, "GS_ans_key_Jr_Manager_APGCL_12_2023.pdf"),
+    path.join(dir, "jm-gs-answer-key.pdf"),
     path.join(outDir, "answer-key.txt")
   );
 }

@@ -22,15 +22,15 @@ async function renderPdf(pdfPath, outDir, prefix) {
 }
 
 async function main() {
-  const dir = path.join(__dirname, "..", "source-pdfs");
-  const outDir = path.join(dir, "pages");
+  const dir = path.join(__dirname, "..", "source-pdfs", "apgcl");
+  const outDir = path.join(dir, "jm-gs-pages");
   await renderPdf(
-    path.join(dir, "GS_JR_Manager_APGCL_12_2023_dated_25_04_2023.pdf"),
+    path.join(dir, "jm-gs.pdf"),
     outDir,
     "qpaper"
   );
   await renderPdf(
-    path.join(dir, "GS_ans_key_Jr_Manager_APGCL_12_2023.pdf"),
+    path.join(dir, "jm-gs-answer-key.pdf"),
     outDir,
     "answerkey"
   );
